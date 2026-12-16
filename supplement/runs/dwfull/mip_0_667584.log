@@ -1,0 +1,4 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+reduced 100667 -> 79197 unknowns after block support; 46620 rows; 43s
+MIP Infeasible 43s

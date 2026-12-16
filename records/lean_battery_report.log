@@ -1,0 +1,35 @@
+LEANCHECK clpg11lean Wed Dec 16 07:46:30 PM UTC 2026
+PASS (57 declarations, standard axioms only)
+ok sieve11 rejected
+ok S11_table rejected
+ok comp11 rejected
+ok intsol11 rejected
+ok harmful11 rejected
+ok harmless_count rejected
+ALL 6 TAMPERING TESTS REJECTED
+2026-12-16 19:51:14 step 1 + 2a done; summary written
+2026-12-16 19:51:14 step2b jobs: 0
+2026-12-16 19:51:14 layer 8b: 0 witness links, 0 rejected claims
+2026-12-16 19:51:14 ALL DONE
+
+see inventory.md for the definition table
+GAPCHECK DONE
+linter (library): 0 warnings in 3 files
+linter (scratch): 0 warnings in 0 files
+| check | result |
+|---|---|
+| gate (layer 1) | PASS (57 declarations, standard axioms only) |
+| tamper (layer 2) | 6/6 planted defects rejected, ALL TAMPERING TESTS REJECTED |
+| baseline build | 3 of 3 files ok |
+| conclusion mutations (layer 4) | **113/118 rejected** (113 by error, 0 by timeout/heartbeat); 5 SURVIVED, 0 unattributed |
+| contradiction probe (layer 5) | 0 contradictory, 9 probed ok — no-hyp 30 |
+| satisfiability (layer 8) | 0/0 certified [0 with hypotheses, 0 hypothesis-free binders, 0 closed], 0 unresolved, 0 stmt-invalid |
+| satisfiability by linked hand-written witness (layer 8b, separate) | 0 theorems linked (0 not certified by layer 8); 0 rejected claims; layer 8 + 8b: 0/0 credited, 0 unresolved |
+| hypothesis ablation (layer 6) | 16 needed, **0 unused**, 0 skipped, 0 timeout; bad controls 0 |
+| linter, library (layer 7) | 0 warnings in 3 files |
+| linter, scratch (layer 7) | 0 warnings in 0 files |
+| bridge inventory (layer 9) | 23 notions, 4 has-bridge, 19 NO-BRIDGE (see inventory.md) |
+
+mutation survivors (classify by hand): `single_harmless_thm14` [lit40->41@12] ; `single_harmless_thm14` [lit41->42@16] ; `single_harmless_thm14` [lit42->43@20] ; `thm14_finite` [lit40->41@12] ; `thm14_finite` [lit41->42@16] 
+== REPORT /home/jackagent/leancheck/reports/clpg11lean_20261216_194630.md
+LEANCHECK DONE Wed Dec 16 07:57:38 PM UTC 2026

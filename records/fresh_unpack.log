@@ -1,0 +1,19 @@
+== sha256sum -c
+SHA256SUMS_OK
+== fresh_check
+{
+ "fail": [],
+ "ok": true
+}
+{
+fresh_rc=0
+== fresh_gm_check
+checked 32 certificates in 12 files; bad []
+VERDICT: all 32 PG(3,11) certificates valid (fresh system)
+== verify.sh
+VERDICT HARM: all maximal harmless sets certified
+== Proposition 5.1: rational solution of the line-solid subsystem at (0,667584)
+q=11 r=0 |L|=667584: 34549 rows (F, G, a-count, a-count-, b-count, b-count-, e, e-count, e-pl, in-pl, in-sol, lines, loc, loc-pl, loc-sol, pl, planes, points, pt, pt-Llines, pt-Llines-, pt-lines, pt-lines-, sol, solids, triv-pl, triv-pt), 61664 unknowns; bounds True; rows True
+VERDICT: line-solid subsystem has a non-negative rational solution
+ALL CHECKS PASSED
+ALL_DONE

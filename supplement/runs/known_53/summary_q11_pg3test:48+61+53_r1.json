@@ -1,0 +1,6739 @@
+{
+ "q": 11,
+ "mode": "pg3test:48+61+53",
+ "r": 1,
+ "S": [
+  1,
+  2,
+  74,
+  121,
+  122
+ ],
+ "results": {
+  "122": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1586": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "3050": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "4514": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "5978": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "7442": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "8906": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "10370": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "11834": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "13298": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "14762": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "16226": {
+   "status": "INFEASIBLE",
+   "forced": true,
+   "nodes": 1
+  },
+  "17690": {
+   "status": "INFEASIBLE",
+   "forced": true,
+   "nodes": 1
+  },
+  "19154": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "20618": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "22082": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "23546": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "25010": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "26474": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "27938": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "29402": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "30866": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "32330": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "33794": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "35258": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "36722": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "38186": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "39650": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "41114": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "42578": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "44042": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "45506": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "46970": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "48434": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "49898": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "51362": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "52826": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "54290": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "55754": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "57218": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "58682": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "60146": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "61610": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "63074": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "64538": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "66002": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "67466": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "68930": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "70394": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "71858": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "73322": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "74786": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "76250": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "77714": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "79178": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "80642": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "82106": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "83570": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "85034": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "86498": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "87962": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "89426": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "90890": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "92354": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "93818": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "95282": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "96746": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "98210": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "99674": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "101138": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "102602": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "104066": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "105530": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "106994": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "108458": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "109922": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "111386": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "112850": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "114314": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "115778": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "117242": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "118706": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "120170": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "121634": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "123098": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "124562": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "126026": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "127490": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "128954": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "130418": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "131882": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "133346": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "134810": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "136274": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "137738": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "139202": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "140666": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "142130": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "143594": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "145058": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "146522": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "147986": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "149450": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "150914": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "152378": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "153842": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "155306": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "156770": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "158234": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "159698": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "161162": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "162626": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "164090": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "165554": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "167018": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "168482": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "169946": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "171410": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "172874": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "174338": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "175802": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "177266": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "178730": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "180194": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "181658": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "183122": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "184586": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "186050": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "187514": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "188978": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "190442": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "191906": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "193370": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "194834": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "196298": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "197762": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "199226": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "200690": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "202154": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "203618": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "205082": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "206546": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "208010": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "209474": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "210938": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "212402": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "213866": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "215330": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "216794": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "218258": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "219722": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "221186": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "222650": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "224114": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "225578": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "227042": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "228506": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "229970": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "231434": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "232898": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "234362": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "235826": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "237290": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "238754": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "240218": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "241682": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "243146": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "244610": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "246074": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "247538": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "249002": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "250466": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "251930": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "253394": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "254858": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "256322": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "257786": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "259250": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "260714": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "262178": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "263642": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "265106": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "266570": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "268034": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "269498": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "270962": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "272426": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "273890": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "275354": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "276818": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "278282": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "279746": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "281210": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "282674": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "284138": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "285602": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "287066": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "288530": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "289994": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "291458": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "292922": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "294386": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "295850": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "297314": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "298778": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "300242": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "301706": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "303170": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "304634": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "306098": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "307562": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "309026": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "310490": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "311954": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "313418": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "314882": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "316346": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "317810": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "319274": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "320738": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "322202": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "323666": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "325130": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "326594": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "328058": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "329522": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "330986": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "332450": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "333914": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "335378": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "336842": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "338306": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "339770": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "341234": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "342698": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "344162": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "345626": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "347090": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "348554": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "350018": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "351482": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "352946": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "354410": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "355874": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "357338": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "358802": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "360266": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "361730": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "363194": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "364658": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "366122": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "367586": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "369050": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "370514": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "371978": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "373442": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "374906": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "376370": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "377834": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "379298": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "380762": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "382226": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "383690": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "385154": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "386618": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "388082": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "389546": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "391010": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "392474": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "393938": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "395402": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "396866": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "398330": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "399794": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "401258": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "402722": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "404186": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "405650": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "407114": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "408578": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "410042": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "411506": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "412970": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "414434": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "415898": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "417362": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "418826": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "420290": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "421754": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "423218": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "424682": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "426146": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "427610": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "429074": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "430538": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "432002": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "433466": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "434930": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "436394": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "437858": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "439322": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "440786": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "442250": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "443714": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "445178": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "446642": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "448106": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "449570": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "451034": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "452498": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "453962": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "455426": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "456890": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "458354": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "459818": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "461282": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "462746": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "464210": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "465674": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "467138": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "468602": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "470066": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "471530": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "472994": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "474458": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "475922": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "477386": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "478850": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "480314": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "481778": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "483242": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "484706": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "486170": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "487634": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "489098": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "490562": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "492026": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "493490": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "494954": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "496418": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "497882": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "499346": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "500810": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "502274": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "503738": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "505202": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "506666": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "508130": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "509594": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "511058": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "512522": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "513986": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "515450": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "516914": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "518378": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "519842": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "521306": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "522770": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "524234": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "525698": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "527162": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "528626": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "530090": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "531554": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "533018": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "534482": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "535946": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "537410": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "538874": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "540338": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "541802": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "543266": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "544730": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "546194": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "547658": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "549122": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "550586": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "552050": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "553514": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "554978": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "556442": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "557906": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "559370": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "560834": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "562298": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "563762": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "565226": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "566690": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "568154": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "569618": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "571082": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "572546": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "574010": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "575474": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "576938": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "578402": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "579866": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "581330": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "582794": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "584258": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "585722": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "587186": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "588650": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "590114": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "591578": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "593042": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "594506": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "595970": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "597434": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "598898": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "600362": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "601826": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "603290": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "604754": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "606218": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "607682": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "609146": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "610610": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "612074": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "613538": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "615002": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "616466": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "617930": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "619394": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "620858": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "622322": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "623786": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "625250": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "626714": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "628178": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "629642": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "631106": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "632570": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "634034": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "635498": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "636962": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "638426": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "639890": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "641354": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "642818": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "644282": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "645746": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "647210": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "648674": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "650138": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "651602": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "653066": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "654530": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "655994": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "657458": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "658922": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "660386": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "661850": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "663314": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "664778": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "666242": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "667706": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "669170": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "670634": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "672098": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "673562": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "675026": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "676490": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "677954": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "679418": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "680882": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "682346": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "683810": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "685274": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "686738": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "688202": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "689666": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "691130": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "692594": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "694058": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "695522": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "696986": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "698450": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "699914": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "701378": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "702842": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "704306": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "705770": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "707234": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "708698": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "710162": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "711626": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "713090": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "714554": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "716018": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "717482": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "718946": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "720410": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "721874": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "723338": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "724802": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "726266": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "727730": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "729194": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "730658": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "732122": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "733586": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "735050": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "736514": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "737978": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "739442": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "740906": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "742370": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "743834": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "745298": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "746762": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "748226": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "749690": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "751154": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "752618": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "754082": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "755546": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "757010": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "758474": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "759938": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "761402": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "762866": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "764330": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "765794": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "767258": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "768722": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "770186": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "771650": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "773114": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "774578": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "776042": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "777506": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "778970": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "780434": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "781898": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "783362": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "784826": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "786290": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "787754": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "789218": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "790682": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "792146": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "793610": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "795074": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "796538": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "798002": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "799466": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "800930": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "802394": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "803858": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "805322": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "806786": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "808250": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "809714": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "811178": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "812642": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "814106": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "815570": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "817034": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "818498": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "819962": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "821426": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "822890": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "824354": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "825818": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "827282": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "828746": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "830210": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "831674": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "833138": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "834602": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "836066": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "837530": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "838994": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "840458": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "841922": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "843386": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "844850": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "846314": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "847778": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "849242": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "850706": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "852170": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "853634": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "855098": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "856562": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "858026": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "859490": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "860954": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "862418": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "863882": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "865346": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "866810": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "868274": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "869738": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "871202": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "872666": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "874130": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "875594": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "877058": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "878522": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "879986": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "881450": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "882914": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "884378": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "885842": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "887306": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "888770": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "890234": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "891698": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "893162": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "894626": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "896090": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "897554": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "899018": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "900482": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "901946": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "903410": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "904874": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "906338": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "907802": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "909266": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "910730": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "912194": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "913658": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "915122": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "916586": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "918050": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "919514": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "920978": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "922442": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "923906": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "925370": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "926834": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "928298": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "929762": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "931226": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "932690": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "934154": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "935618": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "937082": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "938546": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "940010": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "941474": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "942938": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "944402": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "945866": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "947330": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "948794": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "950258": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "951722": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "953186": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "954650": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "956114": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "957578": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "959042": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "960506": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "961970": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "963434": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "964898": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "966362": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "967826": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "969290": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "970754": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "972218": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "973682": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "975146": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "976610": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "978074": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "979538": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "981002": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "982466": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "983930": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "985394": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "986858": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "988322": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "989786": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "991250": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "992714": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "994178": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "995642": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "997106": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "998570": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1000034": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1001498": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1002962": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1004426": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1005890": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1007354": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1008818": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1010282": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1011746": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1013210": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1014674": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1016138": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1017602": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1019066": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1020530": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1021994": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1023458": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1024922": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1026386": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1027850": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1029314": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1030778": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1032242": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1033706": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1035170": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1036634": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1038098": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1039562": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1041026": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1042490": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1043954": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1045418": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1046882": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1048346": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1049810": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1051274": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1052738": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1054202": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1055666": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1057130": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1058594": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1060058": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1061522": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1062986": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1064450": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1065914": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1067378": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1068842": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1070306": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1071770": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1073234": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1074698": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1076162": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1077626": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1079090": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1080554": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1082018": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1083482": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1084946": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1086410": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1087874": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1089338": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1090802": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1092266": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1093730": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1095194": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1096658": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1098122": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1099586": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1101050": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1102514": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1103978": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1105442": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1106906": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1108370": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1109834": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1111298": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1112762": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1114226": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1115690": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1117154": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1118618": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1120082": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1121546": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1123010": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1124474": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1125938": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1127402": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1128866": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1130330": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1131794": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1133258": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1134722": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1136186": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1137650": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1139114": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1140578": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1142042": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1143506": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1144970": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1146434": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1147898": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1149362": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1150826": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1152290": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1153754": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1155218": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1156682": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1158146": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1159610": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1161074": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1162538": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1164002": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1165466": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1166930": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1168394": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1169858": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1171322": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1172786": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1174250": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1175714": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1177178": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1178642": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1180106": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1181570": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1183034": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1184498": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1185962": {
+   "status": "OPEN: node limit",
+   "forced": false,
+   "nodes": 7
+  },
+  "1187426": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1188890": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1190354": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1191818": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1193282": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1194746": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1196210": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1197674": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1199138": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1200602": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1202066": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1203530": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1204994": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1206458": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1207922": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1209386": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1210850": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1212314": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1213778": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1215242": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1216706": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1218170": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1219634": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1221098": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1222562": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1224026": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1225490": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1226954": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1228418": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1229882": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1231346": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1232810": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1234274": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1235738": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1237202": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1238666": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1240130": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1241594": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1243058": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1244522": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1245986": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1247450": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1248914": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1250378": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1251842": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1253306": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1254770": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1256234": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1257698": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1259162": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1260626": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1262090": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1263554": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1265018": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1266482": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1267946": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1269410": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1270874": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1272338": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1273802": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1275266": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1276730": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1278194": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1279658": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1281122": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1282586": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1284050": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1285514": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1286978": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1288442": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1289906": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1291370": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1292834": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1294298": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1295762": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1297226": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1298690": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1300154": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1301618": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1303082": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1304546": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1306010": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1307474": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1308938": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1310402": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1311866": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1313330": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1314794": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1316258": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1317722": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1319186": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1320650": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1322114": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1323578": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1325042": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1326506": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1327970": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1329434": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1330898": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1332362": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1333826": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1335290": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1336754": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1338218": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1339682": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1341146": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1342610": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1344074": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1345538": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1347002": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1348466": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1349930": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1351394": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1352858": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1354322": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1355786": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1357250": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1358714": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1360178": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1361642": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1363106": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1364570": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1366034": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1367498": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1368962": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1370426": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1371890": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1373354": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1374818": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1376282": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1377746": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1379210": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1380674": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1382138": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1383602": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1385066": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1386530": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1387994": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1389458": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1390922": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1392386": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1393850": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1395314": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1396778": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1398242": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1399706": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1401170": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1402634": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1404098": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1405562": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1407026": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1408490": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1409954": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1411418": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1412882": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1414346": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1415810": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1417274": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1418738": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1420202": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1421666": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1423130": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1424594": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1426058": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1427522": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1428986": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1430450": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1431914": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1433378": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1434842": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1436306": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1437770": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1439234": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1440698": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1442162": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1443626": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1445090": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1446554": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1448018": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1449482": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1450946": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1452410": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1453874": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1455338": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1456802": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1458266": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1459730": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1461194": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1462658": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1464122": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1465586": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1467050": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1468514": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1469978": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1471442": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1472906": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1474370": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1475834": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1477298": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1478762": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1480226": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1481690": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1483154": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1484618": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1486082": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1487546": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1489010": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1490474": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1491938": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1493402": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1494866": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1496330": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1497794": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1499258": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1500722": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1502186": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1503650": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1505114": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1506578": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1508042": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1509506": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1510970": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1512434": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1513898": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1515362": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1516826": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1518290": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1519754": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1521218": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1522682": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1524146": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1525610": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1527074": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1528538": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1530002": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1531466": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1532930": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1534394": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1535858": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1537322": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1538786": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1540250": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1541714": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1543178": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1544642": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1546106": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1547570": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1549034": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1550498": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1551962": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1553426": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1554890": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1556354": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1557818": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1559282": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1560746": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1562210": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1563674": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1565138": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1566602": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1568066": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1569530": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1570994": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1572458": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1573922": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1575386": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1576850": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1578314": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1579778": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1581242": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1582706": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1584170": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1585634": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1587098": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1588562": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1590026": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1591490": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1592954": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1594418": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1595882": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1597346": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1598810": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1600274": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1601738": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1603202": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1604666": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1606130": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1607594": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1609058": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1610522": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1611986": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1613450": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1614914": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1616378": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1617842": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1619306": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1620770": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1622234": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1623698": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1625162": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1626626": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1628090": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1629554": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1631018": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1632482": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1633946": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1635410": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1636874": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1638338": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1639802": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1641266": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1642730": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1644194": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1645658": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1647122": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1648586": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1650050": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1651514": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1652978": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1654442": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1655906": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1657370": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1658834": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1660298": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1661762": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1663226": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1664690": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1666154": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1667618": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1669082": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1670546": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1672010": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1673474": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1674938": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1676402": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1677866": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1679330": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1680794": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1682258": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1683722": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1685186": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1686650": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1688114": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1689578": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1691042": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1692506": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1693970": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1695434": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1696898": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1698362": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1699826": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1701290": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1702754": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1704218": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1705682": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1707146": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1708610": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1710074": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1711538": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1713002": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1714466": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1715930": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1717394": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1718858": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1720322": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1721786": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1723250": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1724714": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1726178": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1727642": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1729106": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1730570": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1732034": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1733498": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1734962": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1736426": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1737890": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1739354": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1740818": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1742282": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1743746": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1745210": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1746674": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1748138": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1749602": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1751066": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1752530": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1753994": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1755458": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1756922": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1758386": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1759850": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1761314": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1762778": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1764242": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1765706": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1767170": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1768634": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1770098": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1771562": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1773026": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1774490": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1775954": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1777418": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1778882": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1780346": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1781810": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1783274": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1784738": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1786202": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1787666": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1789130": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1790594": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1792058": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1793522": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1794986": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1796450": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1797914": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1799378": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1800842": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1802306": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1803770": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1805234": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1806698": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1808162": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1809626": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1811090": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1812554": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1814018": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1815482": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1816946": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1818410": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1819874": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1821338": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1822802": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1824266": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1825730": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1827194": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1828658": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1830122": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1831586": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1833050": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1834514": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1835978": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1837442": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1838906": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1840370": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1841834": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1843298": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1844762": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1846226": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1847690": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1849154": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1850618": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1852082": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1853546": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1855010": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1856474": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1857938": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1859402": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1860866": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1862330": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1863794": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1865258": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1866722": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1868186": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1869650": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1871114": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1872578": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1874042": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1875506": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1876970": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1878434": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1879898": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1881362": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 1
+  },
+  "1882826": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1884290": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1885754": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1887218": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1888682": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1890146": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1891610": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1893074": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1894538": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1896002": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1897466": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1898930": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1900394": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1901858": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1903322": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1904786": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1906250": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1907714": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1909178": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1910642": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1912106": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1913570": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1915034": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1916498": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1917962": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1919426": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1920890": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1922354": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1923818": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1925282": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1926746": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1928210": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1929674": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1931138": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1932602": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1934066": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1935530": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1936994": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1938458": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1939922": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1941386": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1942850": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1944314": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1945778": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1947242": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1948706": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1950170": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1951634": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1953098": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1954562": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1956026": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1957490": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1958954": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1960418": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1961882": {
+   "status": "INFEASIBLE",
+   "forced": false,
+   "nodes": 0
+  },
+  "1963346": {
+   "status": "INFEASIBLE",
+   "forced": true,
+   "nodes": 1
+  },
+  "1964810": {
+   "status": "INFEASIBLE",
+   "forced": true,
+   "nodes": 1
+  }
+ },
+ "k": [
+  -10,
+  11
+ ],
+ "open": [
+  1185962
+ ],
+ "n_sizes": 1343,
+ "nodes": 48,
+ "seconds": 18
+}

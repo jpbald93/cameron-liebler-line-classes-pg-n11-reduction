@@ -1,0 +1,12 @@
+q=11 mode=pg3test:48+61 nontrivial PG(3,q) parameters allowed: [48, 61, 74]
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+r=0: S=[0, 1, 48, 120, 121] k in [-10,11]; 1343 sizes; LP nodes 44; open [] (15s)
+   r=1 |L|=1185962: OPEN: node limit
+r=1: S=[1, 2, 74, 121, 122] k in [-10,11]; 1343 sizes; LP nodes 48; open [1185962] (17s)
+r=3: S=[61] k in [-4,6]; 1342 sizes; LP nodes 3; open [] (6s)
+r=4: no admissible solid parameter
+r=6: S=[48, 61] k in [-4,7]; 1342 sizes; LP nodes 41; open [] (7s)
+r=7: S=[61, 74] k in [-5,6]; 1342 sizes; LP nodes 41; open [] (8s)
+r=9: no admissible solid parameter
+r=10: S=[61] k in [-4,6]; 1342 sizes; LP nodes 3; open [] (7s)

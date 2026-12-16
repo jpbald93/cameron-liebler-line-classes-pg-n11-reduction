@@ -1,0 +1,39 @@
+ok sieve11 rejected (exit 1)
+Segre/CameronLieblerPG11.lean:51:2: error: Type mismatch
+  (sieve11 D).mp this
+has type
+  D % 133 = 0 ∨ D % 133 = 12 ∨ D % 133 = 18 ∨ D % 133 = 126
+but is expected to have type
+  D % 133 = 0 ∨ D % 133 = 12 ∨ D % 133 = 19 ∨ D % 133 = 126
+ok S11_table rejected (exit 1)
+  List.map S11 (List.range 12) =
+    [[40, 48, 49, 57, 64, 72, 73, 81, 0, 1, 120, 122], [41, 49, 50, 58, 65, 73, 74, 82, 1, 2, 121, 122], [],
+      [37, 42, 45, 58, 61, 66, 69, 82, 85], [40, 41, 49, 56, 64, 65, 73, 80], [], [37, 40, 45, 48, 61, 64, 69, 72, 85],
+      [37, 50, 53, 58, 61, 74, 77, 82, 85], [], [42, 49, 57, 58, 66, 73, 81, 82], [37, 40, 53, 56, 61, 64, 77, 80, 85],
+      []]
+is false
+ok comp11 rejected (exit 1)
+  ∀ p ∈ openPairs11, p ∈ openReps11 ∨ comp11 p ∈ openReps11
+is false
+Segre/CLPG11Count.lean:81:80: error: Tactic `decide` proved that the proposition
+  comp11 (0, 667584) = (1, 1297226) ∧
+    comp11 (3, 632814) = (10, 1331996) ∧ comp11 (4, 732488) = (9, 1232322) ∧ comp11 (6, 681492) = (7, 1283318)
+is false
+ok intsol11 rejected (exit 1)
+  intsol11.length = 11 ∧
+    intsol11.Nodup ∧
+      (∀ p ∈ intsol11, p ∈ openReps11) ∧
+        (List.filter (fun p => decide (p.1 = 0)) intsol11).length = 10 ∧
+          (List.filter (fun p => decide (p.1 = 0)) openReps11).length = 14
+is false
+ok harmful11 rejected (exit 1)
+Segre/CLPG11Count.lean:129:50: error: Tactic `decide` proved that the proposition
+  countHarmless = 65
+is false
+Segre/CLPG11Count.lean:148:60: error: Tactic `decide` proved that the proposition
+  coveredAux allMasks = true
+is false
+ok harmless_count rejected (exit 1)
+Segre/CLPG11Count.lean:129:50: error: Tactic `decide` proved that the proposition
+  countHarmless = 64
+is false

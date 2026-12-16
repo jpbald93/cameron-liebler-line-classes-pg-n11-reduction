@@ -1,0 +1,586 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,amsthm}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\PG}{\mathrm{PG}}
+\newcommand{\AG}{\mathrm{AG}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\Star}{\mathrm{Star}}
+\newcommand{\Line}{\mathrm{Line}}
+\newcommand{\Sys}{\Sigma}
+\newcommand{\lean}[1]{\texttt{#1}}
+\setlength{\emergencystretch}{2em}
+
+\title[Cameron--Liebler line classes of $\PG(n,11)$]{Cameron--Liebler line classes of $\PG(n,11)$, $n\ge4$: a certified reduction to forty-nine configurations}
+\author{Josh Bald}
+\date{16 December 2026 (Draft v3)}
+\subjclass[2020]{51E20, 05B25, 05E30, 90C10}
+\keywords{Cameron--Liebler line class, Boolean degree one function, Grassmann graph, Farkas certificate}
+
+\begin{document}
+\begin{abstract}
+A Cameron--Liebler line class of $\PG(n,q)$ is a set of lines whose characteristic vector lies in the row space of
+the point--line incidence matrix; equivalently, a Boolean degree one function on the Grassmann graph $J_q(n+1,2)$.
+For $n\ge4$ only the trivial classes are believed to exist. This is known for $q\le5$, for $q=7,8$, and, assuming
+an unrefereed computation, for $q=9$. We apply the certified counting method of the author's earlier work to the next
+order, $q=11$. A class of $\PG(4,11)$ has a \emph{residue} $r$ (all planes contain $\equiv r\pmod{12}$ lines of
+the class) and a size $|\cL|$. Of the $10\,738$ pairs $(r,|\cL|)$ that are a priori possible:
+\begin{itemize}
+\item a divisibility sieve removes $10\,412$;
+\item exact Farkas certificates refute $228$ more;
+\item $98$ pairs remain, $49$ up to complementation.
+\end{itemize}
+So every Cameron--Liebler line class of $\PG(n,11)$, $n\ge4$, is trivial unless one of these $49$ explicit
+configurations is realised. For $11$ of the $49$ we show that counting alone cannot do better: the counting system
+has non-negative integer solutions there. We find them in lattice coordinates reduced with respect to the shape of
+the feasible region, and check them exactly. We also prove a conditional result. The parameters $48$ and $61$ are
+realised by known classes of $\PG(3,11)$. If at most one further parameter (up to complement) is realised, and it is
+not $37$ or $49$, then every class of $\PG(n,11)$, $n\ge4$, is trivial. More generally, we list $22$ minimal sets
+of parameters; if no such set is realised in $\PG(3,11)$, the case $q=11$ follows. The input on $\PG(3,11)$ is a certified
+list of the possible parameters of its classes, which we re-check. The sieve and the parameter tables are
+formalised in Lean~4. New in this version: the line-flag system, solved by decomposition over line types, has a
+feasible linear relaxation at $42$ of the $49$ configurations and an infeasible one at $7$.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Let $q$ be a prime power and $n\ge3$. A set $\cL$ of lines of $\PG(n,q)$ is a \emph{Cameron--Liebler line class} if
+its characteristic vector lies in the real row space of the point--line incidence matrix \cite{CL82,P91,Dru98}. These
+are the Boolean degree one functions on $J_q(n+1,2)$ \cite{FI19,Ih24}. The \emph{trivial} classes are:
+\begin{itemize}
+\item $\emptyset$;
+\item a point-star $\Star(P)$;
+\item the set $\Line(H)$ of lines in a hyperplane;
+\item $\Star(P)\cup\Line(H)$ with $P\notin H$;
+\item the complements of all of these.
+\end{itemize}
+In $\PG(3,q)$ many non-trivial classes are known \cite{BD99,FMX15,FMRXZ21,Ih24}. For $n\ge4$ none is known, and it is
+conjectured that there are none \cite{CL82,FI19}.
+
+The conjecture is known in the following cases:
+\begin{itemize}
+\item $q=3$ (Drudge \cite{Dru98}), $q=4$ (Gavrilyuk--Mogilnykh \cite{GMo14}) and $q=5$ (Matkin and Gavrilyuk
+\cite{Mat18,GaMa18}); Filmus and Ihringer treat $q\le5$ with general $k$ \cite{FI19};
+\item $q=7$ and $q=8$, in our earlier paper \cite{CL8};
+\item $q=9$, assuming an unrefereed computer result of Marshall \cite{Mar26,CL8,PA};
+\item $n$ large compared with $q$ (Ihringer \cite{Ih23}), with a non-explicit bound; the recent structural results of
+Filmus and Ihringer \cite{FI26} also concern large dimensions only.
+\end{itemize}
+So $q=11$ is the smallest open prime order.
+
+\begin{theorem}\label{thm:main}
+Let $\cL$ be a Cameron--Liebler line class of $\PG(4,11)$ with residue $r$, and suppose that some solid section of
+$\cL$ is non-trivial. Then $r\in\{0,1,3,4,6,7,9,10\}$, and $(r,|\cL|)$ is one of the $98$ pairs of
+Table~\ref{tab:open}, or the complement of one of them.
+\end{theorem}
+
+\begin{corollary}\label{cor:main}
+If none of the $49$ configurations of Table~\ref{tab:open} is realised by a class of $\PG(4,11)$, then every
+Cameron--Liebler line class of $\PG(n,11)$, $n\ge4$, is trivial. The same then holds for Boolean degree one functions
+on $J_{11}(n,k)$ with $n\ge5$ and $2\le k\le n-2$. It also holds for Cameron--Liebler line classes of $\AG(n,11)$:
+such a class is then empty, the set of lines through a point, its complement, or the set of all lines.
+\end{corollary}
+
+\emph{What is used.} About $\PG(3,11)$ we use:
+\begin{itemize}
+\item the classification of classes with parameter $x\le2$ \cite{CL82,P91};
+\item Metsch's theorem that there is no class with $2<x\le q$ \cite{Met10};
+\item the modular equality of Gavrilyuk and Metsch \cite{GaMe14};
+\item Theorem~D(d) of \cite{CL8}: a non-trivial class of $\PG(3,11)$ has parameter $x$ or $122-x$ in
+$\{37,40,41,42,45,48,49,50,53,56,57,58,61\}$.
+\end{itemize}
+Theorem~D(d) is proved in \cite{CL8} by exact Farkas certificates. We re-check them, and they are included in our
+supplement. The reduction from $\PG(4,11)$ to integer systems is Theorem~B of \cite{CL8}, valid for every $q$; we
+recall it in Section~\ref{sec:prelim}.
+
+\emph{The remaining configurations.} For $q=7$ and $q=8$, the pairs left by single Farkas certificates were closed
+by certified bound tightening and branch and bound \cite{CL8}. For $q=11$ this is impossible at many pairs:
+\begin{theorem}\label{thm:intsol}
+At the $11$ pairs of Table~\ref{tab:intsol}, among them $10$ of the $14$ open pairs with $r=0$, the counting system
+$\Sys_{11}(r,S_r,|\cL|)$ has a non-negative integer solution with non-trivial solid parameters.
+\end{theorem}
+So these configurations are not counting artefacts that a stronger solver would remove. Closing them needs finer
+information, as it did for $q=9$ \cite[Sec.~11]{CL8}. The natural candidate is the line-flag system of
+\cite[Sec.~11]{CL8}, which has $350\,000$ to $540\,000$ unknowns here. Decomposing it by line type, we can solve its
+linear relaxation in minutes (Section~\ref{sec:dw}). Most line types turn out to be impossible, and the relaxation is
+infeasible at $7$ of the $49$ representatives but feasible at the other $42$, which therefore need integrality or new
+information.
+
+\emph{Which classes of $\PG(3,11)$ matter.} Let $A_{11}\subseteq X_{11}$ (Theorem~\ref{thm:D} below) be the set of
+$x$ such that $\PG(3,11)$ has a Cameron--Liebler line class with parameter $x$ or $122-x$. Known constructions give
+$48,61\in A_{11}$ \cite{FMRXZ21,BD99}, and no other element of $A_{11}$ is known.
+\begin{theorem}\label{thm:cond}
+If $A_{11}\subseteq\{48,61,a\}$ for some $a\in X_{11}\setminus\{37,49\}$, then every Cameron--Liebler line class of
+$\PG(n,11)$, $n\ge4$, is trivial, and the other conclusions of Corollary~\ref{cor:main} hold.
+\end{theorem}
+In particular the conjecture for $q=11$ holds if the known parameters are the only ones. Section~\ref{sec:need}
+lists the sets of parameters for which our certificates do not suffice.
+
+\section{Preliminaries}\label{sec:prelim}
+
+We follow \cite{CL8}. Let $\theta_d=(q^{d+1}-1)/(q-1)$. For $q=11$:
+\begin{itemize}
+\item $\theta_2=133=7\cdot19$, $\theta_3=1464$ and $\theta_4=16105$;
+\item $\PG(4,11)$ has $16105$ points and $16105$ solids;
+\item it has $1\,964\,810$ lines and as many planes.
+\end{itemize}
+A Cameron--Liebler line class $\cL$ of $\PG(4,q)$ has unique rational point weights $c_P$ with
+$\chi_\cL(\ell)=\sum_{P\in\ell}c_P$ for every line $\ell$. Let $C=\sum_Pc_P$; then $|\cL|=\theta_3C$. Every solid
+section is a class of $\PG(3,q)$, with parameter $x_T=\sum_{P\in T}c_P$.
+
+\begin{lemma}[{\cite[Lemmas~2.2, 2.3]{CL8}}]\label{lem:residue}
+There is $r\in\{0,\dots,q\}$, the \emph{residue}, such that every plane contains $\equiv r\pmod{q+1}$ lines of $\cL$,
+and $C+qr/(q+1)\in\mathbb Z$. Every point has an integer \emph{index} $k_P$ with $q(q+1)c_P=(q+1)k_P-r$.
+\end{lemma}
+
+By the modular equality applied inside each solid, every solid parameter $x$ satisfies $r\in R_q(x)$, where $R_q(x)$
+is the set of residues $m\bmod(q+1)$ with $\binom x2+m(m-x)\equiv0$. The \emph{admissible set} $S_r$ consists of:
+\begin{itemize}
+\item the non-trivial parameters left by Metsch's theorem and Theorem~D(d) with $r\in R_q(x)$;
+\item the trivial parameters whose classes have residue $r$; these are $0,1,q^2-1,q^2$ for $r=0$, and
+$1,2,q^2,q^2+1$ for $r=1$ \cite[Sec.~2.3]{CL8}.
+\end{itemize}
+The counting system $\Sys_q(r,S,L)$ of \cite[Definition~3.4]{CL8} has non-negative integer unknowns:
+\begin{itemize}
+\item the numbers $n_k$ of points of index $k$, $N_x$ of solids with parameter $x\in S$, and $M_j$ of planes with
+$(q+1)j+r$ lines of $\cL$;
+\item the numbers $a_{k,x}$, $b_{k,j}$, $e_{x,j}$ of incident point--solid, point--plane and plane--solid pairs of
+each type.
+\end{itemize}
+Its equations are:
+\begin{itemize}
+\item global moment identities up to order four, which come from the Boolean identity $\chi_\cL^2=\chi_\cL$;
+\item local moment identities around each point;
+\item the moment identities inside solids and planes;
+\item the incidence identities;
+\item for trivial parameters, the exact distributions of indices and plane types.
+\end{itemize}
+
+\begin{theorem}[{\cite[Theorem~B]{CL8}}]\label{thm:B}
+Let $\cL$ be a class of $\PG(4,q)$ with residue $r$. If every solid section of $\cL$ is trivial, then $\cL$ is trivial.
+If some solid section is non-trivial, then $\Sys_q(r,S_r,|\cL|)$, together with $\sum_{x\text{ non-trivial}}N_x\ge1$,
+has a non-negative integer solution.
+\end{theorem}
+
+The system was validated in \cite{CL8} on all trivial classes of $\PG(4,2)$ and $\PG(4,3)$, where every unknown was
+computed from the geometry and every equation checked exactly. Its rows are generated by the same code for every $q$.
+
+\section{The parameters of $\PG(3,11)$}\label{sec:pg3}
+
+\begin{theorem}[{\cite[Theorem~D(d)]{CL8}}]\label{thm:D}
+A Cameron--Liebler line class of $\PG(3,11)$ with parameter $2<x<120$ has $x$ or $122-x$ in
+\[X_{11}=\{37,40,41,42,45,48,49,50,53,56,57,58,61\}.\]
+\end{theorem}
+
+The proof in \cite{CL8} works as follows. By Metsch's theorem and the modular equality, the parameters $12\le x\le61$
+with $R_{11}(x)\ne\emptyset$ are those of $X_{11}$ together with $13,16,17,18,21,24,25,26,29,32,33,34$. For each of
+these twelve and each residue $\nu\in R_{11}(x)$, the line-pattern system $\Pi_{11}(x,\nu)$ has an infeasible linear
+relaxation; this gives $32$ exact Farkas certificates. Each certificate is supported on $14$ to $162$ rows of systems
+with up to $6718$ patterns, and has multipliers of at most $199$ bits. Our supplement contains these certificates and
+re-checks them with the checker of \cite{CL8} (about five minutes). The parameters $48=(q+1)^2/3$ and $61=(q^2+1)/2$ are
+realised by known classes \cite{FMRXZ21,BD99}.
+
+Table~\ref{tab:S} lists the admissible sets $S_r$. Four residues are impossible.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+$r$ & $S_r$ (trivial types in bold) & index range\\
+\midrule
+$0$ & $\mathbf0,\mathbf1,40,48,49,57,64,72,73,81,\mathbf{120},\mathbf{121}$ & $[-10,11]$\\
+$1$ & $\mathbf1,\mathbf2,41,49,50,58,65,73,74,82,\mathbf{121},\mathbf{122}$ & $[-10,11]$\\
+$3$ & $37,42,45,58,61,66,69,82,85$ & $[-6,8]$\\
+$4$ & $40,41,49,56,64,65,73,80$ & $[-6,8]$\\
+$6$ & $37,40,45,48,61,64,69,72,85$ & $[-6,8]$\\
+$7$ & $37,50,53,58,61,74,77,82,85$ & $[-6,8]$\\
+$9$ & $42,49,57,58,66,73,81,82$ & $[-6,8]$\\
+$10$ & $37,40,53,56,61,64,77,80,85$ & $[-6,8]$\\
+$2,5,8,11$ & $\emptyset$ & --\\
+\bottomrule
+\end{tabular}
+\caption{Admissible solid parameters in $\PG(4,11)$ by residue (Lean: \lean{S11\_table}, \lean{S11\_empty}).}\label{tab:S}
+\end{table}
+
+\section{Certificates}\label{sec:cert}
+
+By Lemma~\ref{lem:residue}, $C=t-11r/12$ with $t\in\mathbb Z$. Put $D=12C\in\mathbb Z$. Then:
+\begin{itemize}
+\item residues $0$ and $1$ have $1343$ possible sizes each, and the other six possible residues $1342$ each;
+\item in all there are $10\,738$ pairs $(r,|\cL|)$.
+\end{itemize}
+
+\begin{lemma}[Sieve]\label{lem:sieve}
+For a class of $\PG(4,11)$, $133\mid D(12-D)$; equivalently, $D\equiv0,12,19,126\pmod{133}$.
+\end{lemma}
+\begin{proof}
+By \cite[Lemma~5.1]{CL8}, $\theta_2\mid D(q+1-D)$ for every $q$. This is the integrality of the second moment of the
+point weights. For $133=7\cdot19$ the four solutions follow by the Chinese remainder theorem. (Lean:
+\lean{theta2\_dvd}, \lean{sieve11}, \lean{sieve11\_of\_moment}.)
+\end{proof}
+
+In the computation, the sieve appears as a non-integral right-hand side of the second-moment equation of $\Sys_{11}$.
+It removes exactly the $10\,412$ pairs excluded by Lemma~\ref{lem:sieve}. For each of the remaining $326$ pairs we
+build $\Sys_{11}(r,S_r,|\cL|)$ (with the non-triviality row at sizes of trivial classes) and solve its linear
+relaxation with HiGHS. For $228$ pairs it is infeasible. A dual ray, converted to exact rationals, is then a Farkas
+certificate: it is checked in exact rational arithmetic, and its integer multipliers have at most $147$ bits.
+
+The remaining $98$ pairs are those of Table~\ref{tab:open}, where the computation stopped at its node or time limit.
+In lattice coordinates the LP relaxation solves to optimality for $48$ of the $49$ representatives; for
+$(4,1234640)$ HiGHS returns no status (Section~\ref{sec:open}). The checker of \cite{CL8} re-builds every system from scratch and
+re-checks every certificate. It reports all $10\,640$ refutations valid, and lists exactly these $98$ pairs as open.
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{@{}rl@{}}
+\toprule
+$r$ & $|\cL|$ (with $C=|\cL|/1464$)\\
+\midrule
+$0$ & $667584\ (456)$, $696864\ (476)$, $778848\ (532)$, $780312\ (533)$, $862296\ (589)$, $891576\ (609)$, $973560\ (665)$,\\
+& $975024\ (666)$, $1057008\ (722)$, $1086288\ (742)$, $1168272\ (798)$, $1169736\ (799)$, $1251720\ (855)$, $1281000\ (875)$\\
+$3$ & $632814$, $634278$, $716262$, $745542$, $910974$, $940254$, $1022238$, $1023702$, $1105686$, $1134966$, $1300398$, $1329678$\\
+$4$ & $732488$, $761768$, $843752$, $845216$, $927200$, $956480$, $1038464$, $1039928$, $1121912$, $1151192$, $1233176$, $1234640$\\
+$6$ & $681492$, $682956$, $764940$, $794220$, $959652$, $988932$, $1070916$, $1072380$, $1154364$, $1183644$, $1349076$\\
+\bottomrule
+\end{tabular}
+\caption{The $49$ pairs, up to complementation, with feasible LP relaxation. The complement of a class with residue
+$r$ and size $|\cL|$ has residue $1-r$ and size $1964810-|\cL|$. This gives the $49$ further pairs with
+$r\in\{1,10,9,7\}$, which were computed separately and agree.}\label{tab:open}
+\end{table}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Let $\cL$ be a class with residue $r$ and a non-trivial solid section.
+\begin{itemize}
+\item By Theorem~\ref{thm:D} and the modular equality, every solid parameter lies in $S_r$. So $r\notin\{2,5,8,11\}$
+by Table~\ref{tab:S}.
+\item By Theorem~\ref{thm:B}, $\Sys_{11}(r,S_r,|\cL|)$ with the non-triviality row has a non-negative integer
+solution.
+\item For every pair not in Table~\ref{tab:open} and not the complement of one, we have shown that no such solution
+exists: by Lemma~\ref{lem:sieve}, or by an exact Farkas certificate.
+\end{itemize}
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:main}]
+Suppose none of the configurations is realised. If a class of $\PG(4,11)$ had a non-trivial solid section, then by
+Theorem~\ref{thm:main} it would realise one of them. So every solid section is trivial, and $\cL$ is trivial by
+Theorem~\ref{thm:B}. For $n\ge5$ and the Grassmann graphs, $J_{11}(5,2)$ is then degree-one trivial, and this passes
+to $J_{11}(a,b)$ for all $a,b\ge2$ with $a+b\ge5$ \cite[Prop.~4.1, Lemma~4.2, Cor.~4.3]{Fil26}, as in
+\cite[proof of Theorem~A]{CL8}. The affine statement follows from \cite[Thm.~1.2]{DIMS21}.
+\end{proof}
+
+\section{The remaining configurations}\label{sec:open}
+
+\emph{Structure.} In each residue class the open sizes come in a regular pattern. For $r=0$, the values of
+$C=|\cL|/1464$ are symmetric about $665.5$, and they fill all four classes of $D=12C$ modulo $133$ allowed by
+Lemma~\ref{lem:sieve}. The other residues behave in the same way. All open pairs lie in the middle range
+$0.31\le|\cL|/1964810\le0.69$, away from the sizes of trivial classes.
+
+\subsection{Integer solutions of the counting system}
+We use the lattice reformulation of \cite[Sec.~5.3]{CL8}. Let $Az=b$ be the equations of $\Sys_{11}$. Every integer
+solution is $z=z_0+Q^{\mathsf T}w$ with $w\in\mathbb Z^d$, where $z_0$ is one integer solution and the rows of $Q$ are
+a basis of the integer kernel of $A$. The lattice dimension $d$ is $161$ for $r=0$, $156$ for $r=3,6$ and $144$ for
+$r=4$. The bounds $0\le z\le u$ and the inequalities become a polytope $P\subset\mathbb R^d$, and integer solutions of
+$\Sys_{11}$ are the integer points of $P$.
+
+In the coordinates $w$, the polytope $P$ is long and thin in many directions, and branch and bound or CP-SAT make no
+progress. We therefore change the basis of $\mathbb Z^d$ once more, now adapted to the shape of $P$.
+\begin{enumerate}[label=(\arabic*)]
+\item Sample about $400$ vertices of $P$ by optimising random linear objectives, and let $\Sigma$ be their
+covariance matrix.
+\item LLL-reduce $\mathbb Z^d$ with respect to the quadratic form $c\mapsto c^{\mathsf T}\Sigma c$. The reduced basis
+consists of integer directions $c$ along which $P$ is narrow.
+\item In these coordinates $v=Uw$ ($U$ unimodular), compute the range of each $v_i$ over $P$ and solve the integer
+program with HiGHS \cite{HH18}.
+\end{enumerate}
+This follows Aardal, Hurkens and Lenstra \cite{AHL00}, who reduce with respect to the equations and the box; here
+the reduction uses the shape of $P$ itself \cite{LLL82}. At $(0,667584)$, after certified bound tightening
+(Section~\ref{sec:lobbt}), the narrowest direction we found has width about $30$ and the median width is about
+$10^5$. So $P$ is wide in every direction we tested, and integer points are easy to find. Without bound tightening,
+the integer program was solved in under ten minutes at each pair of Table~\ref{tab:intsol}. Each solution
+is mapped back to the unknowns of $\Sys_{11}$ and checked against every row and every bound in exact integer
+arithmetic (\texttt{check\_intsol.py}). This proves Theorem~\ref{thm:intsol}. At $(0,696864)$, $(0,1168272)$ and
+$(0,1251720)$ the search stopped at its time limit, and we did not run it at the other open pairs.
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{@{}rll@{}}
+\toprule
+$(r,|\cL|)$ & indices & solids by parameter (trivial parameters omitted)\\
+\midrule
+$(0,667584)$ & $-2,\dots,6$ & $N_{40}=13801$, $N_{48}=1920$, $N_{49}=65$, $N_{57}=102$, $N_{64}=3$, $N_{72}=86$, $N_{73}=93$, $N_{81}=6$\\
+$(0,862296)$ & $-2,\dots,4$ & $N_{40}=5$, $N_{48}=292$, $N_{49}=7451$, $N_{57}=7892$, $N_{64}=5$, $N_{72}=445$, $N_{73}=4$, $N_{81}=3$\\
+$(0,1086288)$ & $-3,\dots,3$ & $N_{40}=2$, $N_{48}=10$, $N_{49}=407$, $N_{57}=29$, $N_{64}=7960$, $N_{72}=7457$, $N_{73}=191$, $N_{81}=40$\\
+$(3,632814)$ & $-2,\dots,6$ & $N_{37}=11950$, $N_{42}=423$, $N_{45}=3540$, $N_{58}=8$, $N_{61}=31$, $N_{66}=86$, $N_{69}=8$, $N_{85}=59$\\
+\midrule
+\multicolumn{3}{@{}l}{The other pairs: $(0,L)$ for $L\in\{778848,780312,891576,973560,975024,1057008,1169736\}$.}\\
+\bottomrule
+\end{tabular}
+\caption{Integer solutions of $\Sys_{11}$ (Theorem~\ref{thm:intsol}); all unknowns are in the supplement
+(\texttt{runs/intsol}).}\label{tab:intsol}
+\end{table}
+
+The solutions use many parameters at once, and they are generic points of $P$ rather than structured objects. For
+$q=9$ the integer solutions at the open pairs pointed to sets of type $(2,5)$ and affine sets of type $(3,6)$
+\cite[Sec.~11]{CL8}. We see no such structure here.
+
+\subsection{Line types and solid sections}
+The line-flag system of \cite[Sec.~11]{CL8} adds to $\Sys_q$ the numbers $\ell_t$ of lines of each \emph{index type}
+$t$, the multiset of the indices of the points of a line. It also adds the numbers $\mu_{t,x}$, $\lambda_{t,j}$ and
+$\nu_{t,x,j}$ of incident pairs line--solid and line--plane and of flags line--plane--solid, with equations
+(F1)--(F4) there. Among them is the pattern condition: a line of type $t$ lies in a solid of parameter $x$ only if
+the line pattern of \cite{GaMa18} allows it.
+
+\begin{proposition}\label{prop:ls}
+At $(0,667584)$ the subsystem of the line-flag system formed by $\Sys_{11}$, the line types, and the line--solid pairs
+$\mu_{t,x}$ (equations (F1), the two $\mu$-equations of (F2) and the solid equations of (F4) in \cite{CL8}) has a
+non-negative rational solution.
+\end{proposition}
+
+SoPlex \cite{GSW16} found such a solution in exact rational arithmetic, on $34\,549$ equations in $61\,664$
+unknowns, in five to thirteen minutes. The solution has $263$ non-zero entries; it is in the supplement and is
+re-checked row by row by \texttt{check\_ls.py}.
+
+\subsection{The line-flag system by decomposition}\label{sec:dw}
+The full line-flag system is large: $346\,806$ unknowns and $262\,492$ equations at $(0,667584)$, and between
+$11\,473$ and $48\,658$ line types at the open pairs. Neither HiGHS (dual simplex, $15$ minutes) nor SoPlex
+(floating-point simplex, $40$ minutes and $10^5$ iterations) solved its linear relaxation directly. But it has a block
+structure. The equations (F2) and (F3) of \cite{CL8} involve only the unknowns $\ell_t$, $\mu_{t,\cdot}$,
+$\lambda_{t,\cdot}$, $\nu_{t,\cdot,\cdot}$ of one line type $t$, and they are homogeneous. The other equations (those of
+$\Sys_{11}$, (F1) and (F4)) link the line types; there are only $876$ to $1315$ of them.
+
+\emph{Most line types cannot occur.} If the block equations of $t$ have no non-negative real solution with $\ell_t=1$,
+then $\ell_t=0$ in every solution, and with it all unknowns of $t$. At the open pairs this applies to all but $1181$ to
+$2895$ line types; at $(0,667584)$, to $15\,189$ of the $16\,916$. (These counts come from one small linear program per
+line type, in floating point; the certificates below do not use them.)
+
+\emph{Dantzig--Wolfe decomposition.} The master problem has the linking equations, the unknowns of $\Sys_{11}$, one
+column for each generated point of a block (normalised by $\ell_t=1$), and artificial variables; pricing is one small
+linear program per line type. This solves the linear relaxation of the line-flag system in one to six minutes per
+pair. In floating point, it is infeasible at the seven pairs
+\[(0,696864),\ (3,632814),\ (3,1134966),\ (4,732488),\ (4,1121912),\ (6,1183644),\ (6,1349076),\]
+and feasible at the other $42$ representatives (phase-one value below $10^{-7}$). So the line-flag system can close at
+most these seven configurations; the other $42$ need integrality or new information.
+
+\emph{Exact certificates.} The floating-point duals of the master are not accurate enough for a certificate: the
+bound $\ell_t\le1\,964\,810$ magnifies every rounding error in a block. We therefore solve the \emph{reduced} system
+(the line types above and the block unknowns that vanish in every block point removed; about $80\,000$ unknowns and
+$47\,000$ equations) exactly with SoPlex, keep its multipliers on the linking equations, and recompute the multipliers
+of every block exactly from a small linear program. The result is a Farkas certificate for the full line-flag
+system, checked by \texttt{check\_certs.py} like the certificates of \cite{CL8}. At the time of writing these exact solves, one single-threaded SoPlex run per pair, had run for more
+than an hour at $(0,696864)$ and $(3,632814)$ without finishing, so the seven pairs remain in Table~\ref{tab:open}.
+
+\emph{A warning about floating point.} The interior-point solver of HiGHS reported the full line-flag system
+infeasible at all $14$ open pairs with $r=0$, in about a minute each; by the decomposition, $13$ of these $14$ are
+feasible. It reported the same for the subsystem of
+Proposition~\ref{prop:ls}, which is feasible. At this size and with numbers up to $10^{11}$, a floating-point
+infeasibility status carries no weight. None of our results depends on one: every refutation is an exact
+certificate, and every feasibility claim is an exact solution or an exact solve.
+
+\subsection{Certified bound tightening in lattice coordinates}\label{sec:lobbt}
+Bound tightening \cite[Sec.~5.3]{CL8} proves bounds $z_j\le U$ by showing that $z_j\ge U+1$ has no real solution. In
+\cite{CL8} each bound was certified by an exact SoPlex solve; on $\Sys_{11}$ this takes one to two minutes per bound.
+We now certify bounds from floating-point information, in the $w$-coordinates. HiGHS maximises $z_j$ over $P$. At the
+optimal basis, $d$ constraints of $P$ are active. We solve the $d\times d$ system $\sum_iy_ia_i=Q_{\cdot j}$ on these
+constraints exactly (FLINT). Then $z_j\le(z_0)_j+\sum_{y_i>0}y_iu_i+\sum_{y_i<0}y_il_i$ for every real point, where
+$l_i,u_i$ are the bounds of constraint $i$. The bound is accepted only if this exact value is less than $U+1$. A pass
+over all unknowns takes one to three minutes. Table~\ref{tab:lobbt} shows the fixpoints at four pairs. No pair is
+closed, in line with Theorem~\ref{thm:intsol}.
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$(r,|\cL|)$ & certified bounds & unknowns fixed & time & reduced dimension\\
+\midrule
+$(0,667584)$ & $399$ & $84$ of $484$ & $92$\,s & $123$\\
+$(0,696864)$ & $394$ & $113$ of $484$ & $104$\,s & --\\
+$(0,778848)$ & $404$ & $58$ of $484$ & $150$\,s & --\\
+$(0,780312)$ & $405$ & $57$ of $484$ & $174$\,s & --\\
+\bottomrule
+\end{tabular}
+\caption{Certified bound tightening in lattice coordinates (\texttt{lobbt.py}): all four runs end at a feasible
+fixpoint.}\label{tab:lobbt}
+\end{table}
+
+\subsection{How to finish}
+Three routes remain.
+\begin{itemize}
+\item \emph{The line-flag system.} The seven pairs of Section~\ref{sec:dw} are candidates for exact certificates, since their relaxation is infeasible in floating point. At the
+other $42$ its linear relaxation is feasible, so integrality must be used: every unknown is a count. The block
+structure helps here too, since each line type has few admissible block points.
+\item \emph{Solid types.} Use the Dantzig--Wolfe method of \cite{PA}: one column per possible index distribution of a
+solid, with exact pricing.
+\item \emph{Classes of $\PG(3,11)$.} By Theorem~\ref{thm:need}, the case $q=11$ is settled by any result showing
+that $A_{11}\setminus\{48,61\}$ contains none of the sets of Table~\ref{tab:harm}, for example a classification of
+the classes of $\PG(3,11)$ with parameters $37$ and $49$ together with suitable pairs.
+\end{itemize}
+
+\section{Which classes of $\PG(3,11)$ are needed}\label{sec:need}
+
+For a set $A\subseteq X_{11}$ let $S_r(A)$ consist of the parameters $x$ with $x$ or $122-x$ in $A$ and
+$r\in R_{11}(x)$, together with the trivial parameters of residue $r$. If every non-trivial solid section of a class
+has its parameter (up to complement) in $A$, then the counts of the class satisfy $\Sys_{11}(r,S_r(A),|\cL|)$: the
+derivation in \cite{CL8} only needs $S$ to contain every parameter that occurs, and the unknowns of the other
+parameters are zero. In particular the system for a smaller $A$ is the system for a larger $A$ with some unknowns set
+to zero, so a refutation for $A$ covers every subset of $A$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:cond}]
+We ran the pipeline of Section~\ref{sec:cert} for the ten sets $A=\{48,61\}$ and $A=\{48,61,a\}$ with
+$a\in\{40,41,42,45,50,53,56,57,58\}$, for all residues (branch and bound with at most six nodes, exact Farkas
+certificates at the leaves). Every pair $(r,L)$ is refuted, except $(1,1185962)$ for each $A$. This pair is the
+complement of $(0,778848)$, which is refuted for the same $A$; since the set $A\cup(122-A)$ is closed under
+complements, the complement of a class realising $(1,1185962)$ would realise $(0,778848)$. The checker
+\texttt{check\_certs.py} re-builds all systems and re-checks all certificates, including this complementation step;
+its verdict is ``all pairs certified'' for each of the ten sets. So under the hypothesis every solid section is
+trivial, and we conclude as in the proof of Corollary~\ref{cor:main}.
+\end{proof}
+
+Theorem~\ref{thm:cond} is the simplest case of the following statement. Call a set $F\subseteq
+X_{11}\setminus\{48,61\}$ \emph{harmful for residue $r$} if the pipeline with $A=\{48,61\}\cup F$ leaves some pair
+$(r,L)$ open. Only the parameters $x$ with $r\in R_{11}(x)\cup R_{11}(122-x)$ are relevant for $r$; there are six or
+seven for each residue. For $r\in\{0,3,4,6\}$ (one of each complementary pair) we tested the sets of relevant
+parameters in order of size, skipping supersets of harmful sets, until every set was either tested or contained a
+harmful one. This took $162$ runs of the pipeline, each for a single residue and under a minute. Table~\ref{tab:harm}
+lists the minimal harmful sets, over all residues.
+
+\begin{theorem}\label{thm:need}
+If $A_{11}\setminus\{48,61\}$ contains none of the sets of Table~\ref{tab:harm}, then every Cameron--Liebler line
+class of $\PG(n,11)$, $n\ge4$, is trivial.
+\end{theorem}
+Among the $2^{11}$ subsets of $X_{11}\setminus\{48,61\}$, $65$ contain no set of Table~\ref{tab:harm}. The maximal ones
+are the $3$-sets and $4$-sets
+\[\begin{gathered}\{41,42,45,56\},\ \{41,42,45,58\},\ \{41,45,56,58\},\ \{41,53,56,58\},\ \{42,45,56,57\},\
+\{42,45,56,58\},\\ \{41,42,53\},\ \{41,45,53\},\ \{42,50,53\},\ \{42,50,56\},\ \{42,53,57\},\ \{45,53,57\},\
+\{50,53,56\},\ \{53,56,57\}\end{gathered}\]
+and the pairs $\{40,42\}$, $\{40,45\}$, $\{40,56\}$. For example, every class of $\PG(n,11)$, $n\ge4$, is trivial if
+every class of $\PG(3,11)$ has a parameter in $\{0,1,2,42,45,48,56,58,61,64,66,74,77,80,120,121,122\}$.
+\begin{proof}
+Let $\cL$ be a class with residue $r$. Replacing $\cL$ by its complement if necessary, we may assume $r\in\{0,3,4,6\}$
+(the complement has residue $1-r$, and the set of parameters is closed under complements). Let $U_r$ be the set of
+parameters relevant for $r$. Then $A_{11}\cap U_r$ contains no set harmful for $r$, so it lies in a maximal such set
+$M$. The search ran the pipeline for every maximal $M$, and it refuted every pair with residue $r$; the certificates
+are re-checked by \texttt{check\_certs.py}. Since $S_r(A_{11})\subseteq S_r(\{48,61\}\cup M)$, the class has only
+trivial solid sections, and it is trivial.
+\end{proof}
+
+%HARMTABLE-BEGIN
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{@{}lp{0.78\textwidth}@{}}
+\toprule
+size & minimal harmful sets $F$ (residues $r$ at which $F$ leaves pairs open)\\
+\midrule
+$1$ & $\{37\}$\,(6), $\{49\}$\,(0)\\
+$2$ & $\{40,41\}$\,(0), $\{40,50\}$\,(0,6), $\{40,53\}$\,(6), $\{40,57\}$\,(0), $\{40,58\}$\,(0), $\{41,50\}$\,(0), $\{41,57\}$\,(0), $\{45,50\}$\,(6), $\{50,57\}$\,(0), $\{50,58\}$\,(0,6), $\{57,58\}$\,(0)\\
+$3$ & $\{40,42,45\}$\,(3), $\{40,42,56\}$\,(3), $\{40,45,56\}$\,(3), $\{42,45,53\}$\,(3), $\{42,53,56\}$\,(3), $\{42,53,58\}$\,(3), $\{45,53,56\}$\,(3), $\{45,53,58\}$\,(3)\\
+$4$ & $\{41,42,56,58\}$\,(4)\\
+\bottomrule
+\end{tabular}
+\caption{The minimal sets $F\subseteq X_{11}\setminus\{48,61\}$ for which the pipeline with $A=\{48,61\}\cup F$ leaves pairs open, over all residues (the residues $r\in\{0,3,4,6\}$ represent the complementary pairs). Every set of parameters containing none of them is covered by Theorem~\ref{thm:need}.}\label{tab:harm}
+\end{table}
+%HARMTABLE-END
+
+The sets in Table~\ref{tab:harm} are harmful for our certificates, which does not mean that the corresponding
+configurations exist. With the pipeline settings of Section~\ref{sec:cert} we used at most six branch-and-bound nodes
+per pair. Several open pairs may close with deeper search, which would only shorten the table.
+
+\section{Formalisation and verification}\label{sec:verif}
+
+\emph{Lean.} The module \texttt{CameronLieblerPG11} (Lean~4.25, Mathlib v4.25.0) contains:
+\begin{itemize}
+\item \lean{theta2\_dvd} (the sieve for every $q$), \lean{sieve11} and \lean{sieve11\_of\_moment};
+\item the table of residues $R_{11}(x)$ and the admissible sets \lean{S11\_table}, including \lean{S11\_empty}
+(residues $2,5,8,11$ are impossible);
+\item \lean{X11\_complement}.
+\end{itemize}
+It has no \texttt{sorry} and uses only the standard axioms.
+
+\emph{Exact checks.}
+\begin{itemize}
+\item Every Farkas certificate for $\PG(4,11)$ is re-checked by \texttt{check\_certs.py} from \cite{CL8}, against
+systems rebuilt from scratch.
+\item The $32$ certificates of Theorem~\ref{thm:D} are re-checked by \texttt{check\_gm.py}.
+\item The sieve count is cross-checked against Lemma~\ref{lem:sieve}: exactly $326$ of the $10\,738$ pairs satisfy
+it.
+\item The integer solutions of Theorem~\ref{thm:intsol} are checked by \texttt{check\_intsol.py}: every value is an
+integer within its bounds, every row of $\Sys_{11}$ holds exactly, and some non-trivial parameter occurs.
+\item The conditional runs of Section~\ref{sec:need} are re-checked by \texttt{check\_certs.py}, for all residues
+(Theorem~\ref{thm:cond}) or for the residue of the run (Theorem~\ref{thm:need}).
+\end{itemize}
+
+\emph{Dependencies.} We rely on the following:
+\begin{itemize}
+\item the derivation of $\Sys_q$ and $\Pi_q$ in \cite{CL8}, which is a preprint and has not been refereed;
+\item the published theorems \cite{CL82,P91,Met10,GaMe14}.
+\end{itemize}
+No floating-point result is used in any proof. The floating-point steps only choose branchings, rows and
+multipliers, which are then checked exactly; Theorem~\ref{thm:intsol} rests on integer solutions checked exactly.
+
+\section*{Use of AI tools}
+The computations, the code and the first draft of this paper were produced with the assistance of Claude
+(Anthropic), in sessions directed and checked by the author. All claims of infeasibility rest on exact rational
+certificates, re-checked by independent programs included in the supplement.
+
+\begin{thebibliography}{99}
+\bibitem{AHL00} K.~Aardal, C.~A.~J.~Hurkens, A.~K.~Lenstra, Solving a system of linear Diophantine equations with
+lower and upper bounds on the variables, \emph{Math. Oper. Res.} 25 (2000) 427--442.
+\bibitem{CL8} J.~Bald, Cameron--Liebler line classes of $\PG(n,7)$ and $\PG(n,8)$, $n\ge4$: a certified reduction to
+integer programs, preprint (2026), doi:10.5281/zenodo.25093408.
+\bibitem{PA} J.~Bald, Affine two-intersection sets and Cameron--Liebler line classes, with an application to the case
+$q=9$, preprint (2026).
+\bibitem{CL7} J.~Bald, Cameron--Liebler line classes of $\PG(3,7)$: there is no class with parameter $18$, preprint
+(2026).
+\bibitem{BD99} A.~A.~Bruen, K.~Drudge, The construction of Cameron--Liebler line classes in $\PG(3,q)$,
+\emph{Finite Fields Appl.} 5 (1999) 35--45.
+\bibitem{CL82} P.~J.~Cameron, R.~A.~Liebler, Tactical decompositions and orbits of projective groups,
+\emph{Linear Algebra Appl.} 46 (1982) 91--102.
+\bibitem{DIMS21} J.~D'haeseleer, F.~Ihringer, J.~Mannaert, L.~Storme, Cameron--Liebler $k$-sets in $\AG(n,q)$,
+\emph{Electron. J. Combin.} 28(4) (2021) \#P4.11.
+\bibitem{Dru98} K.~Drudge, \emph{Extremal sets in projective and polar spaces}, PhD thesis, University of Western
+Ontario, 1998.
+\bibitem{FMRXZ21} T.~Feng, K.~Momihara, M.~Rodgers, Q.~Xiang, H.~Zou, Cameron--Liebler line classes with parameter
+$x=\frac{(q+1)^2}{3}$, \emph{Adv. Math.} 385 (2021) 107780.
+\bibitem{FMX15} T.~Feng, K.~Momihara, Q.~Xiang, Cameron--Liebler line classes with parameter $x=\frac{q^2-1}{2}$,
+\emph{J. Combin. Theory Ser. A} 133 (2015) 307--338.
+\bibitem{Fil26} Y.~Filmus, Boolean degree one functions on the Grassmann scheme, arXiv:2606.23465 (2026).
+\bibitem{FI19} Y.~Filmus, F.~Ihringer, Boolean degree 1 functions on some classical association schemes,
+\emph{J. Combin. Theory Ser. A} 162 (2019) 241--270.
+\bibitem{FI26} Y.~Filmus, F.~Ihringer, The structure of low degree Boolean functions on Grassmann graphs,
+arXiv:2612.11396 (2026).
+\bibitem{GaMa18} A.~L.~Gavrilyuk, I.~Matkin, Cameron--Liebler line classes in $\PG(3,5)$, \emph{J. Combin. Des.} 26
+(2018), doi:10.1002/jcd.21625; arXiv:1803.10442.
+\bibitem{GaMe14} A.~L.~Gavrilyuk, K.~Metsch, A modular equality for Cameron--Liebler line classes,
+\emph{J. Combin. Theory Ser. A} 127 (2014) 224--242.
+\bibitem{GMo14} A.~L.~Gavrilyuk, I.~Yu.~Mogilnykh, Cameron--Liebler line classes in $\PG(n,4)$, \emph{Des. Codes
+Cryptogr.} 73 (2014) 969--982.
+\bibitem{GSW16} A.~M.~Gleixner, D.~E.~Steffy, K.~Wolter, Iterative refinement for linear programming,
+\emph{INFORMS J. Comput.} 28 (2016) 449--464.
+\bibitem{HH18} Q.~Huangfu, J.~A.~J.~Hall, Parallelizing the dual revised simplex method, \emph{Math. Program.
+Comput.} 10 (2018) 119--142.
+\bibitem{Ih23} F.~Ihringer, The classification of Boolean degree $1$ functions in high-dimensional finite vector
+spaces, \emph{Proc. Amer. Math. Soc.} 152 (2024) 5355--5365; arXiv:2312.03975.
+\bibitem{Ih24} F.~Ihringer, A survey of Cameron--Liebler sets and low degree Boolean functions in Grassmann graphs,
+arXiv:2411.16288.
+\bibitem{LLL82} A.~K.~Lenstra, H.~W.~Lenstra, Jr., L.~Lov\'asz, Factoring polynomials with rational coefficients,
+\emph{Math. Ann.} 261 (1982) 515--534.
+\bibitem{Mar26} L.~Marshall, computer-assisted proof that $\PG(3,9)$ has no set of type $(2,5)$ with respect to lines,
+software release \texttt{pg39-type25} v1.0.1, doi:10.5281/zenodo.24451165 (2026); not refereed.
+\bibitem{Mat18} I.~Matkin, Cameron--Liebler line classes in $\PG(n,5)$, \emph{Trudy Inst. Mat. i Mekh. UrO RAN} 24(2)
+(2018) 158--172.
+\bibitem{Met10} K.~Metsch, The non-existence of Cameron--Liebler line classes with parameter $2<x\le q$, \emph{Bull.
+London Math. Soc.} 42 (2010) 991--996.
+\bibitem{P91} T.~Penttila, Cameron--Liebler line classes in $\PG(3,q)$, \emph{Geom. Dedicata} 37 (1991) 245--252.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,68 @@
+gate.sh 2026-12-16 19:46:30 UTC in /home/jackagent/clpg11lean
+sources: Segre.lean Segre/Bridge.lean Segre/CLPG11Count.lean Segre/CameronLieblerPG11.lean 
+stage 0: no forbidden tokens
+--- lake build (exit 0)
+Build completed successfully (867 jobs).
+--- lake env lean checks/AxiomsGate.lean (exit 0)
+'CLPG11.theta2_dvd' depends on axioms: [propext, Quot.sound]
+'CLPG11.sieve11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.sieve11_of_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.S11_table' does not depend on any axioms
+'CLPG11.S11_empty' does not depend on any axioms
+'CLPG11.X11_complement' does not depend on any axioms
+'CLPG11.nlines11' does not depend on any axioms
+'CLPG11.comp11' does not depend on any axioms
+'CLPG11.openReps11' does not depend on any axioms
+'CLPG11.openPairs11' does not depend on any axioms
+'CLPG11.openReps11_length' does not depend on any axioms
+'CLPG11.openPairs11_length' does not depend on any axioms
+'CLPG11.openPairs11_split' does not depend on any axioms
+'CLPG11.comp11_involutive' does not depend on any axioms
+'CLPG11.comp11_closed' depends on axioms: [propext, Quot.sound]
+'CLPG11.comp11_no_fixed' does not depend on any axioms
+'CLPG11.open_reps_pairing' depends on axioms: [propext, Quot.sound]
+'CLPG11.comp11_residues' does not depend on any axioms
+'CLPG11.intsol11' does not depend on any axioms
+'CLPG11.intsol11_table' depends on axioms: [propext, Quot.sound]
+'CLPG11.univ11' does not depend on any axioms
+'CLPG11.harmful11' does not depend on any axioms
+'CLPG11.subsetList' does not depend on any axioms
+'CLPG11.harmless11' does not depend on any axioms
+'CLPG11.maskSetAux' depends on axioms: [propext]
+'CLPG11.maskSet' depends on axioms: [propext]
+'CLPG11.allMasks' depends on axioms: [propext]
+'CLPG11.countHarmlessAux' depends on axioms: [propext]
+'CLPG11.countHarmless' depends on axioms: [propext]
+'CLPG11.harmful11_length' does not depend on any axioms
+'CLPG11.harmful11_subset' does not depend on any axioms
+'CLPG11.harmless_count' depends on axioms: [propext]
+'CLPG11.maxHarmless11' does not depend on any axioms
+'CLPG11.maxHarmless11_ok' does not depend on any axioms
+'CLPG11.coveredAux' depends on axioms: [propext]
+'CLPG11.harmless_covered' depends on axioms: [propext]
+'CLPG11.single_harmless_thm14' does not depend on any axioms
+'CLPG11.thm14_finite' does not depend on any axioms
+'CLPG11.th2q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.th3q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.th3q_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.th2q_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.nlines11_eq' does not depend on any axioms
+'CLPG11.comp11_apply' does not depend on any axioms
+'CLPG11.subsetList_iff' depends on axioms: [propext, Quot.sound]
+'CLPG11.harmless11_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.open_reps_pairing_iff' depends on axioms: [propext, Quot.sound]
+'CLPG11.th3q_sub_th2q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.th2q_sub_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.global_solid_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.global_solid_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.global_plane_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.global_plane_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.global_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.insolid_plane_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.insolid_point_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.pg3_incident_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+stage 2: 57 REQUIRED declarations, standard axioms only
+--- lake env lean checks/AxiomsSweep.lean (exit 0)
+SWEEP 81 constants, 0 nonstandard
+stage 3: sweep of 81 Segre constants, standard axioms only
+PASS (57 declarations, standard axioms only)

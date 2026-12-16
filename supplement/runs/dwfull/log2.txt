@@ -1,0 +1,774 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+r=0 L=696864: line types 16916 (15189 without a block point), linking rows 1313, base unknowns 484, packs 44, setup 17s
+  it 0: master Optimal phase-1 198906, columns added 932, max price 46.7, cols 2659, 19s
+  it 1: master Optimal phase-1 89136.9, columns added 804, max price 23.5, cols 3463, 21s
+  it 2: master Optimal phase-1 33607.7, columns added 647, max price 10.7, cols 4110, 23s
+  it 3: master Optimal phase-1 18911, columns added 538, max price 3.41, cols 4648, 24s
+  it 4: master Optimal phase-1 15203.9, columns added 515, max price 5.19, cols 5163, 26s
+  it 5: master Optimal phase-1 8814.66, columns added 499, max price 2.68, cols 5662, 28s
+  it 6: master Optimal phase-1 829.915, columns added 633, max price 2, cols 6295, 32s
+  it 7: master Optimal phase-1 406.111, columns added 424, max price 1.93, cols 6719, 35s
+  it 8: master Optimal phase-1 175.917, columns added 407, max price 1.43, cols 7126, 38s
+  it 9: master Optimal phase-1 8.92633, columns added 495, max price 2.55, cols 7621, 43s
+  it 10: master Optimal phase-1 7.18358, columns added 353, max price 1.72, cols 7974, 46s
+  it 11: master Optimal phase-1 5.76885, columns added 261, max price 2.17, cols 8235, 50s
+  it 12: master Optimal phase-1 1.99949, columns added 284, max price 1.15, cols 8519, 53s
+  it 13: master Optimal phase-1 0.748578, columns added 226, max price 0.877, cols 8745, 57s
+  it 14: master Optimal phase-1 0.669078, columns added 239, max price 0.783, cols 8984, 63s
+  it 15: master Optimal phase-1 0.572852, columns added 108, max price 0.869, cols 9092, 69s
+  it 16: master Optimal phase-1 0.384927, columns added 250, max price 0.798, cols 9342, 75s
+  it 17: master Optimal phase-1 0.323866, columns added 142, max price 0.739, cols 9484, 81s
+  it 18: master Optimal phase-1 0.311112, columns added 88, max price 0.000465, cols 9572, 87s
+  it 19: master Optimal phase-1 0.234998, columns added 44, max price 0.000567, cols 9616, 94s
+  it 20: master Optimal phase-1 0.230433, columns added 64, max price 0.000723, cols 9680, 100s
+  it 21: master Optimal phase-1 0.216541, columns added 69, max price 0.0273, cols 9749, 108s
+  it 22: master Optimal phase-1 0.166076, columns added 51, max price 0.0324, cols 9800, 116s
+  it 23: master Optimal phase-1 0.164148, columns added 32, max price 1.11e-05, cols 9832, 121s
+  it 24: master Optimal phase-1 0.154033, columns added 19, max price 4.6e-06, cols 9851, 122s
+  it 25: master Optimal phase-1 0.149675, columns added 91, max price 2.81e-05, cols 9942, 122s
+  it 26: master Optimal phase-1 0.14932, columns added 30, max price 4.98e-06, cols 9972, 123s
+  it 27: master Optimal phase-1 0.149128, columns added 48, max price 9.7e-06, cols 10020, 123s
+  it 28: master Optimal phase-1 0.149128, columns added 24, max price 4.12e-06, cols 10044, 123s
+  it 29: master Optimal phase-1 0.149128, columns added 17, max price 2.36e-06, cols 10061, 124s
+  it 30: master Optimal phase-1 0.14876, columns added 17, max price 3.69e-06, cols 10078, 124s
+  it 31: master Optimal phase-1 0.146596, columns added 27, max price 1.33e-05, cols 10105, 124s
+  it 32: master Optimal phase-1 0.146596, columns added 5, max price 5.78e-06, cols 10110, 125s
+  it 33: master Optimal phase-1 0.145288, columns added 12, max price 1.75e-06, cols 10122, 125s
+  it 34: master Optimal phase-1 0.145288, columns added 8, max price 1.06e-05, cols 10130, 125s
+  it 35: master Optimal phase-1 0.101274, columns added 37, max price 5.18e-06, cols 10167, 126s
+  it 36: master Optimal phase-1 0.0840045, columns added 22, max price 4.27e-06, cols 10189, 127s
+  it 37: master Optimal phase-1 0.0738134, columns added 64, max price 7.48e-06, cols 10253, 128s
+  it 38: master Optimal phase-1 0.0731571, columns added 23, max price 1.18e-05, cols 10276, 128s
+  it 39: master Optimal phase-1 0.0727874, columns added 37, max price 1.58e-05, cols 10313, 128s
+  it 40: master Optimal phase-1 0.0233243, columns added 26, max price 9.55e-06, cols 10339, 130s
+  it 41: master Optimal phase-1 0.0204179, columns added 2, max price 6.63e-07, cols 10341, 131s
+  it 42: master Optimal phase-1 0.0204179, columns added 1, max price 1.03e-06, cols 10342, 131s
+  it 43: master Optimal phase-1 0.0204177, columns added 5, max price 1.64e-06, cols 10347, 131s
+  it 44: master Optimal phase-1 0.0204178, columns added 9, max price 1.66e-06, cols 10356, 131s
+  it 45: master Optimal phase-1 0.0204178, columns added 2, max price 1.75e-07, cols 10358, 131s
+  it 46: master Optimal phase-1 0.0204178, columns added 0, max price 0, cols 10358, 132s
+0 696864 {'result': 'infeasible (float)', 'phase1': 0.020417758265762056, 't': 132}
+r=0 L=891576: line types 29078 (27039 without a block point), linking rows 1313, base unknowns 484, packs 51, setup 24s
+  it 0: master Optimal phase-1 93814.2, columns added 1383, max price 22.1, cols 3422, 28s
+  it 1: master Optimal phase-1 10795, columns added 1211, max price 8.04, cols 4633, 32s
+  it 2: master Optimal phase-1 904.639, columns added 1133, max price 68.1, cols 5766, 37s
+  it 3: master Optimal phase-1 2.90776, columns added 1088, max price 21.1, cols 6854, 46s
+  it 4: master Optimal phase-1 1.44675, columns added 703, max price 4.76, cols 7557, 57s
+  it 5: phase-1 1.43e-08 -> LP relaxation feasible (floating point), 66s
+0 891576 {'result': 'feasible (float)', 'phase1': 1.4339721325524261e-08, 'it': 5, 't': 66}
+r=0 L=973560: line types 47162 (45011 without a block point), linking rows 1314, base unknowns 484, packs 54, setup 33s
+  it 0: master Optimal phase-1 807998, columns added 1340, max price 72.1, cols 3491, 36s
+  it 1: master Optimal phase-1 24330.3, columns added 1345, max price 48.3, cols 4836, 40s
+  it 2: master Optimal phase-1 4936.07, columns added 1080, max price 30.2, cols 5916, 49s
+  it 3: master Optimal phase-1 162.553, columns added 918, max price 5.72, cols 6834, 56s
+  it 4: master Optimal phase-1 74.4732, columns added 1017, max price 4.5, cols 7851, 64s
+  it 5: master Optimal phase-1 49.3343, columns added 994, max price 3.72, cols 8845, 71s
+  it 6: master Optimal phase-1 1.22624, columns added 716, max price 2.05, cols 9561, 81s
+  it 7: master Optimal phase-1 0.406326, columns added 462, max price 1.91, cols 10023, 97s
+  it 8: phase-1 -1.18e-08 -> LP relaxation feasible (floating point), 109s
+0 973560 {'result': 'feasible (float)', 'phase1': -1.1771463842292544e-08, 'it': 8, 't': 109}
+r=0 L=975024: line types 47792 (45641 without a block point), linking rows 1315, base unknowns 484, packs 54, setup 42s
+  it 0: master Optimal phase-1 817063, columns added 1337, max price 70.3, cols 3488, 45s
+  it 1: master Optimal phase-1 24066.9, columns added 1426, max price 46.6, cols 4914, 50s
+  it 2: master Optimal phase-1 3322.86, columns added 1129, max price 27, cols 6043, 55s
+  it 3: master Optimal phase-1 147.612, columns added 913, max price 6.23, cols 6956, 63s
+  it 4: master Optimal phase-1 74.0972, columns added 928, max price 5.05, cols 7884, 73s
+  it 5: master Optimal phase-1 51.8122, columns added 947, max price 4.24, cols 8831, 80s
+  it 6: master Optimal phase-1 36.9911, columns added 923, max price 3.17, cols 9754, 92s
+  it 7: master Optimal phase-1 0.49686, columns added 529, max price 1.76, cols 10283, 107s
+  it 8: master Optimal phase-1 0.266045, columns added 502, max price 1.74, cols 10785, 125s
+  it 9: phase-1 1.73e-08 -> LP relaxation feasible (floating point), 141s
+0 975024 {'result': 'feasible (float)', 'phase1': 1.733249857180066e-08, 'it': 9, 't': 141}
+r=0 L=1057008: line types 29708 (27658 without a block point), linking rows 1313, base unknowns 484, packs 52, setup 32s
+  it 0: master Optimal phase-1 36861.4, columns added 1352, max price 60.3, cols 3402, 36s
+  it 1: master Optimal phase-1 17305.8, columns added 1300, max price 13.6, cols 4702, 39s
+  it 2: master Optimal phase-1 2281.91, columns added 1088, max price 13.8, cols 5790, 44s
+  it 3: master Optimal phase-1 88.3522, columns added 965, max price 4.06, cols 6755, 48s
+  it 4: master Optimal phase-1 0.791789, columns added 824, max price 3.93, cols 7579, 54s
+  it 5: phase-1 3.31e-08 -> LP relaxation feasible (floating point), 60s
+0 1057008 {'result': 'feasible (float)', 'phase1': 3.313662279959189e-08, 'it': 5, 't': 60}
+r=0 L=1086288: line types 29708 (27658 without a block point), linking rows 1313, base unknowns 484, packs 52, setup 24s
+  it 0: master Optimal phase-1 93143.6, columns added 1357, max price 41.8, cols 3407, 28s
+  it 1: master Optimal phase-1 23730.9, columns added 1394, max price 32.9, cols 4801, 30s
+  it 2: master Optimal phase-1 15788.5, columns added 1115, max price 14.1, cols 5916, 33s
+  it 3: master Optimal phase-1 7460.82, columns added 988, max price 5.58, cols 6904, 36s
+  it 4: master Optimal phase-1 1513.44, columns added 928, max price 4.08, cols 7832, 44s
+  it 5: master Optimal phase-1 6.72044, columns added 731, max price 3.87, cols 8563, 50s
+  it 6: master Optimal phase-1 4.12214, columns added 600, max price 2.53, cols 9163, 60s
+  it 7: master Optimal phase-1 3.05589, columns added 485, max price 2.58, cols 9648, 72s
+  it 8: master Optimal phase-1 0.53354, columns added 597, max price 1.7, cols 10245, 82s
+  it 9: phase-1 2.5e-09 -> LP relaxation feasible (floating point), 89s
+0 1086288 {'result': 'feasible (float)', 'phase1': 2.49621009051507e-09, 'it': 9, 't': 89}
+r=0 L=1168272: line types 43602 (40714 without a block point), linking rows 1314, base unknowns 484, packs 73, setup 31s
+  it 0: master Optimal phase-1 31993.2, columns added 1020, max price 32.5, cols 3908, 35s
+  it 1: master Optimal phase-1 7263.82, columns added 974, max price 26.5, cols 4882, 37s
+  it 2: master Optimal phase-1 699.481, columns added 977, max price 8.28, cols 5859, 41s
+  it 3: master Optimal phase-1 278.816, columns added 835, max price 4.46, cols 6694, 44s
+  it 4: master Optimal phase-1 0.529751, columns added 874, max price 7.77, cols 7568, 50s
+  it 5: phase-1 5.66e-12 -> LP relaxation feasible (floating point), 56s
+0 1168272 {'result': 'feasible (float)', 'phase1': 5.662283881868276e-12, 'it': 5, 't': 56}
+r=0 L=1169736: line types 31966 (29162 without a block point), linking rows 1315, base unknowns 484, packs 71, setup 25s
+  it 0: master Optimal phase-1 44045.2, columns added 1036, max price 33.3, cols 3840, 29s
+  it 1: master Optimal phase-1 5431.87, columns added 1041, max price 34.9, cols 4881, 31s
+  it 2: master Optimal phase-1 572.668, columns added 974, max price 4.71, cols 5855, 36s
+  it 3: master Optimal phase-1 30.1964, columns added 835, max price 5.58, cols 6690, 40s
+  it 4: master Optimal phase-1 11.5907, columns added 681, max price 4.52, cols 7371, 44s
+  it 5: phase-1 -5.78e-09 -> LP relaxation feasible (floating point), 49s
+0 1169736 {'result': 'feasible (float)', 'phase1': -5.780517361722204e-09, 'it': 5, 't': 49}
+r=0 L=1251720: line types 18072 (16290 without a block point), linking rows 1313, base unknowns 484, packs 45, setup 15s
+  it 0: master Optimal phase-1 206848, columns added 814, max price 74.9, cols 2596, 17s
+  it 1: master Optimal phase-1 98953.1, columns added 882, max price 28, cols 3478, 18s
+  it 2: master Optimal phase-1 20274.1, columns added 832, max price 10.4, cols 4310, 20s
+  it 3: master Optimal phase-1 8140.93, columns added 737, max price 8.06, cols 5047, 21s
+  it 4: master Optimal phase-1 585.21, columns added 722, max price 4.95, cols 5769, 26s
+  it 5: master Optimal phase-1 437.95, columns added 565, max price 14.9, cols 6334, 29s
+  it 6: master Optimal phase-1 4.80132, columns added 529, max price 3.9, cols 6863, 34s
+  it 7: master Optimal phase-1 3.59655, columns added 313, max price 2.84, cols 7176, 37s
+  it 8: master Optimal phase-1 2.1027, columns added 349, max price 2.31, cols 7525, 44s
+  it 9: master Optimal phase-1 1.67676, columns added 262, max price 2.58, cols 7787, 51s
+  it 10: master Optimal phase-1 1.42837, columns added 156, max price 1.86, cols 7943, 58s
+  it 11: master Optimal phase-1 1.17823, columns added 233, max price 1.67, cols 8176, 65s
+  it 12: master Optimal phase-1 1.08702, columns added 141, max price 1.21, cols 8317, 72s
+  it 13: master Optimal phase-1 0.7306, columns added 196, max price 1.17, cols 8513, 77s
+  it 14: master Optimal phase-1 0.474294, columns added 159, max price 0.47, cols 8672, 85s
+  it 15: master Optimal phase-1 0.273526, columns added 130, max price 0.132, cols 8802, 91s
+  it 16: master Optimal phase-1 0.227805, columns added 118, max price 0.118, cols 8920, 97s
+  it 17: master Optimal phase-1 0.207829, columns added 62, max price 0.148, cols 8982, 104s
+  it 18: master Optimal phase-1 0.0477565, columns added 73, max price 0.00615, cols 9055, 113s
+  it 19: master Optimal phase-1 0.027563, columns added 91, max price 0.000242, cols 9146, 119s
+  it 20: master Optimal phase-1 0.005961, columns added 62, max price 3.55e-05, cols 9208, 125s
+  it 21: phase-1 -1.2e-08 -> LP relaxation feasible (floating point), 125s
+0 1251720 {'result': 'feasible (float)', 'phase1': -1.1996906948844851e-08, 'it': 21, 't': 125}
+r=0 L=1281000: line types 18072 (16290 without a block point), linking rows 1313, base unknowns 484, packs 45, setup 20s
+  it 0: master Optimal phase-1 121143, columns added 953, max price 84.8, cols 2735, 23s
+  it 1: master Optimal phase-1 22743.8, columns added 1064, max price 17.7, cols 3799, 25s
+  it 2: master Optimal phase-1 6231.86, columns added 939, max price 5.01, cols 4738, 28s
+  it 3: master Optimal phase-1 6.73404, columns added 919, max price 6.83, cols 5657, 33s
+  it 4: master Optimal phase-1 1.40465, columns added 543, max price 3.73, cols 6200, 36s
+  it 5: master Optimal phase-1 0.271952, columns added 457, max price 2.84, cols 6657, 41s
+  it 6: master Optimal phase-1 0.00211042, columns added 171, max price 2.19, cols 6828, 49s
+  it 7: phase-1 6.12e-08 -> LP relaxation feasible (floating point), 54s
+0 1281000 {'result': 'feasible (float)', 'phase1': 6.117539847633375e-08, 'it': 7, 't': 54}
+r=3 L=632814: line types 14870 (13097 without a block point), linking rows 924, base unknowns 356, packs 45, setup 16s
+  it 0: master Optimal phase-1 352110, columns added 731, max price 199, cols 2504, 19s
+  it 1: master Optimal phase-1 84962.8, columns added 752, max price 50.3, cols 3256, 21s
+  it 2: master Optimal phase-1 48142.4, columns added 779, max price 27.7, cols 4035, 23s
+  it 3: master Optimal phase-1 33571.7, columns added 725, max price 8.65, cols 4760, 25s
+  it 4: master Optimal phase-1 21422.1, columns added 619, max price 6.4, cols 5379, 29s
+  it 5: master Optimal phase-1 5613.98, columns added 691, max price 4.86, cols 6070, 35s
+  it 6: master Optimal phase-1 2474.23, columns added 669, max price 2.19, cols 6739, 40s
+  it 7: master Optimal phase-1 522.375, columns added 525, max price 0.285, cols 7264, 49s
+  it 8: master Optimal phase-1 9.06601, columns added 550, max price 0.236, cols 7814, 54s
+  it 9: master Optimal phase-1 1.49856, columns added 412, max price 0.344, cols 8226, 65s
+  it 10: master Optimal phase-1 1.29786, columns added 337, max price 0.0954, cols 8563, 72s
+  it 11: master Optimal phase-1 1.1763, columns added 247, max price 0.0494, cols 8810, 79s
+  it 12: master Optimal phase-1 0.983073, columns added 176, max price 8.73e-05, cols 8986, 87s
+  it 13: master Optimal phase-1 0.926461, columns added 148, max price 1.72e-05, cols 9134, 89s
+  it 14: master Optimal phase-1 0.884614, columns added 156, max price 1.22e-05, cols 9290, 91s
+  it 15: master Optimal phase-1 0.872303, columns added 88, max price 1.02e-05, cols 9378, 92s
+  it 16: master Optimal phase-1 0.861736, columns added 113, max price 1.26e-05, cols 9491, 93s
+  it 17: master Optimal phase-1 0.84616, columns added 58, max price 1.56e-05, cols 9549, 94s
+  it 18: master Optimal phase-1 0.775488, columns added 31, max price 1.17e-05, cols 9580, 95s
+  it 19: master Optimal phase-1 0.65676, columns added 83, max price 7.57e-06, cols 9663, 97s
+  it 20: master Optimal phase-1 0.653781, columns added 52, max price 7.32e-06, cols 9715, 98s
+  it 21: master Optimal phase-1 0.645821, columns added 22, max price 7.86e-06, cols 9737, 99s
+  it 22: master Optimal phase-1 0.641853, columns added 56, max price 9.91e-06, cols 9793, 100s
+  it 23: master Optimal phase-1 0.641294, columns added 86, max price 8.4e-06, cols 9879, 101s
+  it 24: master Optimal phase-1 0.635709, columns added 22, max price 7.31e-06, cols 9901, 101s
+  it 25: master Optimal phase-1 0.630933, columns added 19, max price 7.18e-06, cols 9920, 103s
+  it 26: master Optimal phase-1 0.625226, columns added 46, max price 1.9e-05, cols 9966, 104s
+  it 27: master Optimal phase-1 0.623048, columns added 25, max price 3.31e-06, cols 9991, 105s
+  it 28: master Optimal phase-1 0.620727, columns added 84, max price 9.73e-06, cols 10075, 106s
+  it 29: master Optimal phase-1 0.620727, columns added 17, max price 3.68e-06, cols 10092, 106s
+  it 30: master Optimal phase-1 0.620638, columns added 10, max price 2.74e-06, cols 10102, 107s
+  it 31: master Optimal phase-1 0.620451, columns added 8, max price 3.32e-06, cols 10110, 107s
+  it 32: master Optimal phase-1 0.614094, columns added 22, max price 3.64e-06, cols 10132, 108s
+  it 33: master Optimal phase-1 0.613428, columns added 12, max price 3.31e-06, cols 10144, 108s
+  it 34: master Optimal phase-1 0.613428, columns added 7, max price 3.13e-06, cols 10151, 108s
+  it 35: master Optimal phase-1 0.613428, columns added 6, max price 1.99e-06, cols 10157, 109s
+  it 36: master Optimal phase-1 0.613366, columns added 6, max price 2.26e-06, cols 10163, 109s
+  it 37: master Optimal phase-1 0.612815, columns added 5, max price 3.13e-06, cols 10168, 110s
+  it 38: master Optimal phase-1 0.611699, columns added 3, max price 1.83e-06, cols 10171, 110s
+  it 39: master Optimal phase-1 0.611699, columns added 2, max price 1.46e-06, cols 10173, 110s
+  it 40: master Optimal phase-1 0.611699, columns added 3, max price 2.71e-06, cols 10176, 110s
+  it 41: master Optimal phase-1 0.58508, columns added 77, max price 4.82e-06, cols 10253, 112s
+  it 42: master Optimal phase-1 0.58317, columns added 60, max price 2.85e-06, cols 10313, 112s
+  it 43: master Optimal phase-1 0.570234, columns added 22, max price 4.43e-06, cols 10335, 114s
+  it 44: master Optimal phase-1 0.560228, columns added 42, max price 3.56e-06, cols 10377, 115s
+  it 45: master Optimal phase-1 0.559466, columns added 9, max price 1.88e-06, cols 10386, 116s
+  it 46: master Optimal phase-1 0.559311, columns added 11, max price 1.08e-06, cols 10397, 116s
+  it 47: master Optimal phase-1 0.559278, columns added 3, max price 1.65e-06, cols 10400, 116s
+  it 48: master Optimal phase-1 0.559278, columns added 3, max price 1.18e-06, cols 10403, 117s
+  it 49: master Optimal phase-1 0.547528, columns added 18, max price 2.01e-06, cols 10421, 118s
+  it 50: master Optimal phase-1 0.541589, columns added 9, max price 2.37e-06, cols 10430, 119s
+  it 51: master Optimal phase-1 0.536384, columns added 13, max price 2.06e-06, cols 10443, 120s
+  it 52: master Optimal phase-1 0.536384, columns added 5, max price 8.78e-07, cols 10448, 120s
+  it 53: master Optimal phase-1 0.536384, columns added 0, max price 0, cols 10448, 120s
+3 632814 {'result': 'infeasible (float)', 'phase1': 0.5363838307369406, 't': 121}
+r=3 L=634278: line types 27443 (25670 without a block point), linking rows 925, base unknowns 356, packs 45, setup 33s
+  it 0: master Optimal phase-1 352928, columns added 764, max price 196, cols 2537, 38s
+  it 1: master Optimal phase-1 85140.6, columns added 844, max price 49.6, cols 3381, 39s
+  it 2: master Optimal phase-1 45941.7, columns added 742, max price 36.9, cols 4123, 42s
+  it 3: master Optimal phase-1 25848.6, columns added 617, max price 6.8, cols 4740, 45s
+  it 4: master Optimal phase-1 3454.91, columns added 678, max price 3.02, cols 5418, 48s
+  it 5: master Optimal phase-1 1289.61, columns added 635, max price 3.02, cols 6053, 52s
+  it 6: master Optimal phase-1 943.046, columns added 535, max price 2.45, cols 6588, 58s
+  it 7: master Optimal phase-1 523.699, columns added 467, max price 0.149, cols 7055, 63s
+  it 8: master Optimal phase-1 223.778, columns added 417, max price 0.127, cols 7472, 66s
+  it 9: master Optimal phase-1 1.61694, columns added 274, max price 0.00767, cols 7746, 74s
+  it 10: master Optimal phase-1 1.07033, columns added 196, max price 0.000143, cols 7942, 85s
+  it 11: master Optimal phase-1 0.976892, columns added 241, max price 0.000118, cols 8183, 86s
+  it 12: master Optimal phase-1 0.81213, columns added 171, max price 1.7e-05, cols 8354, 88s
+  it 13: master Optimal phase-1 0.776605, columns added 141, max price 9.58e-06, cols 8495, 89s
+  it 14: master Optimal phase-1 0.593715, columns added 109, max price 2.56e-05, cols 8604, 91s
+  it 15: master Optimal phase-1 0.583901, columns added 100, max price 7.49e-06, cols 8704, 92s
+  it 16: master Optimal phase-1 0.564976, columns added 114, max price 8.92e-06, cols 8818, 93s
+  it 17: master Optimal phase-1 0.562604, columns added 118, max price 6.59e-06, cols 8936, 94s
+  it 18: master Optimal phase-1 0.530886, columns added 52, max price 0.139, cols 8988, 96s
+  it 19: phase-1 0 -> LP relaxation feasible (floating point), 104s
+3 634278 {'result': 'feasible (float)', 'phase1': 0.0, 'it': 19, 't': 104}
+r=3 L=716262: line types 20376 (18915 without a block point), linking rows 923, base unknowns 356, packs 37, setup 17s
+  it 0: master Optimal phase-1 57512.2, columns added 964, max price 186, cols 2425, 20s
+  it 1: master Optimal phase-1 17043.2, columns added 946, max price 96.4, cols 3371, 24s
+  it 2: master Optimal phase-1 7313.11, columns added 832, max price 83, cols 4203, 30s
+  it 3: master Optimal phase-1 4052.4, columns added 794, max price 32.8, cols 4997, 35s
+  it 4: master Optimal phase-1 1794.99, columns added 607, max price 25.1, cols 5604, 40s
+  it 5: master Optimal phase-1 310.744, columns added 674, max price 16.4, cols 6278, 46s
+  it 6: master Optimal phase-1 0.00146937, columns added 356, max price 12.1, cols 6634, 52s
+  it 7: phase-1 1.57e-07 -> LP relaxation feasible (floating point), 56s
+3 716262 {'result': 'feasible (float)', 'phase1': 1.569596417264839e-07, 'it': 7, 't': 56}
+r=3 L=745542: line types 20376 (18843 without a block point), linking rows 923, base unknowns 356, packs 39, setup 18s
+  it 0: master Optimal phase-1 245657, columns added 1093, max price 219, cols 2626, 21s
+  it 1: master Optimal phase-1 51531.4, columns added 969, max price 194, cols 3595, 24s
+  it 2: master Optimal phase-1 25490.9, columns added 946, max price 157, cols 4541, 33s
+  it 3: master Optimal phase-1 11080.4, columns added 836, max price 42.1, cols 5377, 37s
+  it 4: master Optimal phase-1 5714.36, columns added 869, max price 37.7, cols 6246, 45s
+  it 5: master Optimal phase-1 4438.88, columns added 625, max price 21.9, cols 6871, 65s
+  it 6: master Optimal phase-1 1710.1, columns added 703, max price 17.9, cols 7574, 72s
+  it 7: master Optimal phase-1 134.295, columns added 743, max price 0.471, cols 8317, 79s
+  it 8: master Optimal phase-1 0.738626, columns added 835, max price 0.154, cols 9152, 86s
+  it 9: phase-1 0 -> LP relaxation feasible (floating point), 95s
+3 745542 {'result': 'feasible (float)', 'phase1': 0.0, 'it': 9, 't': 95}
+r=3 L=910974: line types 30672 (29139 without a block point), linking rows 923, base unknowns 356, packs 39, setup 23s
+  it 0: master Optimal phase-1 381283, columns added 1172, max price 152, cols 2705, 26s
+  it 1: master Optimal phase-1 129240, columns added 927, max price 139, cols 3632, 28s
+  it 2: master Optimal phase-1 74759.1, columns added 791, max price 128, cols 4423, 32s
+  it 3: master Optimal phase-1 51325.3, columns added 824, max price 62.4, cols 5247, 39s
+  it 4: master Optimal phase-1 15148.7, columns added 1003, max price 69.8, cols 6250, 45s
+  it 5: master Optimal phase-1 5021.91, columns added 806, max price 47.2, cols 7056, 53s
+  it 6: master Optimal phase-1 3439.83, columns added 752, max price 20.5, cols 7808, 62s
+  it 7: master Optimal phase-1 2529.25, columns added 619, max price 1.13, cols 8427, 69s
+  it 8: master Optimal phase-1 410.787, columns added 650, max price 0.0894, cols 9077, 75s
+  it 9: master Optimal phase-1 2.44502, columns added 691, max price 0.0037, cols 9768, 82s
+  it 10: master Optimal phase-1 2.03762, columns added 568, max price 0.000442, cols 10336, 91s
+  it 11: master Optimal phase-1 0.872244, columns added 381, max price 0.000514, cols 10717, 97s
+  it 12: master Optimal phase-1 0.626227, columns added 237, max price 8.18e-05, cols 10954, 108s
+  it 13: master Optimal phase-1 0.382742, columns added 159, max price 9.02e-05, cols 11113, 112s
+  it 14: master Optimal phase-1 0.0860701, columns added 146, max price 0.516, cols 11259, 119s
+  it 15: master Optimal phase-1 0.053907, columns added 86, max price 2.89e-05, cols 11345, 133s
+  it 16: master Optimal phase-1 0.0315174, columns added 48, max price 1.27e-05, cols 11393, 135s
+  it 17: master Optimal phase-1 0.00149738, columns added 38, max price 0.00788, cols 11431, 139s
+  it 18: phase-1 0 -> LP relaxation feasible (floating point), 156s
+3 910974 {'result': 'feasible (float)', 'phase1': 0.0, 'it': 18, 't': 156}
+r=3 L=940254: line types 30672 (28898 without a block point), linking rows 923, base unknowns 356, packs 45, setup 23s
+  it 0: master Optimal phase-1 24265.9, columns added 1211, max price 109, cols 2985, 27s
+  it 1: master Optimal phase-1 1463.02, columns added 1054, max price 127, cols 4039, 30s
+  it 2: master Optimal phase-1 0.364439, columns added 613, max price 107, cols 4652, 37s
+  it 3: phase-1 2.47e-09 -> LP relaxation feasible (floating point), 43s
+3 940254 {'result': 'feasible (float)', 'phase1': 2.4681720659480716e-09, 'it': 3, 't': 43}
+r=3 L=1022238: line types 48542 (46207 without a block point), linking rows 924, base unknowns 356, packs 59, setup 36s
+  it 0: master Optimal phase-1 128438, columns added 1284, max price 141, cols 3619, 40s
+  it 1: master Optimal phase-1 11700.3, columns added 1295, max price 122, cols 4914, 45s
+  it 2: master Optimal phase-1 3072.89, columns added 1079, max price 119, cols 5993, 57s
+  it 3: master Optimal phase-1 186.78, columns added 942, max price 85.5, cols 6935, 64s
+  it 4: phase-1 -2.56e-08 -> LP relaxation feasible (floating point), 74s
+3 1022238 {'result': 'feasible (float)', 'phase1': -2.560936439851112e-08, 'it': 4, 't': 74}
+r=3 L=1023702: line types 45433 (43098 without a block point), linking rows 925, base unknowns 356, packs 59, setup 42s
+  it 0: master Optimal phase-1 127269, columns added 1279, max price 140, cols 3614, 47s
+  it 1: master Optimal phase-1 12036.7, columns added 1353, max price 123, cols 4967, 51s
+  it 2: master Optimal phase-1 3922.91, columns added 1325, max price 75.7, cols 6292, 61s
+  it 3: master Optimal phase-1 1323.13, columns added 922, max price 73.1, cols 7214, 69s
+  it 4: phase-1 8.04e-08 -> LP relaxation feasible (floating point), 82s
+3 1023702 {'result': 'feasible (float)', 'phase1': 8.044857818881329e-08, 'it': 4, 't': 82}
+r=3 L=1105686: line types 27563 (25623 without a block point), linking rows 923, base unknowns 356, packs 49, setup 28s
+  it 0: master Optimal phase-1 118696, columns added 1033, max price 52.5, cols 2973, 31s
+  it 1: master Optimal phase-1 39080.4, columns added 845, max price 61.8, cols 3818, 34s
+  it 2: master Optimal phase-1 8996.53, columns added 744, max price 43.6, cols 4562, 37s
+  it 3: master Optimal phase-1 1909.66, columns added 756, max price 63.4, cols 5318, 41s
+  it 4: master Optimal phase-1 1.78589, columns added 646, max price 64.1, cols 5964, 47s
+  it 5: phase-1 0 -> LP relaxation feasible (floating point), 61s
+3 1105686 {'result': 'feasible (float)', 'phase1': 0.0, 'it': 5, 't': 61}
+r=3 L=1134966: line types 27563 (26219 without a block point), linking rows 923, base unknowns 356, packs 34, setup 21s
+  it 0: master Optimal phase-1 333063, columns added 936, max price 45.3, cols 2280, 24s
+  it 1: master Optimal phase-1 168141, columns added 810, max price 47, cols 3090, 25s
+  it 2: master Optimal phase-1 57543.1, columns added 734, max price 82.7, cols 3824, 27s
+  it 3: master Optimal phase-1 35301.1, columns added 608, max price 53.7, cols 4432, 30s
+  it 4: master Optimal phase-1 22129.1, columns added 535, max price 50.5, cols 4967, 32s
+  it 5: master Optimal phase-1 19321.3, columns added 623, max price 49.8, cols 5590, 35s
+  it 6: master Optimal phase-1 14925.1, columns added 516, max price 1.14, cols 6106, 37s
+  it 7: master Optimal phase-1 11550.5, columns added 627, max price 1.03, cols 6733, 40s
+  it 8: master Optimal phase-1 9621.12, columns added 455, max price 0.613, cols 7188, 41s
+  it 9: master Optimal phase-1 7760.21, columns added 429, max price 4.33, cols 7617, 44s
+  it 10: master Optimal phase-1 6083.98, columns added 608, max price 2.84, cols 8225, 46s
+  it 11: master Optimal phase-1 6.13648, columns added 616, max price 0.0291, cols 8841, 52s
+  it 12: master Optimal phase-1 5.46742, columns added 461, max price 0.0217, cols 9302, 57s
+  it 13: master Optimal phase-1 4.89851, columns added 406, max price 0.031, cols 9708, 62s
+  it 14: master Optimal phase-1 4.12141, columns added 392, max price 0.0409, cols 10100, 70s
+  it 15: master Optimal phase-1 3.47143, columns added 153, max price 0.0351, cols 10253, 77s
+  it 16: master Optimal phase-1 2.66436, columns added 139, max price 0.00611, cols 10392, 86s
+  it 17: master Optimal phase-1 1.28825, columns added 309, max price 5.91e-05, cols 10701, 98s
+  it 18: master Optimal phase-1 0.71451, columns added 156, max price 0.000202, cols 10857, 105s
+  it 19: master Optimal phase-1 0.578176, columns added 104, max price 2.29e-05, cols 10961, 112s
+  it 20: master Optimal phase-1 0.510852, columns added 106, max price 1.55e-05, cols 11067, 115s
+  it 21: master Optimal phase-1 0.505416, columns added 48, max price 1.49e-05, cols 11115, 117s
+  it 22: master Optimal phase-1 0.504133, columns added 56, max price 7.95e-06, cols 11171, 118s
+  it 23: master Optimal phase-1 0.50237, columns added 24, max price 1.17e-05, cols 11195, 120s
+  it 24: master Optimal phase-1 0.502252, columns added 32, max price 6.32e-06, cols 11227, 121s
+  it 25: master Optimal phase-1 0.502243, columns added 11, max price 3.44e-06, cols 11238, 121s
+  it 26: master Optimal phase-1 0.499572, columns added 12, max price 1.07e-06, cols 11250, 122s
+  it 27: master Optimal phase-1 0.499169, columns added 28, max price 6.26e-06, cols 11278, 124s
+  it 28: master Optimal phase-1 0.498963, columns added 25, max price 1.16e-05, cols 11303, 125s
+  it 29: master Optimal phase-1 0.487564, columns added 28, max price 6.52e-06, cols 11331, 126s
+  it 30: master Optimal phase-1 0.483752, columns added 7, max price 1.03e-06, cols 11338, 128s
+  it 31: master Optimal phase-1 0.483752, columns added 2, max price 1.33e-07, cols 11340, 128s
+  it 32: master Optimal phase-1 0.483752, columns added 0, max price 0, cols 11340, 129s
+3 1134966 {'result': 'infeasible (float)', 'phase1': 0.48375182586171556, 't': 129}
+r=3 L=1300398: line types 14656 (13312 without a block point), linking rows 923, base unknowns 356, packs 34, setup 11s
+  it 0: master Optimal phase-1 129096, columns added 874, max price 22.2, cols 2218, 14s
+  it 1: master Optimal phase-1 60245.6, columns added 804, max price 19.8, cols 3022, 15s
+  it 2: master Optimal phase-1 32192.2, columns added 842, max price 11, cols 3864, 17s
+  it 3: master Optimal phase-1 25245.8, columns added 741, max price 8.38, cols 4605, 19s
+  it 4: master Optimal phase-1 22747.2, columns added 572, max price 6.62, cols 5177, 21s
+  it 5: master Optimal phase-1 16939, columns added 786, max price 13.7, cols 5963, 24s
+  it 6: master Optimal phase-1 11704.1, columns added 681, max price 12.8, cols 6644, 28s
+  it 7: master Optimal phase-1 8387.32, columns added 570, max price 0.38, cols 7214, 32s
+  it 8: master Optimal phase-1 5208.23, columns added 550, max price 0.249, cols 7764, 36s
+  it 9: master Optimal phase-1 3404.74, columns added 727, max price 0.799, cols 8491, 41s
+  it 10: master Optimal phase-1 0.985316, columns added 473, max price 0.000385, cols 8964, 48s
+  it 11: master Optimal phase-1 0.682489, columns added 322, max price 0.61, cols 9286, 54s
+  it 12: phase-1 0 -> LP relaxation feasible (floating point), 60s
+3 1300398 {'result': 'feasible (float)', 'phase1': 0.0, 'it': 12, 't': 60}
+r=3 L=1329678: line types 14656 (13360 without a block point), linking rows 923, base unknowns 356, packs 33, setup 12s
+  it 0: master Optimal phase-1 150049, columns added 910, max price 35.1, cols 2206, 14s
+  it 1: master Optimal phase-1 81501.7, columns added 864, max price 14.6, cols 3070, 17s
+  it 2: master Optimal phase-1 25468.5, columns added 777, max price 10.9, cols 3847, 20s
+  it 3: master Optimal phase-1 14075.8, columns added 741, max price 10, cols 4588, 23s
+  it 4: master Optimal phase-1 7924.45, columns added 666, max price 9.45, cols 5254, 25s
+  it 5: master Optimal phase-1 6652.77, columns added 578, max price 8.13, cols 5832, 28s
+  it 6: master Optimal phase-1 1619.99, columns added 602, max price 2.39, cols 6434, 33s
+  it 7: master Optimal phase-1 1200.92, columns added 574, max price 1.61, cols 7008, 35s
+  it 8: phase-1 0 -> LP relaxation feasible (floating point), 38s
+3 1329678 {'result': 'feasible (float)', 'phase1': 0.0, 'it': 8, 't': 38}
+r=4 L=732488: line types 21510 (19709 without a block point), linking rows 876, base unknowns 337, packs 46, setup 20s
+  it 0: master Optimal phase-1 214329, columns added 1033, max price 109, cols 2834, 24s
+  it 1: master Optimal phase-1 64687.9, columns added 961, max price 59.3, cols 3795, 26s
+  it 2: master Optimal phase-1 33817, columns added 1047, max price 33.4, cols 4842, 30s
+  it 3: master Optimal phase-1 24057.8, columns added 851, max price 19.9, cols 5693, 35s
+  it 4: master Optimal phase-1 17788.7, columns added 911, max price 7.75, cols 6604, 41s
+  it 5: master Optimal phase-1 14608.5, columns added 878, max price 1.3, cols 7482, 48s
+  it 6: master Optimal phase-1 9709.04, columns added 545, max price 0.481, cols 8027, 53s
+  it 7: master Optimal phase-1 6110.54, columns added 692, max price 0.485, cols 8719, 58s
+  it 8: master Optimal phase-1 4580.76, columns added 503, max price 0.455, cols 9222, 67s
+  it 9: master Optimal phase-1 15.8156, columns added 691, max price 0.553, cols 9913, 75s
+  it 10: master Optimal phase-1 13.7024, columns added 630, max price 0.466, cols 10543, 79s
+  it 11: master Optimal phase-1 10.3802, columns added 676, max price 0.164, cols 11219, 87s
+  it 12: master Optimal phase-1 8.39448, columns added 560, max price 0.00648, cols 11779, 92s
+  it 13: master Optimal phase-1 7.1706, columns added 521, max price 0.00118, cols 12300, 97s
+  it 14: master Optimal phase-1 6.53718, columns added 569, max price 0.00102, cols 12869, 100s
+  it 15: master Optimal phase-1 4.85611, columns added 311, max price 0.000322, cols 13180, 105s
+  it 16: master Optimal phase-1 2.54749, columns added 417, max price 0.000173, cols 13597, 110s
+  it 17: master Optimal phase-1 1.61261, columns added 339, max price 0.000103, cols 13936, 117s
+  it 18: master Optimal phase-1 0.526953, columns added 315, max price 6.34e-05, cols 14251, 125s
+  it 19: master Optimal phase-1 0.339916, columns added 193, max price 0.184, cols 14444, 133s
+  it 20: master Optimal phase-1 0.269593, columns added 260, max price 4.89e-05, cols 14704, 142s
+  it 21: master Optimal phase-1 0.0133371, columns added 73, max price 0.176, cols 14777, 150s
+  it 22: master Optimal phase-1 0.0118219, columns added 19, max price 2.92e-06, cols 14796, 162s
+  it 23: master Optimal phase-1 0.0115858, columns added 23, max price 2.73e-06, cols 14819, 163s
+  it 24: master Optimal phase-1 0.0114985, columns added 50, max price 5.37e-06, cols 14869, 164s
+  it 25: master Optimal phase-1 0.0114255, columns added 22, max price 3.04e-06, cols 14891, 165s
+  it 26: master Optimal phase-1 0.011425, columns added 8, max price 2.78e-06, cols 14899, 165s
+  it 27: master Optimal phase-1 0.011425, columns added 1, max price 9.26e-07, cols 14900, 166s
+  it 28: master Optimal phase-1 0.011162, columns added 14, max price 1.21e-06, cols 14914, 167s
+  it 29: master Optimal phase-1 0.0110922, columns added 3, max price 8.34e-07, cols 14917, 167s
+  it 30: master Optimal phase-1 0.0110919, columns added 0, max price 0, cols 14917, 168s
+4 732488 {'result': 'infeasible (float)', 'phase1': 0.011091850690466651, 't': 168}
+r=4 L=761768: line types 21510 (19709 without a block point), linking rows 876, base unknowns 337, packs 46, setup 22s
+  it 0: master Optimal phase-1 82858.6, columns added 1124, max price 107, cols 2925, 25s
+  it 1: master Optimal phase-1 37814.2, columns added 1096, max price 73, cols 4021, 28s
+  it 2: master Optimal phase-1 24400.5, columns added 1064, max price 44.2, cols 5085, 34s
+  it 3: master Optimal phase-1 15153.5, columns added 932, max price 18, cols 6017, 43s
+  it 4: master Optimal phase-1 8121.29, columns added 807, max price 9.69, cols 6824, 48s
+  it 5: master Optimal phase-1 4924.07, columns added 772, max price 4.53, cols 7596, 53s
+  it 6: master Optimal phase-1 1466.96, columns added 629, max price 0.556, cols 8225, 62s
+  it 7: master Optimal phase-1 5.2425, columns added 357, max price 1.48, cols 8582, 72s
+  it 8: master Optimal phase-1 5.20011, columns added 370, max price 1.07, cols 8952, 78s
+  it 9: master Optimal phase-1 1.21476, columns added 499, max price 0.0306, cols 9451, 84s
+  it 10: phase-1 5e-09 -> LP relaxation feasible (floating point), 89s
+4 761768 {'result': 'feasible (float)', 'phase1': 4.995208896971373e-09, 'it': 10, 't': 89}
+r=4 L=843752: line types 37181 (35044 without a block point), linking rows 877, base unknowns 337, packs 54, setup 29s
+  it 0: master Optimal phase-1 588286, columns added 1212, max price 109, cols 3349, 34s
+  it 1: master Optimal phase-1 20867.8, columns added 1198, max price 77.1, cols 4547, 38s
+  it 2: master Optimal phase-1 10147.6, columns added 966, max price 79.4, cols 5513, 46s
+  it 3: master Optimal phase-1 6016.68, columns added 907, max price 35.8, cols 6420, 54s
+  it 4: master Optimal phase-1 3933.6, columns added 684, max price 29.8, cols 7104, 60s
+  it 5: master Optimal phase-1 1090.02, columns added 872, max price 0.611, cols 7976, 69s
+  it 6: master Optimal phase-1 749.126, columns added 942, max price 0.266, cols 8918, 79s
+  it 7: master Optimal phase-1 396.63, columns added 670, max price 0.51, cols 9588, 83s
+  it 8: master Optimal phase-1 4.20977, columns added 708, max price 0.92, cols 10296, 90s
+  it 9: master Optimal phase-1 0.129545, columns added 330, max price 0.00505, cols 10626, 102s
+  it 10: phase-1 -6.33e-09 -> LP relaxation feasible (floating point), 106s
+4 843752 {'result': 'feasible (float)', 'phase1': -6.330264645909054e-09, 'it': 10, 't': 106}
+r=4 L=845216: line types 46671 (44534 without a block point), linking rows 878, base unknowns 337, packs 54, setup 30s
+  it 0: master Optimal phase-1 577985, columns added 1199, max price 105, cols 3336, 34s
+  it 1: master Optimal phase-1 22538, columns added 1237, max price 77.4, cols 4573, 38s
+  it 2: master Optimal phase-1 10028.6, columns added 1079, max price 82.4, cols 5652, 44s
+  it 3: master Optimal phase-1 6701.81, columns added 973, max price 37.9, cols 6625, 50s
+  it 4: master Optimal phase-1 5167.61, columns added 901, max price 34.4, cols 7526, 56s
+  it 5: master Optimal phase-1 3371.18, columns added 696, max price 0.986, cols 8222, 64s
+  it 6: master Optimal phase-1 1396.77, columns added 755, max price 0.179, cols 8977, 73s
+  it 7: master Optimal phase-1 11.6773, columns added 788, max price 0.135, cols 9765, 80s
+  it 8: master Optimal phase-1 0.269176, columns added 548, max price 1.35, cols 10313, 92s
+  it 9: phase-1 -8.42e-09 -> LP relaxation feasible (floating point), 100s
+4 845216 {'result': 'feasible (float)', 'phase1': -8.415335585254527e-09, 'it': 9, 't': 100}
+r=4 L=927200: line types 31000 (28908 without a block point), linking rows 876, base unknowns 337, packs 53, setup 23s
+  it 0: master Optimal phase-1 278493, columns added 1345, max price 131, cols 3437, 26s
+  it 1: master Optimal phase-1 20391.8, columns added 1353, max price 56.3, cols 4790, 30s
+  it 2: master Optimal phase-1 14819.2, columns added 978, max price 55.7, cols 5768, 35s
+  it 3: master Optimal phase-1 8778.58, columns added 959, max price 25.7, cols 6727, 41s
+  it 4: master Optimal phase-1 2858.15, columns added 943, max price 23.4, cols 7670, 48s
+  it 5: master Optimal phase-1 541.06, columns added 881, max price 14.4, cols 8551, 60s
+  it 6: phase-1 1.82e-08 -> LP relaxation feasible (floating point), 68s
+4 927200 {'result': 'feasible (float)', 'phase1': 1.817972072268755e-08, 'it': 6, 't': 68}
+r=4 L=956480: line types 31000 (28908 without a block point), linking rows 876, base unknowns 337, packs 53, setup 31s
+  it 0: master Optimal phase-1 688499, columns added 1400, max price 113, cols 3492, 35s
+  it 1: master Optimal phase-1 34505, columns added 1339, max price 94.2, cols 4831, 40s
+  it 2: master Optimal phase-1 18715.1, columns added 1148, max price 83.5, cols 5979, 47s
+  it 3: master Optimal phase-1 11882, columns added 996, max price 27.3, cols 6975, 57s
+  it 4: master Optimal phase-1 8940.07, columns added 1168, max price 22, cols 8143, 67s
+  it 5: master Optimal phase-1 8239.49, columns added 740, max price 17.8, cols 8883, 77s
+  it 6: master Optimal phase-1 6261.05, columns added 654, max price 0.275, cols 9537, 85s
+  it 7: master Optimal phase-1 5129.11, columns added 654, max price 0.142, cols 10191, 98s
+  it 8: master Optimal phase-1 2474.05, columns added 669, max price 0.137, cols 10860, 106s
+  it 9: master Optimal phase-1 2114.43, columns added 654, max price 0.141, cols 11514, 114s
+  it 10: master Optimal phase-1 1892.84, columns added 505, max price 0.146, cols 12019, 119s
+  it 11: master Optimal phase-1 513.89, columns added 662, max price 0.132, cols 12681, 124s
+  it 12: master Optimal phase-1 327.7, columns added 508, max price 0.202, cols 13189, 135s
+  it 13: master Optimal phase-1 1.5059, columns added 651, max price 0.00281, cols 13840, 146s
+  it 14: phase-1 1.04e-07 -> LP relaxation feasible (floating point), 166s
+4 956480 {'result': 'feasible (float)', 'phase1': 1.0434907209370373e-07, 'it': 14, 't': 166}
+r=4 L=1038464: line types 48658 (45763 without a block point), linking rows 877, base unknowns 337, packs 73, setup 40s
+  it 0: master Optimal phase-1 18385.9, columns added 1211, max price 78.4, cols 4106, 45s
+  it 1: master Optimal phase-1 4844.18, columns added 1000, max price 32.1, cols 5106, 53s
+  it 2: master Optimal phase-1 1649.21, columns added 877, max price 35.3, cols 5983, 60s
+  it 3: master Optimal phase-1 2.32018, columns added 721, max price 38.5, cols 6704, 66s
+  it 4: phase-1 3.51e-09 -> LP relaxation feasible (floating point), 77s
+4 1038464 {'result': 'feasible (float)', 'phase1': 3.5124991847569425e-09, 'it': 4, 't': 77}
+r=4 L=1039928: line types 44352 (41475 without a block point), linking rows 878, base unknowns 337, packs 72, setup 33s
+  it 0: master Optimal phase-1 15183.4, columns added 1206, max price 61.3, cols 4083, 37s
+  it 1: master Optimal phase-1 4337.7, columns added 868, max price 67.7, cols 4951, 44s
+  it 2: phase-1 8.14e-09 -> LP relaxation feasible (floating point), 50s
+4 1039928 {'result': 'feasible (float)', 'phase1': 8.141702861478444e-09, 'it': 2, 't': 50}
+r=4 L=1121912: line types 26694 (24639 without a block point), linking rows 876, base unknowns 337, packs 52, setup 22s
+  it 0: master Optimal phase-1 67998.8, columns added 1348, max price 35.4, cols 3403, 25s
+  it 1: master Optimal phase-1 30147.6, columns added 1251, max price 39.6, cols 4654, 27s
+  it 2: master Optimal phase-1 15415.2, columns added 1125, max price 20.6, cols 5779, 34s
+  it 3: master Optimal phase-1 7286.64, columns added 997, max price 22.8, cols 6776, 38s
+  it 4: master Optimal phase-1 5856.69, columns added 871, max price 33.3, cols 7647, 48s
+  it 5: master Optimal phase-1 4966.49, columns added 681, max price 0.675, cols 8328, 53s
+  it 6: master Optimal phase-1 3522.28, columns added 554, max price 0.228, cols 8882, 60s
+  it 7: master Optimal phase-1 2773.31, columns added 431, max price 0.214, cols 9313, 66s
+  it 8: master Optimal phase-1 868.912, columns added 614, max price 1.03, cols 9927, 78s
+  it 9: master Optimal phase-1 327.81, columns added 503, max price 0.439, cols 10430, 87s
+  it 10: master Optimal phase-1 219.423, columns added 381, max price 0.102, cols 10811, 90s
+  it 11: master Optimal phase-1 0.909808, columns added 359, max price 0.00036, cols 11170, 99s
+  it 12: master Optimal phase-1 0.813893, columns added 321, max price 3.53e-05, cols 11491, 110s
+  it 13: master Optimal phase-1 0.58299, columns added 151, max price 5.8e-05, cols 11642, 113s
+  it 14: master Optimal phase-1 0.400158, columns added 90, max price 0.000276, cols 11732, 119s
+  it 15: master Optimal phase-1 0.380471, columns added 54, max price 2.62e-05, cols 11786, 131s
+  it 16: master Optimal phase-1 0.356364, columns added 104, max price 8.11e-06, cols 11890, 132s
+  it 17: master Optimal phase-1 0.329088, columns added 87, max price 1.89e-05, cols 11977, 135s
+  it 18: master Optimal phase-1 0.312393, columns added 70, max price 8.61e-06, cols 12047, 137s
+  it 19: master Optimal phase-1 0.307464, columns added 23, max price 6.06e-06, cols 12070, 140s
+  it 20: master Optimal phase-1 0.307092, columns added 30, max price 3.09e-06, cols 12100, 141s
+  it 21: master Optimal phase-1 0.296524, columns added 38, max price 3.14e-06, cols 12138, 144s
+  it 22: master Optimal phase-1 0.293756, columns added 43, max price 5.05e-06, cols 12181, 145s
+  it 23: master Optimal phase-1 0.290184, columns added 29, max price 2.79e-06, cols 12210, 147s
+  it 24: master Optimal phase-1 0.275607, columns added 20, max price 1.52e-06, cols 12230, 150s
+  it 25: master Optimal phase-1 0.275278, columns added 35, max price 2.46e-06, cols 12265, 151s
+  it 26: master Optimal phase-1 0.275278, columns added 13, max price 2.9e-06, cols 12278, 153s
+  it 27: master Optimal phase-1 0.275204, columns added 5, max price 7.78e-07, cols 12283, 153s
+  it 28: master Optimal phase-1 0.270449, columns added 23, max price 1.71e-05, cols 12306, 155s
+  it 29: master Optimal phase-1 0.269848, columns added 16, max price 1.91e-06, cols 12322, 156s
+  it 30: master Optimal phase-1 0.269832, columns added 31, max price 3.27e-06, cols 12353, 156s
+  it 31: master Optimal phase-1 0.269832, columns added 13, max price 2.52e-06, cols 12366, 157s
+  it 32: master Optimal phase-1 0.269832, columns added 89, max price 1.38e-05, cols 12455, 159s
+  it 33: master Optimal phase-1 0.256295, columns added 41, max price 3.22e-06, cols 12496, 161s
+  it 34: master Optimal phase-1 0.246962, columns added 46, max price 1.3e-05, cols 12542, 162s
+  it 35: master Optimal phase-1 0.245301, columns added 28, max price 5.12e-06, cols 12570, 164s
+  it 36: master Optimal phase-1 0.245301, columns added 26, max price 3.1e-06, cols 12596, 166s
+  it 37: master Optimal phase-1 0.245301, columns added 20, max price 4.59e-06, cols 12616, 167s
+  it 38: master Optimal phase-1 0.241713, columns added 26, max price 4.37e-06, cols 12642, 169s
+  it 39: master Optimal phase-1 0.240079, columns added 13, max price 2.66e-06, cols 12655, 172s
+  it 40: master Optimal phase-1 0.23941, columns added 8, max price 3.83e-06, cols 12663, 174s
+  it 41: master Optimal phase-1 0.239263, columns added 3, max price 3.25e-06, cols 12666, 175s
+  it 42: master Optimal phase-1 0.239263, columns added 8, max price 3.74e-06, cols 12674, 176s
+  it 43: master Optimal phase-1 0.239263, columns added 11, max price 2.13e-06, cols 12685, 177s
+  it 44: master Optimal phase-1 0.239253, columns added 2, max price 3.83e-07, cols 12687, 177s
+  it 45: master Optimal phase-1 0.239253, columns added 5, max price 8.53e-07, cols 12692, 178s
+  it 46: master Optimal phase-1 0.239253, columns added 1, max price 1.21e-07, cols 12693, 178s
+  it 47: master Optimal phase-1 0.239253, columns added 0, max price 0, cols 12693, 179s
+4 1121912 {'result': 'infeasible (float)', 'phase1': 0.23925258736257995, 't': 179}
+r=4 L=1151192: line types 26694 (24639 without a block point), linking rows 876, base unknowns 337, packs 52, setup 34s
+  it 0: master Optimal phase-1 44355.8, columns added 1304, max price 23.3, cols 3359, 39s
+  it 1: master Optimal phase-1 23037.9, columns added 1136, max price 21.5, cols 4495, 43s
+  it 2: master Optimal phase-1 12979, columns added 973, max price 30.4, cols 5468, 52s
+  it 3: master Optimal phase-1 10249.1, columns added 808, max price 35.2, cols 6276, 65s
+  it 4: master Optimal phase-1 6911.54, columns added 802, max price 3.46, cols 7078, 74s
+  it 5: master Optimal phase-1 5032.64, columns added 661, max price 2.48, cols 7739, 82s
+  it 6: master Optimal phase-1 3817.2, columns added 627, max price 1.06, cols 8366, 89s
+  it 7: master Optimal phase-1 2525.52, columns added 503, max price 0.861, cols 8869, 99s
+  it 8: master Optimal phase-1 302.428, columns added 566, max price 0.295, cols 9435, 107s
+  it 9: master Optimal phase-1 1.1755, columns added 575, max price 0.00421, cols 10010, 119s
+  it 10: phase-1 0 -> LP relaxation feasible (floating point), 127s
+4 1151192 {'result': 'feasible (float)', 'phase1': 0.0, 'it': 10, 't': 127}
+r=4 L=1233176: line types 37862 (35894 without a block point), linking rows 877, base unknowns 337, packs 50, setup 38s
+  it 0: master Optimal phase-1 164516, columns added 971, max price 53.7, cols 2939, 42s
+  it 1: master Optimal phase-1 69205.8, columns added 885, max price 19.2, cols 3824, 44s
+  it 2: master Optimal phase-1 31461.5, columns added 858, max price 16, cols 4682, 47s
+  it 3: master Optimal phase-1 14096.9, columns added 904, max price 10.8, cols 5586, 52s
+  it 4: master Optimal phase-1 8630.84, columns added 526, max price 10.4, cols 6112, 57s
+  it 5: master Optimal phase-1 5096.61, columns added 583, max price 10.1, cols 6695, 62s
+  it 6: master Optimal phase-1 0.83286, columns added 614, max price 9.44, cols 7309, 68s
+  it 7: master Optimal phase-1 0.300922, columns added 418, max price 0.191, cols 7727, 75s
+  it 8: master Optimal phase-1 0.276296, columns added 325, max price 7.7e-05, cols 8052, 82s
+  it 9: master Optimal phase-1 0.0740321, columns added 134, max price 2.14e-05, cols 8186, 85s
+  it 10: master Optimal phase-1 0.0596679, columns added 81, max price 9.03e-06, cols 8267, 86s
+  it 11: master Optimal phase-1 0.0246983, columns added 46, max price 4.14e-06, cols 8313, 88s
+  it 12: master Optimal phase-1 0.00729056, columns added 20, max price 4.04e-06, cols 8333, 90s
+  it 13: master Optimal phase-1 0.00485865, columns added 5, max price 3.94e-06, cols 8338, 91s
+  it 14: master Optimal phase-1 0.00274938, columns added 109, max price 3.39e-06, cols 8447, 91s
+  it 15: master Optimal phase-1 0.00243659, columns added 23, max price 2.4e-06, cols 8470, 92s
+  it 16: master Optimal phase-1 3.17897e-05, columns added 17, max price 7.52e-06, cols 8487, 92s
+  it 17: phase-1 5.31e-09 -> LP relaxation feasible (floating point), 92s
+4 1233176 {'result': 'feasible (float)', 'phase1': 5.308337523453468e-09, 'it': 17, 't': 92}
+r=4 L=1234640: line types 24733 (22765 without a block point), linking rows 878, base unknowns 337, packs 50, setup 27s
+  it 0: master Optimal phase-1 166512, columns added 969, max price 52, cols 2937, 30s
+  it 1: master Optimal phase-1 71418.9, columns added 825, max price 15.8, cols 3762, 32s
+  it 2: master Optimal phase-1 36396.1, columns added 887, max price 15.8, cols 4649, 36s
+  it 3: master Optimal phase-1 15462.7, columns added 875, max price 12.9, cols 5524, 41s
+  it 4: master Optimal phase-1 1412.29, columns added 720, max price 13.1, cols 6244, 49s
+  it 5: master Optimal phase-1 6.30534, columns added 727, max price 12.4, cols 6971, 55s
+  it 6: master Optimal phase-1 0.0296013, columns added 301, max price 4.49, cols 7272, 66s
+  it 7: phase-1 6.81e-08 -> LP relaxation feasible (floating point), 74s
+4 1234640 {'result': 'feasible (float)', 'phase1': 6.810755770624144e-08, 'it': 7, 't': 74}
+r=6 L=681492: line types 19547 (17533 without a block point), linking rows 924, base unknowns 356, packs 51, setup 27s
+  it 0: master Optimal phase-1 431273, columns added 887, max price 97.7, cols 2901, 32s
+  it 1: master Optimal phase-1 143811, columns added 909, max price 25.7, cols 3810, 36s
+  it 2: master Optimal phase-1 60752, columns added 792, max price 26.1, cols 4602, 41s
+  it 3: master Optimal phase-1 44212.3, columns added 686, max price 4.36, cols 5288, 45s
+  it 4: master Optimal phase-1 18572.5, columns added 845, max price 4.09, cols 6133, 55s
+  it 5: master Optimal phase-1 11031.9, columns added 880, max price 1.42, cols 7013, 61s
+  it 6: master Optimal phase-1 3990.5, columns added 775, max price 0.576, cols 7788, 67s
+  it 7: master Optimal phase-1 1432.36, columns added 710, max price 0.444, cols 8498, 75s
+  it 8: master Optimal phase-1 724.125, columns added 661, max price 0.119, cols 9159, 79s
+  it 9: master Optimal phase-1 345.639, columns added 543, max price 0.174, cols 9702, 83s
+  it 10: master Optimal phase-1 1.19308, columns added 368, max price 0.0316, cols 10070, 91s
+  it 11: master Optimal phase-1 0.888289, columns added 289, max price 8.29e-05, cols 10359, 101s
+  it 12: master Optimal phase-1 0.75042, columns added 158, max price 0.000117, cols 10517, 110s
+  it 13: phase-1 0 -> LP relaxation feasible (floating point), 121s
+6 681492 {'result': 'feasible (float)', 'phase1': 0.0, 'it': 13, 't': 121}
+r=6 L=682956: line types 32776 (30762 without a block point), linking rows 925, base unknowns 356, packs 51, setup 24s
+  it 0: master Optimal phase-1 435190, columns added 868, max price 99.3, cols 2882, 27s
+  it 1: master Optimal phase-1 143646, columns added 912, max price 26.9, cols 3794, 30s
+  it 2: master Optimal phase-1 66556.1, columns added 900, max price 9.42, cols 4694, 33s
+  it 3: master Optimal phase-1 41345, columns added 746, max price 8.9, cols 5440, 36s
+  it 4: master Optimal phase-1 22335, columns added 894, max price 4.67, cols 6334, 42s
+  it 5: master Optimal phase-1 16175.8, columns added 739, max price 2.26, cols 7073, 48s
+  it 6: master Optimal phase-1 5053.55, columns added 728, max price 0.45, cols 7801, 57s
+  it 7: master Optimal phase-1 1610.95, columns added 717, max price 0.621, cols 8518, 62s
+  it 8: master Optimal phase-1 610.952, columns added 575, max price 0.432, cols 9093, 70s
+  it 9: master Optimal phase-1 10.2067, columns added 558, max price 0.231, cols 9651, 75s
+  it 10: master Optimal phase-1 0.6869, columns added 246, max price 0.000187, cols 9897, 84s
+  it 11: master Optimal phase-1 0.327145, columns added 160, max price 9.05e-05, cols 10057, 96s
+  it 12: master Optimal phase-1 0.24358, columns added 143, max price 1.44e-05, cols 10200, 107s
+  it 13: master Optimal phase-1 0.125467, columns added 91, max price 1.23e-05, cols 10291, 111s
+  it 14: master Optimal phase-1 0.0771296, columns added 112, max price 0.000139, cols 10403, 113s
+  it 15: master Optimal phase-1 0.042644, columns added 64, max price 1.05e-05, cols 10467, 115s
+  it 16: master Optimal phase-1 0.0348239, columns added 30, max price 2.76e-06, cols 10497, 117s
+  it 17: master Optimal phase-1 0.0221882, columns added 25, max price 2.41e-06, cols 10522, 119s
+  it 18: master Optimal phase-1 0.0220747, columns added 19, max price 1.78e-06, cols 10541, 120s
+  it 19: master Optimal phase-1 0.0215346, columns added 10, max price 3.01e-06, cols 10551, 121s
+  it 20: master Optimal phase-1 0.0116388, columns added 35, max price 1.73e-06, cols 10586, 122s
+  it 21: master Optimal phase-1 0.0110823, columns added 27, max price 2.25e-06, cols 10613, 123s
+  it 22: phase-1 -6.78e-08 -> LP relaxation feasible (floating point), 124s
+6 682956 {'result': 'feasible (float)', 'phase1': -6.782124747737459e-08, 'it': 22, 't': 124}
+r=6 L=764940: line types 23710 (22197 without a block point), linking rows 923, base unknowns 356, packs 38, setup 19s
+  it 0: master Optimal phase-1 62013.8, columns added 1132, max price 141, cols 2645, 22s
+  it 1: master Optimal phase-1 19712.1, columns added 1032, max price 40.2, cols 3677, 25s
+  it 2: master Optimal phase-1 6592.13, columns added 971, max price 5.7, cols 4648, 29s
+  it 3: master Optimal phase-1 892.841, columns added 721, max price 8.51, cols 5369, 36s
+  it 4: master Optimal phase-1 0.684514, columns added 750, max price 0.0393, cols 6119, 45s
+  it 5: phase-1 0 -> LP relaxation feasible (floating point), 49s
+6 764940 {'result': 'feasible (float)', 'phase1': 0.0, 'it': 5, 't': 49}
+r=6 L=794220: line types 23710 (22105 without a block point), linking rows 923, base unknowns 356, packs 41, setup 21s
+  it 0: master Optimal phase-1 347557, columns added 1195, max price 68.9, cols 2800, 25s
+  it 1: master Optimal phase-1 102366, columns added 1050, max price 41.7, cols 3850, 28s
+  it 2: master Optimal phase-1 55165.9, columns added 1071, max price 23.1, cols 4921, 30s
+  it 3: master Optimal phase-1 42397.6, columns added 853, max price 15, cols 5774, 36s
+  it 4: master Optimal phase-1 32930.8, columns added 829, max price 5.78, cols 6603, 41s
+  it 5: master Optimal phase-1 14965.6, columns added 831, max price 2.2, cols 7434, 54s
+  it 6: master Optimal phase-1 7849.52, columns added 858, max price 1.81, cols 8292, 62s
+  it 7: master Optimal phase-1 5761.25, columns added 560, max price 0.233, cols 8852, 72s
+  it 8: master Optimal phase-1 3155.74, columns added 732, max price 0.389, cols 9584, 86s
+  it 9: master Optimal phase-1 2767.38, columns added 512, max price 0.129, cols 10096, 93s
+  it 10: master Optimal phase-1 1360.55, columns added 550, max price 0.231, cols 10646, 99s
+  it 11: master Optimal phase-1 397.686, columns added 514, max price 0.158, cols 11160, 109s
+  it 12: master Optimal phase-1 249.446, columns added 467, max price 0.0888, cols 11627, 113s
+  it 13: master Optimal phase-1 0.88603, columns added 821, max price 0.919, cols 12448, 123s
+  it 14: master Optimal phase-1 0.241386, columns added 341, max price 0.00339, cols 12789, 140s
+  it 15: master Optimal phase-1 0.0227398, columns added 201, max price 0.0516, cols 12990, 159s
+  it 16: phase-1 -8.92e-09 -> LP relaxation feasible (floating point), 174s
+6 794220 {'result': 'feasible (float)', 'phase1': -8.920542949295017e-09, 'it': 16, 't': 174}
+r=6 L=959652: line types 31332 (29727 without a block point), linking rows 923, base unknowns 356, packs 41, setup 25s
+  it 0: master Optimal phase-1 407071, columns added 980, max price 99.6, cols 2585, 29s
+  it 1: master Optimal phase-1 174775, columns added 990, max price 53.9, cols 3575, 30s
+  it 2: master Optimal phase-1 36341.3, columns added 1124, max price 19.9, cols 4699, 34s
+  it 3: master Optimal phase-1 24226, columns added 916, max price 8.22, cols 5615, 40s
+  it 4: master Optimal phase-1 20475.9, columns added 850, max price 3.84, cols 6465, 45s
+  it 5: master Optimal phase-1 11199.7, columns added 938, max price 0.989, cols 7403, 50s
+  it 6: master Optimal phase-1 8369.52, columns added 735, max price 0.537, cols 8138, 56s
+  it 7: master Optimal phase-1 4437.87, columns added 561, max price 0.221, cols 8699, 67s
+  it 8: master Optimal phase-1 1721.3, columns added 550, max price 0.739, cols 9249, 75s
+  it 9: master Optimal phase-1 1.08487, columns added 609, max price 0.00391, cols 9858, 85s
+  it 10: master Optimal phase-1 0.0715367, columns added 296, max price 0.000767, cols 10154, 104s
+  it 11: phase-1 1.78e-08 -> LP relaxation feasible (floating point), 115s
+6 959652 {'result': 'feasible (float)', 'phase1': 1.781829760080842e-08, 'it': 11, 't': 115}
+r=6 L=988932: line types 31332 (29638 without a block point), linking rows 923, base unknowns 356, packs 43, setup 23s
+  it 0: master Optimal phase-1 19906, columns added 1177, max price 77, cols 2871, 27s
+  it 1: master Optimal phase-1 6801.76, columns added 994, max price 28.6, cols 3865, 30s
+  it 2: master Optimal phase-1 165.447, columns added 849, max price 62.7, cols 4714, 36s
+  it 3: phase-1 -1.22e-09 -> LP relaxation feasible (floating point), 43s
+6 988932 {'result': 'feasible (float)', 'phase1': -1.2204209336435017e-09, 'it': 3, 't': 43}
+r=6 L=1070916: line types 48370 (46034 without a block point), linking rows 924, base unknowns 356, packs 59, setup 31s
+  it 0: master Optimal phase-1 131921, columns added 1353, max price 45.8, cols 3689, 35s
+  it 1: master Optimal phase-1 13853.1, columns added 1310, max price 41.6, cols 4999, 38s
+  it 2: master Optimal phase-1 3222.19, columns added 1086, max price 41.5, cols 6085, 43s
+  it 3: master Optimal phase-1 0.131768, columns added 775, max price 0.165, cols 6860, 51s
+  it 4: phase-1 1.76e-08 -> LP relaxation feasible (floating point), 55s
+6 1070916 {'result': 'feasible (float)', 'phase1': 1.7609483636996253e-08, 'it': 4, 't': 55}
+r=6 L=1072380: line types 41797 (39461 without a block point), linking rows 925, base unknowns 356, packs 59, setup 35s
+  it 0: master Optimal phase-1 131253, columns added 1383, max price 44.7, cols 3719, 39s
+  it 1: master Optimal phase-1 13550.1, columns added 1195, max price 60.2, cols 4914, 44s
+  it 2: master Optimal phase-1 2850.38, columns added 1066, max price 46.1, cols 5980, 51s
+  it 3: phase-1 8.75e-09 -> LP relaxation feasible (floating point), 59s
+6 1072380 {'result': 'feasible (float)', 'phase1': 8.74679628200254e-09, 'it': 3, 't': 59}
+r=6 L=1154364: line types 24759 (22754 without a block point), linking rows 923, base unknowns 356, packs 51, setup 23s
+  it 0: master Optimal phase-1 458561, columns added 974, max price 44.6, cols 2979, 26s
+  it 1: master Optimal phase-1 122883, columns added 853, max price 52.7, cols 3832, 28s
+  it 2: master Optimal phase-1 41501.3, columns added 721, max price 34.7, cols 4553, 30s
+  it 3: master Optimal phase-1 5130.55, columns added 663, max price 24.8, cols 5216, 33s
+  it 4: master Optimal phase-1 3298.96, columns added 488, max price 4.75, cols 5704, 36s
+  it 5: master Optimal phase-1 0.81818, columns added 578, max price 2.32, cols 6282, 41s
+  it 6: phase-1 1.06e-07 -> LP relaxation feasible (floating point), 45s
+6 1154364 {'result': 'feasible (float)', 'phase1': 1.0599685762600042e-07, 'it': 6, 't': 45}
+r=6 L=1183644: line types 24759 (23578 without a block point), linking rows 923, base unknowns 356, packs 30, setup 22s
+  it 0: master Optimal phase-1 646065, columns added 639, max price 56.8, cols 1820, 25s
+  it 1: master Optimal phase-1 393411, columns added 559, max price 38, cols 2379, 25s
+  it 2: master Optimal phase-1 207601, columns added 547, max price 31.4, cols 2926, 27s
+  it 3: master Optimal phase-1 149885, columns added 544, max price 28, cols 3470, 28s
+  it 4: master Optimal phase-1 91617, columns added 452, max price 8.76, cols 3922, 29s
+  it 5: master Optimal phase-1 64155.8, columns added 453, max price 1.94, cols 4375, 30s
+  it 6: master Optimal phase-1 53485.7, columns added 329, max price 3.34, cols 4704, 31s
+  it 7: master Optimal phase-1 39610.8, columns added 384, max price 1.59, cols 5088, 33s
+  it 8: master Optimal phase-1 22794.9, columns added 493, max price 2.43, cols 5581, 35s
+  it 9: master Optimal phase-1 18058.2, columns added 423, max price 3.78, cols 6004, 37s
+  it 10: master Optimal phase-1 14678.9, columns added 365, max price 1.78, cols 6369, 38s
+  it 11: master Optimal phase-1 9405.46, columns added 409, max price 1.26, cols 6778, 40s
+  it 12: master Optimal phase-1 6426.11, columns added 355, max price 0.802, cols 7133, 42s
+  it 13: master Optimal phase-1 5537, columns added 565, max price 0.677, cols 7698, 43s
+  it 14: master Optimal phase-1 5373.2, columns added 309, max price 0.334, cols 8007, 44s
+  it 15: master Optimal phase-1 5110.04, columns added 280, max price 0.5, cols 8287, 46s
+  it 16: master Optimal phase-1 5066.95, columns added 207, max price 0.245, cols 8494, 47s
+  it 17: master Optimal phase-1 4536.51, columns added 318, max price 0.216, cols 8812, 49s
+  it 18: master Optimal phase-1 4468.57, columns added 175, max price 0.316, cols 8987, 50s
+  it 19: master Optimal phase-1 3724.21, columns added 248, max price 1.01, cols 9235, 51s
+  it 20: master Optimal phase-1 3567.63, columns added 78, max price 0.407, cols 9313, 53s
+  it 21: master Optimal phase-1 3542.44, columns added 111, max price 0.27, cols 9424, 54s
+  it 22: master Optimal phase-1 2488.26, columns added 224, max price 0.444, cols 9648, 57s
+  it 23: master Optimal phase-1 2197.52, columns added 155, max price 0.253, cols 9803, 58s
+  it 24: master Optimal phase-1 5.93861, columns added 276, max price 0.46, cols 10079, 63s
+  it 25: master Optimal phase-1 5.93037, columns added 274, max price 0.000766, cols 10353, 69s
+  it 26: master Optimal phase-1 5.43868, columns added 122, max price 0.000102, cols 10475, 75s
+  it 27: master Optimal phase-1 5.4356, columns added 103, max price 5.77e-05, cols 10578, 76s
+  it 28: master Optimal phase-1 5.35703, columns added 57, max price 3.01e-05, cols 10635, 79s
+  it 29: master Optimal phase-1 5.33348, columns added 55, max price 3.59e-05, cols 10690, 81s
+  it 30: master Optimal phase-1 5.33214, columns added 73, max price 8.9e-05, cols 10763, 82s
+  it 31: master Optimal phase-1 5.33103, columns added 36, max price 4.17e-05, cols 10799, 83s
+  it 32: master Optimal phase-1 5.32415, columns added 44, max price 8.33e-05, cols 10843, 84s
+  it 33: master Optimal phase-1 5.32213, columns added 17, max price 2.62e-05, cols 10860, 84s
+  it 34: master Optimal phase-1 5.32194, columns added 31, max price 2.15e-05, cols 10891, 84s
+  it 35: master Optimal phase-1 5.28299, columns added 73, max price 7.41e-05, cols 10964, 85s
+  it 36: master Optimal phase-1 5.28272, columns added 32, max price 2.27e-05, cols 10996, 86s
+  it 37: master Optimal phase-1 5.2813, columns added 46, max price 4.7e-05, cols 11042, 86s
+  it 38: master Optimal phase-1 5.27873, columns added 40, max price 3.32e-05, cols 11082, 87s
+  it 39: master Optimal phase-1 5.27866, columns added 16, max price 1.85e-05, cols 11098, 87s
+  it 40: master Optimal phase-1 5.27866, columns added 15, max price 1.43e-05, cols 11113, 87s
+  it 41: master Optimal phase-1 5.27329, columns added 24, max price 1.37e-05, cols 11137, 88s
+  it 42: master Optimal phase-1 5.25448, columns added 71, max price 0.000301, cols 11208, 89s
+  it 43: master Optimal phase-1 5.25309, columns added 31, max price 1.56e-05, cols 11239, 94s
+  it 44: master Optimal phase-1 5.10277, columns added 21, max price 1.61e-05, cols 11260, 95s
+  it 45: master Optimal phase-1 5.10159, columns added 11, max price 8.09e-06, cols 11271, 96s
+  it 46: master Optimal phase-1 5.10065, columns added 12, max price 6.04e-06, cols 11283, 96s
+  it 47: master Optimal phase-1 5.10065, columns added 4, max price 1.03e-05, cols 11287, 96s
+  it 48: master Optimal phase-1 5.0112, columns added 36, max price 1e-05, cols 11323, 99s
+  it 49: master Optimal phase-1 5.00584, columns added 46, max price 8.88e-06, cols 11369, 100s
+  it 50: master Optimal phase-1 5.00584, columns added 48, max price 1.21e-05, cols 11417, 101s
+  it 51: master Optimal phase-1 5.00572, columns added 11, max price 4.18e-06, cols 11428, 101s
+  it 52: master Optimal phase-1 5.00572, columns added 23, max price 1.01e-05, cols 11451, 101s
+  it 53: master Optimal phase-1 5.00572, columns added 10, max price 3.93e-06, cols 11461, 102s
+  it 54: master Optimal phase-1 5.00572, columns added 6, max price 2.64e-06, cols 11467, 102s
+  it 55: master Optimal phase-1 5.00387, columns added 28, max price 1.55e-05, cols 11495, 103s
+  it 56: master Optimal phase-1 5.00342, columns added 13, max price 6.18e-06, cols 11508, 103s
+  it 57: master Optimal phase-1 5.00338, columns added 11, max price 8.13e-06, cols 11519, 103s
+  it 58: master Optimal phase-1 5.00338, columns added 6, max price 3.67e-06, cols 11525, 104s
+  it 59: master Optimal phase-1 5.00338, columns added 0, max price 0, cols 11525, 104s
+6 1183644 {'result': 'infeasible (float)', 'phase1': 5.003376426233059, 't': 104}
+r=6 L=1349076: line types 11473 (10292 without a block point), linking rows 923, base unknowns 356, packs 30, setup 9s
+  it 0: master Optimal phase-1 582586, columns added 656, max price 14.3, cols 1837, 11s
+  it 1: master Optimal phase-1 128032, columns added 644, max price 4.15, cols 2481, 12s
+  it 2: master Optimal phase-1 46576.7, columns added 689, max price 3.15, cols 3170, 14s
+  it 3: master Optimal phase-1 30766.4, columns added 608, max price 2.26, cols 3778, 15s
+  it 4: master Optimal phase-1 11914.7, columns added 715, max price 1.36, cols 4493, 19s
+  it 5: master Optimal phase-1 7445.19, columns added 610, max price 1.97, cols 5103, 20s
+  it 6: master Optimal phase-1 6378.34, columns added 489, max price 0.588, cols 5592, 22s
+  it 7: master Optimal phase-1 4478.34, columns added 501, max price 0.317, cols 6093, 24s
+  it 8: master Optimal phase-1 2742.23, columns added 491, max price 0.498, cols 6584, 27s
+  it 9: master Optimal phase-1 1270.6, columns added 490, max price 0.293, cols 7074, 29s
+  it 10: master Optimal phase-1 764.845, columns added 348, max price 0.235, cols 7422, 31s
+  it 11: master Optimal phase-1 0.577861, columns added 245, max price 0.0196, cols 7667, 34s
+  it 12: master Optimal phase-1 0.542046, columns added 198, max price 0.000135, cols 7865, 38s
+  it 13: master Optimal phase-1 0.498187, columns added 161, max price 0.000904, cols 8026, 43s
+  it 14: master Optimal phase-1 0.495666, columns added 79, max price 6.82e-05, cols 8105, 47s
+  it 15: master Optimal phase-1 0.493679, columns added 51, max price 8.95e-05, cols 8156, 47s
+  it 16: master Optimal phase-1 0.453443, columns added 88, max price 1.74e-05, cols 8244, 49s
+  it 17: master Optimal phase-1 0.447729, columns added 52, max price 1.01e-05, cols 8296, 49s
+  it 18: master Optimal phase-1 0.446714, columns added 23, max price 7.91e-06, cols 8319, 49s
+  it 19: master Optimal phase-1 0.443553, columns added 25, max price 3.53e-06, cols 8344, 50s
+  it 20: master Optimal phase-1 0.440805, columns added 19, max price 5.57e-06, cols 8363, 50s
+  it 21: master Optimal phase-1 0.440797, columns added 8, max price 4.4e-06, cols 8371, 50s
+  it 22: master Optimal phase-1 0.440474, columns added 86, max price 4.79e-06, cols 8457, 51s
+  it 23: master Optimal phase-1 0.43044, columns added 14, max price 3.13e-06, cols 8471, 51s
+  it 24: master Optimal phase-1 0.410187, columns added 34, max price 3.16e-06, cols 8505, 52s
+  it 25: master Optimal phase-1 0.378155, columns added 23, max price 2.18e-06, cols 8528, 54s
+  it 26: master Optimal phase-1 0.37783, columns added 16, max price 1.86e-06, cols 8544, 54s
+  it 27: master Optimal phase-1 0.377214, columns added 28, max price 1.86e-06, cols 8572, 54s
+  it 28: master Optimal phase-1 0.365925, columns added 7, max price 6.01e-07, cols 8579, 55s
+  it 29: master Optimal phase-1 0.365524, columns added 15, max price 9.09e-07, cols 8594, 55s
+  it 30: master Optimal phase-1 0.364963, columns added 7, max price 6.2e-07, cols 8601, 56s
+  it 31: master Optimal phase-1 0.364776, columns added 12, max price 2.39e-06, cols 8613, 56s
+  it 32: master Optimal phase-1 0.364714, columns added 43, max price 5.05e-06, cols 8656, 56s
+  it 33: master Optimal phase-1 0.364714, columns added 15, max price 1.36e-06, cols 8671, 57s
+  it 34: master Optimal phase-1 0.364714, columns added 2, max price 2.94e-07, cols 8673, 57s
+  it 35: master Optimal phase-1 0.364714, columns added 0, max price 0, cols 8673, 57s
+6 1349076 {'result': 'infeasible (float)', 'phase1': 0.36471351799797175, 't': 57}

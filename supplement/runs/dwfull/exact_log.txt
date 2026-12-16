@@ -1,0 +1,8 @@
+r=0 L=696864: float phase-1 0.02042, 10358 columns, setup 17s
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+  live line types 1727, 22s
+  round 0: exact master problem is solved [optimal], phase-1 value 9703.66287, 102s
+    float pricing on the exact duals: 496 columns, max price 14.9, 134s
+  round 1: exact master problem is solved [optimal], phase-1 value 1598.47997, 512s
+    float pricing on the exact duals: 568 columns, max price 125, 579s

@@ -1,0 +1,51 @@
+0 667584 {"result": "feasible (float)", "phase1": 2.182488503366435e-08, "it": 6, "t": 53}
+0 667584 {"result": "feasible (float)", "phase1": 2.182488503366435e-08, "it": 6, "t": 44}
+0 696864 {"result": "no exact certificate", "t": 360, "phase1": 0.020417758265762056}
+0 778848 {"result": "feasible (float)", "phase1": 2.0538632429199914e-08, "it": 6, "t": 79}
+0 780312 {"result": "feasible (float)", "phase1": 2.0831514700667952e-08, "it": 6, "t": 91}
+0 862296 {"result": "feasible (float)", "phase1": -6.905290895406981e-09, "it": 7, "t": 72}
+0 696864 {"result": "infeasible (float)", "phase1": 0.020417758265762056, "t": 132}
+0 891576 {"result": "feasible (float)", "phase1": 1.4339721325524261e-08, "it": 5, "t": 66}
+0 973560 {"result": "feasible (float)", "phase1": -1.1771463842292544e-08, "it": 8, "t": 109}
+0 975024 {"result": "feasible (float)", "phase1": 1.733249857180066e-08, "it": 9, "t": 141}
+0 1057008 {"result": "feasible (float)", "phase1": 3.313662279959189e-08, "it": 5, "t": 60}
+0 1086288 {"result": "feasible (float)", "phase1": 2.49621009051507e-09, "it": 9, "t": 89}
+0 1168272 {"result": "feasible (float)", "phase1": 5.662283881868276e-12, "it": 5, "t": 56}
+0 1169736 {"result": "feasible (float)", "phase1": -5.780517361722204e-09, "it": 5, "t": 49}
+0 1251720 {"result": "feasible (float)", "phase1": -1.1996906948844851e-08, "it": 21, "t": 125}
+0 1281000 {"result": "feasible (float)", "phase1": 6.117539847633375e-08, "it": 7, "t": 54}
+3 632814 {"result": "infeasible (float)", "phase1": 0.5363838307369406, "t": 121}
+3 634278 {"result": "feasible (float)", "phase1": 0.0, "it": 19, "t": 104}
+3 716262 {"result": "feasible (float)", "phase1": 1.569596417264839e-07, "it": 7, "t": 56}
+3 745542 {"result": "feasible (float)", "phase1": 0.0, "it": 9, "t": 95}
+3 910974 {"result": "feasible (float)", "phase1": 0.0, "it": 18, "t": 156}
+3 940254 {"result": "feasible (float)", "phase1": 2.4681720659480716e-09, "it": 3, "t": 43}
+3 1022238 {"result": "feasible (float)", "phase1": -2.560936439851112e-08, "it": 4, "t": 74}
+3 1023702 {"result": "feasible (float)", "phase1": 8.044857818881329e-08, "it": 4, "t": 82}
+3 1105686 {"result": "feasible (float)", "phase1": 0.0, "it": 5, "t": 61}
+3 1134966 {"result": "infeasible (float)", "phase1": 0.48375182586171556, "t": 129}
+3 1300398 {"result": "feasible (float)", "phase1": 0.0, "it": 12, "t": 60}
+3 1329678 {"result": "feasible (float)", "phase1": 0.0, "it": 8, "t": 38}
+4 732488 {"result": "infeasible (float)", "phase1": 0.011091850690466651, "t": 168}
+4 761768 {"result": "feasible (float)", "phase1": 4.995208896971373e-09, "it": 10, "t": 89}
+4 843752 {"result": "feasible (float)", "phase1": -6.330264645909054e-09, "it": 10, "t": 106}
+4 845216 {"result": "feasible (float)", "phase1": -8.415335585254527e-09, "it": 9, "t": 100}
+4 927200 {"result": "feasible (float)", "phase1": 1.817972072268755e-08, "it": 6, "t": 68}
+4 956480 {"result": "feasible (float)", "phase1": 1.0434907209370373e-07, "it": 14, "t": 166}
+4 1038464 {"result": "feasible (float)", "phase1": 3.5124991847569425e-09, "it": 4, "t": 77}
+4 1039928 {"result": "feasible (float)", "phase1": 8.141702861478444e-09, "it": 2, "t": 50}
+4 1121912 {"result": "infeasible (float)", "phase1": 0.23925258736257995, "t": 179}
+4 1151192 {"result": "feasible (float)", "phase1": 0.0, "it": 10, "t": 127}
+4 1233176 {"result": "feasible (float)", "phase1": 5.308337523453468e-09, "it": 17, "t": 92}
+4 1234640 {"result": "feasible (float)", "phase1": 6.810755770624144e-08, "it": 7, "t": 74}
+6 681492 {"result": "feasible (float)", "phase1": 0.0, "it": 13, "t": 121}
+6 682956 {"result": "feasible (float)", "phase1": -6.782124747737459e-08, "it": 22, "t": 124}
+6 764940 {"result": "feasible (float)", "phase1": 0.0, "it": 5, "t": 49}
+6 794220 {"result": "feasible (float)", "phase1": -8.920542949295017e-09, "it": 16, "t": 174}
+6 959652 {"result": "feasible (float)", "phase1": 1.781829760080842e-08, "it": 11, "t": 115}
+6 988932 {"result": "feasible (float)", "phase1": -1.2204209336435017e-09, "it": 3, "t": 43}
+6 1070916 {"result": "feasible (float)", "phase1": 1.7609483636996253e-08, "it": 4, "t": 55}
+6 1072380 {"result": "feasible (float)", "phase1": 8.74679628200254e-09, "it": 3, "t": 59}
+6 1154364 {"result": "feasible (float)", "phase1": 1.0599685762600042e-07, "it": 6, "t": 45}
+6 1183644 {"result": "infeasible (float)", "phase1": 5.003376426233059, "t": 104}
+6 1349076 {"result": "infeasible (float)", "phase1": 0.36471351799797175, "t": 57}

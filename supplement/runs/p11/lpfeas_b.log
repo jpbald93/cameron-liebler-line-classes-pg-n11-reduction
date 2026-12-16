@@ -1,0 +1,27 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+4 732488 d 144 rows 332 LP Optimal 69s
+4 761768 d 144 rows 332 LP Optimal 43s
+4 843752 d 144 rows 332 LP Optimal 32s
+4 845216 d 144 rows 332 LP Optimal 33s
+4 927200 d 144 rows 332 LP Optimal 34s
+4 956480 d 144 rows 332 LP Optimal 33s
+4 1038464 d 144 rows 332 LP Optimal 35s
+4 1039928 d 144 rows 332 LP Optimal 36s
+4 1121912 d 144 rows 332 LP Optimal 35s
+4 1151192 d 144 rows 332 LP Optimal 33s
+4 1233176 d 144 rows 332 LP Optimal 33s
+4 1234640 d 144 rows 332 LP Unknown 33s
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+6 681492 d 156 rows 351 LP Optimal 55s
+6 682956 d 156 rows 351 LP Optimal 54s
+6 764940 d 156 rows 351 LP Optimal 54s
+6 794220 d 156 rows 351 LP Optimal 55s
+6 959652 d 156 rows 351 LP Optimal 54s
+6 988932 d 156 rows 351 LP Optimal 54s
+6 1070916 d 156 rows 351 LP Optimal 55s
+6 1072380 d 156 rows 351 LP Optimal 54s
+6 1154364 d 156 rows 351 LP Optimal 56s
+6 1183644 d 156 rows 351 LP Optimal 57s
+6 1349076 d 156 rows 351 LP Optimal 58s

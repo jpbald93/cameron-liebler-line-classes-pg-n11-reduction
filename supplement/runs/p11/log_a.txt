@@ -1,0 +1,56 @@
+q=11 mode=pg3sys nontrivial PG(3,q) parameters allowed: [37, 40, 41, 42, 45, 48, 49, 50, 53, 56, 57, 58, 61, 64, 65, 66, 69, 72, 73, 74, 77, 80, 81, 82, 85]
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+   r=3 |L|=632814: OPEN: node limit
+   r=3 |L|=634278: OPEN: LP time limit
+   r=3 |L|=716262: OPEN: LP time limit
+   r=3 |L|=745542: OPEN: node limit
+   r=3 |L|=910974: OPEN: LP time limit
+   r=3 |L|=940254: OPEN: LP time limit
+   r=3 |L|=1022238: OPEN: LP time limit
+   r=3 |L|=1023702: OPEN: LP time limit
+   r=3 |L|=1105686: OPEN: node limit
+   r=3 |L|=1134966: OPEN: node limit
+   r=3 |L|=1300398: OPEN: node limit
+   r=3 |L|=1329678: OPEN: LP time limit
+r=3: S=[37, 42, 45, 58, 61, 66, 69, 82, 85] k in [-6,8]; 1342 sizes; LP nodes 80; open [632814, 634278, 716262, 745542, 910974, 940254, 1022238, 1023702, 1105686, 1134966, 1300398, 1329678] (192s)
+   r=0 |L|=667584: OPEN: node limit
+   r=0 |L|=696864: OPEN: node limit
+   r=0 |L|=778848: OPEN: node limit
+   r=0 |L|=780312: OPEN: node limit
+   r=0 |L|=862296: OPEN: node limit
+   r=0 |L|=891576: OPEN: node limit
+   r=0 |L|=973560: OPEN: node limit
+   r=0 |L|=975024: OPEN: node limit
+   r=0 |L|=1057008: OPEN: node limit
+   r=0 |L|=1086288: OPEN: node limit
+   r=0 |L|=1168272: OPEN: node limit
+   r=0 |L|=1169736: OPEN: node limit
+   r=0 |L|=1251720: OPEN: node limit
+   r=0 |L|=1281000: OPEN: node limit
+r=0: S=[0, 1, 40, 48, 49, 57, 64, 72, 73, 81, 120, 121] k in [-10,11]; 1343 sizes; LP nodes 126; open [667584, 696864, 778848, 780312, 862296, 891576, 973560, 975024, 1057008, 1086288, 1168272, 1169736, 1251720, 1281000] (30s)
+   r=6 |L|=681492: OPEN: node limit
+   r=6 |L|=682956: OPEN: node limit
+   r=6 |L|=764940: OPEN: node limit
+   r=6 |L|=794220: OPEN: node limit
+   r=6 |L|=959652: OPEN: node limit
+   r=6 |L|=988932: OPEN: node limit
+   r=6 |L|=1070916: OPEN: node limit
+   r=6 |L|=1072380: OPEN: node limit
+   r=6 |L|=1154364: OPEN: node limit
+   r=6 |L|=1183644: OPEN: node limit
+   r=6 |L|=1349076: OPEN: node limit
+r=6: S=[37, 40, 45, 48, 61, 64, 69, 72, 85] k in [-6,8]; 1342 sizes; LP nodes 107; open [681492, 682956, 764940, 794220, 959652, 988932, 1070916, 1072380, 1154364, 1183644, 1349076] (32s)
+   r=9 |L|=730170: OPEN: node limit
+   r=9 |L|=731634: OPEN: node limit
+   r=9 |L|=813618: OPEN: node limit
+   r=9 |L|=842898: OPEN: node limit
+   r=9 |L|=924882: OPEN: LP time limit
+   r=9 |L|=926346: OPEN: node limit
+   r=9 |L|=1008330: OPEN: node limit
+   r=9 |L|=1037610: OPEN: node limit
+   r=9 |L|=1119594: OPEN: node limit
+   r=9 |L|=1121058: OPEN: node limit
+   r=9 |L|=1203042: OPEN: node limit
+   r=9 |L|=1232322: OPEN: node limit
+r=9: S=[42, 49, 57, 58, 66, 73, 81, 82] k in [-6,8]; 1342 sizes; LP nodes 110; open [730170, 731634, 813618, 842898, 924882, 926346, 1008330, 1037610, 1119594, 1121058, 1203042, 1232322] (44s)

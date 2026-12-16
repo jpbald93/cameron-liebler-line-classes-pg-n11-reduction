@@ -1,0 +1,25 @@
+q=11 mode=pg3sys nontrivial PG(3,q) parameters allowed: [37, 40, 41, 42, 45, 48, 49, 50, 53, 56, 57, 58, 61, 64, 65, 66, 69, 72, 73, 74, 77, 80, 81, 82, 85]
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+   r=4 |L|=732488: OPEN: node limit
+   r=4 |L|=761768: OPEN: node limit
+   r=4 |L|=843752: OPEN: node limit
+   r=4 |L|=845216: OPEN: node limit
+   r=4 |L|=927200: OPEN: node limit
+   r=4 |L|=956480: OPEN: node limit
+   r=4 |L|=1038464: OPEN: node limit
+   r=4 |L|=1039928: OPEN: node limit
+   r=4 |L|=1121912: OPEN: node limit
+   r=4 |L|=1151192: OPEN: node limit
+   r=4 |L|=1233176: OPEN: node limit
+   r=4 |L|=1234640: OPEN: LP time limit
+r=4: S=[40, 41, 49, 56, 64, 65, 73, 80] k in [-6,8]; 1342 sizes; LP nodes 111; open [732488, 761768, 843752, 845216, 927200, 956480, 1038464, 1039928, 1121912, 1151192, 1233176, 1234640] (62s)
+   r=1 |L|=683810: OPEN: LP time limit
+   r=1 |L|=713090: OPEN: node limit
+   r=1 |L|=795074: OPEN: LP time limit
+   r=1 |L|=796538: OPEN: LP time limit
+   r=1 |L|=878522: OPEN: LP time limit
+   r=1 |L|=907802: OPEN: LP time limit
+   r=1 |L|=989786: OPEN: LP time limit
+   r=1 |L|=991250: OPEN: LP time limit
+   r=1 |L|=1073234: OPEN: LP time limit

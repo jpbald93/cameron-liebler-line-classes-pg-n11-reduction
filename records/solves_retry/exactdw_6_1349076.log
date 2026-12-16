@@ -1,0 +1,22 @@
+r=6 L=1349076: float phase-1 0.3647, 8673 columns, setup 5s
+  live line types 1181, 7s
+  round 0: exact master problem is solved [optimal], phase-1 value 161747.325, 26s
+    float pricing on the exact duals: 367 columns, max price 10.2, 35s
+  round 1: exact master problem is solved [optimal], phase-1 value 125206.89, 71s
+    float pricing on the exact duals: 339 columns, max price 18.7, 80s
+  round 2: exact master problem is solved [optimal], phase-1 value 81460.5028, 103s
+    float pricing on the exact duals: 322 columns, max price 16.4, 111s
+  round 3: exact master problem is solved [optimal], phase-1 value 64726.4922, 132s
+    float pricing on the exact duals: 342 columns, max price 3.16, 142s
+  round 4: exact master problem is solved [optimal], phase-1 value 58883.058, 181s
+    float pricing on the exact duals: 307 columns, max price 1.5, 191s
+  round 5: exact master problem is solved [optimal], phase-1 value 55946.9552, 237s
+    float pricing on the exact duals: 301 columns, max price 1.16, 245s
+  round 6: exact master problem is solved [optimal], phase-1 value 28666.7891, 277s
+    float pricing on the exact duals: 350 columns, max price 0.739, 287s
+  round 7: exact master problem is solved [optimal], phase-1 value 24928.5396, 317s
+    float pricing on the exact duals: 274 columns, max price 0.548, 328s
+  round 8: exact master problem is solved [optimal], phase-1 value 21504.0001, 394s
+    float pricing on the exact duals: 257 columns, max price 0.332, 404s
+  round 9: exact master error [unspecified], phase-1 value None, 423s
+6 1349076 {'result': 'exact master: error [unspecified] value None'}

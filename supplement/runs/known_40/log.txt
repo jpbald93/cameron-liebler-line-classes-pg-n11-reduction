@@ -1,0 +1,10 @@
+q=11 mode=pg3test:48+61+40 nontrivial PG(3,q) parameters allowed: [40, 48, 61, 74, 82]
+r=0: S=[0, 1, 40, 48, 120, 121] k in [-10,11]; 1343 sizes; LP nodes 44; open [] (16s)
+   r=1 |L|=1185962: OPEN: node limit
+r=1: S=[1, 2, 74, 82, 121, 122] k in [-10,11]; 1343 sizes; LP nodes 48; open [1185962] (18s)
+r=3: S=[61, 82] k in [-6,6]; 1342 sizes; LP nodes 40; open [] (8s)
+r=4: S=[40] k in [-3,8]; 1342 sizes; LP nodes 0; open [] (7s)
+r=6: S=[40, 48, 61] k in [-4,8]; 1342 sizes; LP nodes 41; open [] (9s)
+r=7: S=[61, 74, 82] k in [-6,6]; 1342 sizes; LP nodes 41; open [] (9s)
+r=9: S=[82] k in [-6,5]; 1342 sizes; LP nodes 0; open [] (7s)
+r=10: S=[40, 61] k in [-4,8]; 1342 sizes; LP nodes 40; open [] (8s)

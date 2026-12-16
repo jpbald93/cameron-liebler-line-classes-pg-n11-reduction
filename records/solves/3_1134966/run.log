@@ -1,0 +1,3 @@
+r=3 L=1134966: reduced system 72228 x 39904 (26219 line types removed), 28s
+  SoPlex exact on the reduced system: fail, 4028s
+3 1134966 {'result': 'reduced system: fail', 't': 4028}

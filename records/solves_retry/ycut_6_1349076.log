@@ -1,0 +1,26 @@
+r=6 L=1349076: 923 rows, base 356, blocks 11473
+  blocks with a failed/unbounded pricing LP: 57
+  round 0: bad 264, s_max 6.3020749973740184e-06, 35s
+  check False, margin -28016944745.746387
+  207 cuts
+  round 1: bad 1181, s_max 5.089550643573679e-07, 69s
+  check False, margin -1180.0
+  1181 cuts
+  round 2: bad 1181, s_max 5.089550643573679e-07, 96s
+  check False, margin -1180.0
+  1181 cuts
+  round 3: bad 1181, s_max 5.089550643573679e-07, 126s
+  check False, margin -1180.0
+  1181 cuts
+  round 4: bad 1181, s_max 5.089550643573679e-07, 155s
+  check False, margin -1180.0
+  1181 cuts
+  round 5: bad 1181, s_max 5.089550643573679e-07, 182s
+  check False, margin -1180.0
+  1181 cuts
+  round 6: bad 1181, s_max 5.089550643573679e-07, 210s
+  check False, margin -1180.0
+  1181 cuts
+  round 7: bad 1181, s_max 5.089550643573679e-07, 240s
+  check False, margin -1180.0
+  1181 cuts

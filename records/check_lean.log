@@ -1,0 +1,157 @@
+CLPG11.theta2_dvd : ∀ (q D s : ℤ),
+  (q ^ 2 + q + 1) * s = q * D * ((q + 1) ^ 2 * (q ^ 2 + 1) - D) → q ^ 2 + q + 1 ∣ D * (q + 1 - D)
+CLPG11.sieve11 : ∀ (D : ℤ), 133 ∣ D * (12 - D) ↔ D % 133 = 0 ∨ D % 133 = 12 ∨ D % 133 = 19 ∨ D % 133 = 126
+CLPG11.sieve11_of_moment : ∀ (D s : ℤ),
+  (11 ^ 2 + 11 + 1) * s = 11 * D * ((11 + 1) ^ 2 * (11 ^ 2 + 1) - D) →
+    D % 133 = 0 ∨ D % 133 = 12 ∨ D % 133 = 19 ∨ D % 133 = 126
+CLPG11.S11_table : List.map CLPG11.S11 (List.range 12) =
+  [[40, 48, 49, 57, 64, 72, 73, 81, 0, 1, 120, 121], [41, 49, 50, 58, 65, 73, 74, 82, 1, 2, 121, 122], [],
+    [37, 42, 45, 58, 61, 66, 69, 82, 85], [40, 41, 49, 56, 64, 65, 73, 80], [], [37, 40, 45, 48, 61, 64, 69, 72, 85],
+    [37, 50, 53, 58, 61, 74, 77, 82, 85], [], [42, 49, 57, 58, 66, 73, 81, 82], [37, 40, 53, 56, 61, 64, 77, 80, 85],
+    []]
+CLPG11.S11_empty : CLPG11.S11 2 = [] ∧ CLPG11.S11 5 = [] ∧ CLPG11.S11 8 = [] ∧ CLPG11.S11 11 = []
+CLPG11.X11_complement : List.map (fun x => 122 - x) CLPG11.X11 = CLPG11.X11.reverse
+CLPG11.nlines11 : ℕ
+CLPG11.comp11 : ℕ × ℕ → ℕ × ℕ
+CLPG11.openReps11 : List (ℕ × ℕ)
+CLPG11.openPairs11 : List (ℕ × ℕ)
+CLPG11.openReps11_length : CLPG11.openReps11.length = 49
+CLPG11.openPairs11_length : CLPG11.openPairs11.length = 98
+CLPG11.openPairs11_split : CLPG11.openPairs11 = CLPG11.openReps11 ++ List.map CLPG11.comp11 CLPG11.openReps11
+CLPG11.comp11_involutive : ∀ p ∈ CLPG11.openPairs11, CLPG11.comp11 (CLPG11.comp11 p) = p
+CLPG11.comp11_closed : ∀ p ∈ CLPG11.openPairs11, CLPG11.comp11 p ∈ CLPG11.openPairs11
+CLPG11.comp11_no_fixed : ∀ p ∈ CLPG11.openPairs11, CLPG11.comp11 p ≠ p
+CLPG11.open_reps_pairing : ∀ p ∈ CLPG11.openPairs11, p ∈ CLPG11.openReps11 ∨ CLPG11.comp11 p ∈ CLPG11.openReps11
+CLPG11.comp11_residues : CLPG11.comp11 (0, 667584) = (1, 1297226) ∧
+  CLPG11.comp11 (3, 632814) = (10, 1331996) ∧
+    CLPG11.comp11 (4, 732488) = (9, 1232322) ∧ CLPG11.comp11 (6, 681492) = (7, 1283318)
+CLPG11.intsol11 : List (ℕ × ℕ)
+CLPG11.intsol11_table : CLPG11.intsol11.length = 11 ∧
+  CLPG11.intsol11.Nodup ∧
+    (∀ p ∈ CLPG11.intsol11, p ∈ CLPG11.openReps11) ∧
+      (List.filter (fun p => decide (p.1 = 0)) CLPG11.intsol11).length = 10 ∧
+        (List.filter (fun p => decide (p.1 = 0)) CLPG11.openReps11).length = 14
+CLPG11.univ11 : List ℕ
+CLPG11.harmful11 : List (List ℕ)
+CLPG11.subsetList : List ℕ → List ℕ → Bool
+CLPG11.harmless11 : List ℕ → Bool
+CLPG11.maskSetAux : List ℕ → ℕ → ℕ → List ℕ
+CLPG11.maskSet : ℕ → List ℕ
+CLPG11.allMasks : List ℕ
+CLPG11.countHarmlessAux : List ℕ → ℕ → ℕ
+CLPG11.countHarmless : ℕ
+CLPG11.harmful11_length : CLPG11.harmful11.length = 22
+CLPG11.harmful11_subset : ∀ H ∈ CLPG11.harmful11, CLPG11.subsetList H CLPG11.univ11 = true
+CLPG11.harmless_count : CLPG11.countHarmless = 65
+CLPG11.maxHarmless11 : List (List ℕ)
+CLPG11.maxHarmless11_ok : CLPG11.maxHarmless11.length = 17 ∧
+  (∀ M ∈ CLPG11.maxHarmless11, CLPG11.subsetList M CLPG11.univ11 = true ∧ CLPG11.harmless11 M = true) ∧
+    ∀ M ∈ CLPG11.maxHarmless11, ∀ M2 ∈ CLPG11.maxHarmless11, M2 ≠ M → (!CLPG11.subsetList M M2) = true
+CLPG11.coveredAux : List ℕ → Bool
+CLPG11.harmless_covered : CLPG11.coveredAux CLPG11.allMasks = true
+CLPG11.single_harmless_thm14 : ∀ a ∈ [40, 41, 42, 45, 50, 53, 56, 57, 58], CLPG11.harmless11 [a] = true
+CLPG11.thm14_finite : ∀ a ∈ [40, 41, 42, 45, 50, 53, 56, 57, 58],
+  ∃ M ∈ CLPG11.maxHarmless11, CLPG11.subsetList [a] M = true
+CLPG11.th2q : ℚ → ℚ
+CLPG11.th3q : ℚ → ℚ
+CLPG11.th3q_eq : ∀ (q : ℚ), CLPG11.th3q q = q ^ 3 + q ^ 2 + q + 1
+CLPG11.th2q_eq : ∀ (q : ℚ), CLPG11.th2q q = q ^ 2 + q + 1
+CLPG11.nlines11_eq : CLPG11.nlines11 = 1964810
+CLPG11.comp11_apply : ∀ (p : ℕ × ℕ), CLPG11.comp11 p = ((13 - p.1) % 12, 1964810 - p.2)
+CLPG11.subsetList_iff : ∀ (A B : List ℕ), CLPG11.subsetList A B = true ↔ ∀ x ∈ A, x ∈ B
+CLPG11.harmless11_iff : ∀ (A : List ℕ), CLPG11.harmless11 A = true ↔ ∀ H ∈ CLPG11.harmful11, ¬∀ x ∈ H, x ∈ A
+CLPG11.open_reps_pairing_iff : (∀ p ∈ CLPG11.openPairs11, p ∈ CLPG11.openReps11 ∨ CLPG11.comp11 p ∈ CLPG11.openReps11) ∧
+  ∀ p ∈ CLPG11.openReps11, p ∈ CLPG11.openPairs11
+CLPG11.th3q_sub_th2q : ∀ (q : ℚ), CLPG11.th3q q - CLPG11.th2q q = q ^ 3
+CLPG11.th2q_sub_succ : ∀ (q : ℚ), CLPG11.th2q q - (q + 1) = q ^ 2
+CLPG11.global_solid_second : ∀ (q C S2 Ul T2 : ℚ),
+  Ul = C ^ 2 - S2 → T2 = CLPG11.th3q q * S2 + CLPG11.th2q q * Ul → T2 = q ^ 3 * S2 + CLPG11.th2q q * C ^ 2
+CLPG11.global_solid_third : ∀ (q C S3 T3 : ℚ),
+  T3 =
+      CLPG11.th3q q * S3 + CLPG11.th2q q * (CLPG11.th3q q * (C - S3)) +
+        (q + 1) * (C ^ 3 - S3 - CLPG11.th3q q * (C - S3)) →
+    T3 =
+      (CLPG11.th3q q - CLPG11.th2q q * CLPG11.th3q q + (q + 1) * (CLPG11.th3q q - 1)) * S3 +
+          CLPG11.th2q q * CLPG11.th3q q * C +
+        (q + 1) * (C ^ 3 - CLPG11.th3q q * C)
+CLPG11.global_plane_second : ∀ (q C S2 Ul P2 : ℚ),
+  Ul = C ^ 2 - S2 →
+    P2 = (q ^ 2 + 1) * CLPG11.th2q q * S2 + CLPG11.th2q q * Ul →
+      P2 = ((q ^ 2 + 1) * CLPG11.th2q q - CLPG11.th2q q) * S2 + CLPG11.th2q q * C ^ 2
+CLPG11.global_plane_third : ∀ (q C S3 P3 : ℚ),
+  P3 =
+      (q ^ 2 + 1) * CLPG11.th2q q * S3 + CLPG11.th2q q * (CLPG11.th3q q * (C - S3)) +
+        (C ^ 3 - S3 - CLPG11.th3q q * (C - S3)) →
+    P3 =
+      ((q ^ 2 + 1) * CLPG11.th2q q - CLPG11.th2q q * CLPG11.th3q q + CLPG11.th3q q - 1) * S3 +
+            CLPG11.th2q q * CLPG11.th3q q * C +
+          C ^ 3 -
+        CLPG11.th3q q * C
+CLPG11.global_fourth : ∀ (q C S4 T4 P4 Ul Upl Us : ℚ),
+  Ul = CLPG11.th3q q * (C - S4) →
+    P4 = (q ^ 2 + 1) * CLPG11.th2q q * S4 + CLPG11.th2q q * Ul + Upl →
+      Us = C ^ 4 - S4 - Ul - Upl →
+        T4 = CLPG11.th3q q * S4 + CLPG11.th2q q * Ul + (q + 1) * Upl + Us →
+          T4 - q * P4 = q ^ 6 * S4 + -q ^ 3 * CLPG11.th3q q * C + C ^ 4
+CLPG11.insolid_plane_second : ∀ (q x S2 T2 : ℚ),
+  T2 = CLPG11.th2q q * S2 + (q + 1) * (x ^ 2 - S2) → T2 = q ^ 2 * S2 + (q + 1) * x ^ 2
+CLPG11.insolid_point_second : ∀ (q x S2 : ℚ),
+  q ≠ 0 → q + 1 ≠ 0 → S2 = (CLPG11.th2q q * x - x ^ 2) / (q ^ 2 + q) → (q ^ 2 + q) * S2 = CLPG11.th2q q * x - x ^ 2
+CLPG11.pg3_incident_degree : ∀ (q c cp x : ℚ), (q ^ 2 + q) * c + x + (q + 1) * cp = x + (q + 1) * (q * c + cp)
+'CLPG11.theta2_dvd' depends on axioms: [propext, Quot.sound]
+'CLPG11.sieve11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.sieve11_of_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.S11_table' does not depend on any axioms
+'CLPG11.S11_empty' does not depend on any axioms
+'CLPG11.X11_complement' does not depend on any axioms
+'CLPG11.nlines11' does not depend on any axioms
+'CLPG11.comp11' does not depend on any axioms
+'CLPG11.openReps11' does not depend on any axioms
+'CLPG11.openPairs11' does not depend on any axioms
+'CLPG11.openReps11_length' does not depend on any axioms
+'CLPG11.openPairs11_length' does not depend on any axioms
+'CLPG11.openPairs11_split' does not depend on any axioms
+'CLPG11.comp11_involutive' does not depend on any axioms
+'CLPG11.comp11_closed' depends on axioms: [propext, Quot.sound]
+'CLPG11.comp11_no_fixed' does not depend on any axioms
+'CLPG11.open_reps_pairing' depends on axioms: [propext, Quot.sound]
+'CLPG11.comp11_residues' does not depend on any axioms
+'CLPG11.intsol11' does not depend on any axioms
+'CLPG11.intsol11_table' depends on axioms: [propext, Quot.sound]
+'CLPG11.univ11' does not depend on any axioms
+'CLPG11.harmful11' does not depend on any axioms
+'CLPG11.subsetList' does not depend on any axioms
+'CLPG11.harmless11' does not depend on any axioms
+'CLPG11.maskSetAux' depends on axioms: [propext]
+'CLPG11.maskSet' depends on axioms: [propext]
+'CLPG11.allMasks' depends on axioms: [propext]
+'CLPG11.countHarmlessAux' depends on axioms: [propext]
+'CLPG11.countHarmless' depends on axioms: [propext]
+'CLPG11.harmful11_length' does not depend on any axioms
+'CLPG11.harmful11_subset' does not depend on any axioms
+'CLPG11.harmless_count' depends on axioms: [propext]
+'CLPG11.maxHarmless11' does not depend on any axioms
+'CLPG11.maxHarmless11_ok' does not depend on any axioms
+'CLPG11.coveredAux' depends on axioms: [propext]
+'CLPG11.harmless_covered' depends on axioms: [propext]
+'CLPG11.single_harmless_thm14' does not depend on any axioms
+'CLPG11.thm14_finite' does not depend on any axioms
+'CLPG11.th2q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.th3q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.th3q_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.th2q_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.nlines11_eq' does not depend on any axioms
+'CLPG11.comp11_apply' does not depend on any axioms
+'CLPG11.subsetList_iff' depends on axioms: [propext, Quot.sound]
+'CLPG11.harmless11_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.open_reps_pairing_iff' depends on axioms: [propext, Quot.sound]
+'CLPG11.th3q_sub_th2q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.th2q_sub_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.global_solid_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.global_solid_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.global_plane_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.global_plane_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.global_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.insolid_plane_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.insolid_point_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CLPG11.pg3_incident_degree' depends on axioms: [propext, Classical.choice, Quot.sound]

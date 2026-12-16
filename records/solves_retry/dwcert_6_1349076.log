@@ -1,0 +1,8 @@
+r=6 L=1349076: float phase-1 0.3647, 8673 cols, live 1181, setup 8s
+  round 0: master Optimal, value 0.3643960220156075, 39s
+    float pricing: 400 columns, max price 0.0502, 41s
+  round 1: master Optimal, value 0.3537042548434608, 821s
+    float pricing: 198 columns, max price 2.26, 823s
+   highs status Not Set
+  round 2: master Not Set, value None, 828s
+6 1349076 {'result': 'master: Not Set'}

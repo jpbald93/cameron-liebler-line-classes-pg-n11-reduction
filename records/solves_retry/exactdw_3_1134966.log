@@ -1,0 +1,12 @@
+r=3 L=1134966: float phase-1 0.4838, 11340 columns, setup 24s
+  live line types 1344, 28s
+  round 0: exact master problem is solved [optimal], phase-1 value 58854.5283, 61s
+    float pricing on the exact duals: 389 columns, max price 8.98, 86s
+  round 1: exact master problem is solved [optimal], phase-1 value 27798.4093, 196s
+    float pricing on the exact duals: 364 columns, max price 2.84, 223s
+  round 2: exact master problem is solved [optimal], phase-1 value 27025.3572, 506s
+    float pricing on the exact duals: 431 columns, max price 2.29, 532s
+  round 3: exact master problem is solved [optimal], phase-1 value 26837.1925, 1296s
+    float pricing on the exact duals: 339 columns, max price 1.75, 1321s
+  round 4: exact master unknown, phase-1 value None, 1416s
+3 1134966 {'result': 'exact master: unknown value None'}

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you cite this deposit, please cite the paper."
+title: "Cameron–Liebler line classes of PG(n,11), n ≥ 4: a certified reduction to forty-nine configurations"
+authors:
+  - family-names: Bald
+    given-names: Josh
+    orcid: "https://orcid.org/0009-0002-1317-6489"
+date-released: 2026-12-16
+version: "1.0.0"
+repository-code: "https://github.com/jpbald93/cameron-liebler-line-classes-pg-n11-reduction"
+license: CC-BY-4.0
+type: software
+abstract: >-
+  Of the 10,738 admissible residue-size pairs (r,|L|) for a Cameron–Liebler
+  line class of PG(4,11) with a non-trivial solid section, a divisibility sieve
+  removes 10,412 and exact rational Farkas certificates refute 228 more,
+  leaving 98 pairs, 49 up to complementation. Eleven of the 49 have
+  non-negative integer solutions of the counting system, checked exactly; two
+  conditional theorems reduce the q = 11 case to the parameters of PG(3,11),
+  whose 32 exact certificates are re-checked. The line–solid subsystem is
+  feasible at (0,667584). The Dantzig–Wolfe relaxation of the line-flag system
+  is numerically feasible at 42 of the 49 representatives and numerically
+  infeasible at 7; four exact line-flag solves, retried with rescaled rows,
+  presolve and two further exact formulations, produce no certificate, so the
+  49 representatives stand. The deposit carries the paper in house format, the
+  independently written checkers, the Lean 4 formalisation of the sieve, the
+  moment identities, the complementarity pairing, the integer-solution table
+  and the harmful-set combinatorics, the prior-art gate, the verification
+  records, the exact-solve records and the overlapping vendor reviews with
+  their triage.

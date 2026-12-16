@@ -1,0 +1,1 @@
+q=11 r=0 L=667584: subsystem 34549 rows, 61664 unknowns; SoPlex: problem is solved [optimal]; exact check: bounds True, rows True; non-zero entries 263; 799s

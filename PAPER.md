@@ -16,8 +16,8 @@ solutions, checked exactly in rational arithmetic; a conditional theorem reduces
 parameters of PG(3,11), whose 32 exact certificates are re-checked here. The line–solid subsystem is
 feasible at (0,667584), and the Dantzig–Wolfe relaxation of the line-flag system is reported numerically feasible in
 floating point at 42 of the 49 representatives and floating-point infeasible at 7. Four exact line-flag solves,
-and a retry of them with rescaled rows, presolve and two further exact formulations, all abort inside the solver
-without producing a certificate, so all 49 representatives stay open. The
+and a retry of the same four with power-of-ten row scaling and presolve, end without a certificate, as do two
+further exact formulations tried at (6,1349076), so all 49 representatives stay open. The
 sieve, moment identities, the complement pairing of the 98 pairs, the 11-pair integer-solution table and
 the finite harmful-set combinatorics are formalised in Lean 4 with Mathlib; the geometric and
 computational statements are labelled checked computation or prose.
@@ -64,9 +64,9 @@ information, as it did for q = 9 [CL8, Sec. 11]. The natural candidate is the li
 which has about 346,000 to 540,000 unknowns here. Decomposing it by line type, we can solve its linear relaxation in
 minutes (Section 4.3). Many line types are reported numerically impossible, and the relaxation is reported
 numerically infeasible at 7 of the 49 representatives and numerically feasible at the other 42; the latter would
-need integrality or new information if the numerical feasibility were certified. At the seven, exact solves were
-attempted twice, with rescaled rows, presolve and two further exact formulations, and produced no certificate
-(Section 4.3), so all 49 representatives remain open.
+need integrality or new information if the numerical feasibility were certified. At four of the seven, exact
+reduced-system solves were attempted twice, with rescaled rows and presolve, and two further exact formulations
+were tried at one of them; none produced a certificate (Section 4.3), so all 49 representatives remain open.
 
 Let $A_{11}\subseteq X_{11}$ (Theorem 2.3 below) be the set of x such that PG(3,11) has a Cameron–Liebler line
 class with parameter x or 122−x. Known constructions give 48, 61 ∈ $A_{11}$ [FMRXZ21; BD99], and no other element
@@ -330,13 +330,14 @@ small linear program per line type. This solves the linear relaxation of the lin
 minutes per pair (floating point; the counts of removed line types are numerical guidance as well). In floating
 point it is reported numerically infeasible at the seven pairs
 (0,696864), (3,632814), (3,1134966), (4,732488), (4,1121912), (6,1183644), (6,1349076), and numerically feasible
-at the other 42 representatives (phase-one value below 10⁻⁷). So the seven are the only candidates for an exact
-LP refutation from this relaxation; the other 42 need integrality or new information.
+at the other 42 representatives (phase-one value below 10⁻⁷). So the seven are the priority candidates for an exact
+LP refutation from this relaxation; at the other 42 the relaxation is reported feasible, and even if that
+feasibility were certified, an exact refutation would need integrality or new information.
 
 *Exact certificates.* The floating-point duals of the master are not accurate enough for a certificate: the bound
 $\ell_t\le1,964,810$ magnifies every rounding error in a block. We therefore solve the *reduced* system (the line
-types above and the block unknowns that vanish in every block point removed; about 80,000 unknowns and 47,000
-equations) exactly with SoPlex, keep its multipliers on the linking equations, and recompute the multipliers of
+types above and the block unknowns that vanish in every block point removed; between 59,683 × 33,303 and
+96,712 × 56,293) exactly with SoPlex, keep its multipliers on the linking equations, and recompute the multipliers of
 every block exactly from a small linear program. A successful lift, checked against the full system, would give a Farkas
 certificate, checked by `check_certs.py` like the certificates of [CL8]. In earlier runs included in the deposit,
 exact single-threaded SoPlex runs at (0,696864) and (3,632814) had run for more than an hour each without
@@ -349,7 +350,8 @@ presolve off; all four stopped without an exact certificate, at 2369 s, 2999 s, 
 The failure text of the first pass was not captured for all four (logging was added afterwards). Details are in
 `RECORD_SOLVES.md` and `records/solves/`.
 
-The retry scales every row of the reduced system by the magnitude of its largest coefficient — the raw system
+The retry divides every row of the reduced system by the power of ten nearest the magnitude of its largest
+coefficient — the raw system
 mixes coefficients up to 7.2 × 10⁹ with right-hand sides up to 1.15 × 10¹³ — and enables presolve. All four abort
 again inside the solver's own floating base solve: (3,1134966) after 356,035 iterations and 2422 s, (6,1183644)
 after 320,933 iterations and 1536 s, (6,1349076) after 341,516 iterations and 1811 s, and (4,1121912) after
@@ -362,13 +364,15 @@ certificate and not evidence of feasibility.
 *Two further exact formulations.* An exact Dantzig–Wolfe master over the 876–923 linking equations, with exact
 block pricing, drives its phase-one value from 125,207 to 24,929 over seven rounds and then fails in the degenerate
 master itself; the same happens at two other pairs. A row-scaled master with exact packed pricing solves in
-floating point and generates 283 to 400 columns per round, but its master becomes numerically unusable at round 2.
+floating point and generates 283 to 400 columns per round, but its master becomes numerically unusable at round 2; written with an exact rational master it fails at once
+with the same singular basis.
 The informative attempt is a cutting-plane repair of the dual in the linking-row multipliers: start from the
 floating-point Dantzig–Wolfe duals, price every line type exactly, add the maximising block points as cuts, and
 solve the small exact LP in 923 free multipliers, 712 base variables and 356 base equations. It moves the Farkas
 margin from −2.80 × 10¹⁰ to −1.18 × 10³ and drives every one of the 1,181 live line types to an exact price of
-+5.09 × 10⁻⁷ = 1/1,964,810, exactly the reciprocal of the bound ℓ_t ≤ 1,964,810; multiplied out, the remaining
-price costs about 1 per line type, which is the bound-magnification effect named above. Multiprecision mode
++5.09 × 10⁻⁷, which is the reciprocal 1/1,964,810 of the bound ℓ_t ≤ 1,964,810 to three figures; multiplied
+out, the remaining price costs about 1 per line type, which is the bound-magnification effect named above. It is a
+diagnostic, not a certificate: the margin stays negative. Multiprecision mode
 (`--arithmetic=2`) ran for an hour without an exception but far from convergence and was stopped; it is recorded
 as inconclusive, not as evidence either way.
 
@@ -412,10 +416,10 @@ no contradiction detected (the reported feasibility is numerical, not an exact w
 ### 4.5 How to finish
 
 Three routes remain. *The line-flag system.* The seven pairs of Section 4.3 are candidates for exact certificates,
-since their relaxation is infeasible in floating point. The exact stack of this paper has been exhausted on them —
-the reduced solves fail in the solver's own conditioning, and the exact Dantzig–Wolfe and cutting-plane formulations
-stop at the bound-magnification barrier — so this route needs a different exact solver or much more exact simplex
-time. At the other 42 its linear relaxation is reported numerically feasible in floating
+since their relaxation is infeasible in floating point. At four of them the reduced solves fail in the solver's own
+conditioning; the exact Dantzig–Wolfe master stops in its degenerate master, and the cutting-plane repair of the
+dual stops at the bound-magnification barrier (Section 4.3). A different exact solver, or much more exact simplex
+time, is the next experiment this route suggests. At the other 42 its linear relaxation is reported numerically feasible in floating
 point, so integrality would be needed: every unknown is a count. *Solid types.* Use the Dantzig–Wolfe method of [PA]: one column
 per possible index distribution of a solid, with exact pricing. *Classes of PG(3,11).* By Theorem 5.1, the case
 q = 11 is settled by any result showing that $A_{11}\setminus\{48,61\}$ contains none of the sets of Table 5, for
@@ -507,7 +511,7 @@ proof. No proof uses a floating-point verdict.
 
 *The Lean module.* The literals `openReps11`, `openPairs11`, `intsol11`, `harmful11` and `maxHarmless11` were
 compared mechanically with `open_pairs.json`, Table 3 and Table 5 by `checks/lean_literal_compare.py` (all equal).
-The tree was rebuilt on jack at Lean 4.25.0 and Mathlib v4.25.0 (commit `1ccd71f89c`): 866 build
+The tree was rebuilt at Lean 4.25.0 and Mathlib v4.25.0 (commit `1ccd71f89c`): 866 build
 jobs, three modules, no `sorry`. `gate.sh` reports **PASS (57 declarations, standard axioms only)**; the 57 are all
 public declarations of the three `Segre` modules, including helper definitions and auxiliary lemmas not printed
 in §1.2. The sweep over all constants of the three modules finds no nonstandard axiom. The tamper suite rejects **6/6** planted
@@ -524,7 +528,7 @@ bidirectional and one one-way comparison; the finite list computations were not 
 axiom-clean, not that the Lean statements mean what the prose says; that interpretation gap is addressed only in
 part by the bridges, the statement sheet and the reviews.
 
-*What this run re-checked.* On jack, the shipped `verify.sh` was run on a fresh copy and printed **ALL CHECKS
+*What this run re-checked.* The shipped `verify.sh` was run on a fresh copy and printed **ALL CHECKS
 PASSED** (checksums, sieve cross-check 326/10,738, 32 PG(3,11) certificates, 10,640 trees / 98 open pairs, 11
 integer solutions, ten conditional runs, 30 residue-local maximal-harmless run directories (17 distinct global maximal harmless sets), Proposition 4.1). Independently, a checker
 written from the paper's definitions without importing the shipped modules reproduced:
@@ -547,8 +551,9 @@ the lattice dimensions, the per-type LP statistics of Sections 4.1 and 4.3, the 
 Dantzig–Wolfe summary, which are shipped floating-point records; Table 4 was not re-run. The ten conditional-run and
 30 maximal-harmless certificate sets were re-checked by the shipped `verify.sh`; the fresh checker covered only the
 harmful-set combinatorics, not those certificates. The four exact line-flag solves of Section 4.3 were run again
-here, first as shipped and then with rescaled rows, presolve and two further exact formulations; all failed without
-a certificate, and the record of that is `records/RECORD_SOLVES_retry.md`. Nothing in the paper depends on a
+here, first as shipped and then with power-of-ten row scaling and presolve, and two further exact formulations were
+tried at (6,1349076); none produced a certificate, and the record, with the solver logs, is
+`records/RECORD_SOLVES_retry.md`. Nothing in the paper depends on a
 floating-point verdict, and the outcome of the retry removes no pair.
 
 ## 7. Prior art and what is not claimed

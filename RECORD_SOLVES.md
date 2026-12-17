@@ -35,4 +35,6 @@ master with exact block pricing, and a cutting-plane repair of the dual in the l
 produced an exact certificate; three of the four reduced-system solves aborted again inside SoPlex's floating
 base solve ("Basis is singular", "Abort solving due to looping") after 1 536–2 422 s and 320k–356k iterations.
 No pair is removed: 49 representatives stand. Full table, timings, the exact failure texts and the diagnostic
-numbers are in `records/RECORD_SOLVES_retry.md`. The deposit and the PDF are unchanged by this retry.
+numbers are in `records/RECORD_SOLVES_retry.md`, and the solver logs of the four retry runs and of the two further
+exact routes are shipped in `records/solves_retry/`. Draft v1.1 of the paper records this retry in Section 4.3; the
+49 representatives stand.

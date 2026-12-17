@@ -107,3 +107,19 @@ Dispositions (fixes in rev4, PAPER.md sha256 `5f132912fca110a798ee9452cb363e839e
 | F17 reference keys / [PA] | MINOR | APPLIED | keys on every reference; [Ih23]/[Ih24] disambiguated; [PA] has no supplied DOI in the package, left as preprint (open item) |
 | F18 prior-art search window | MINOR | APPLIED | §7 states two-minute re-query and reliance on 2026-12-09 scout; Zenodo 403 gap kept |
 | F19 wording/notation | MINOR | APPLIED (selected) | Table 4 remark restricted, Prop 4.1 range explained, 32 = sum |R11(x)|; full symbol renaming not done (declined, clarity unaffected) |
+
+### Round 3 — Astra on the v1.1 edit (exact-solve retry)
+
+The v1.1 draft changes only the reporting of the exact line-flag solves: abstract clause, one sentence in §1.1,
+most of §4.3, one sentence in §4.5, one table row and one paragraph in §6. **Astra** (`gpt-6.2-astra`, report
+`reviews/REVIEW3_ASTRA_v11.md`, prompt `reviews/prompt_review_v11.txt` — the changed passages plus
+`records/RECORD_SOLVES_retry.md`) returned minor revision with six findings. All applied.
+
+| finding | severity | disposition | fix |
+|---|---|---|---|
+| A1 "the seven are the only candidates" / "the other 42 need integrality" still asserts a categorical conclusion from float | MAJOR | APPLIED | §4.3 now "priority candidates"; integrality explicitly conditional on certified feasibility. This is the residue of round 2 F2, which was recorded applied but one sentence escaped; corrected |
+| A2 "at the seven, exact solves were attempted twice" and "the exact stack has been exhausted on them" overstate coverage | MAJOR | APPLIED | §1.1: "At four of the seven ... two further exact formulations were tried at one of them"; §4.5: names which route stopped where, "a different exact solver or much more exact simplex time is the next experiment" |
+| A3 "all abort inside the solver" confuses abort with failure to obtain a certificate | MINOR | APPLIED | abstract: "end without a certificate"; §4.3 keeps the abort wording only for the four reduced-system retries and calls the cutting-plane run a diagnostic |
+| A4 misc figures: "about 80,000 × 47,000" rough, power-of-ten scaling, 5.09e-7 rounded | MINOR | APPLIED | size 59,683 × 33,303 to 96,712 × 56,293; "power of ten nearest the magnitude"; "the reciprocal 1/1,964,810 ... to three figures" |
+| A5 cutting-plane interpretation sound, decimal equality needs care | MINOR | APPLIED | "still negative", "diagnostic, not a certificate"; margin and price stated as they are |
+| A6 rational row-scaled master fails at once (omitted) | MINOR | APPLIED | added to the second-formulations paragraph |

@@ -1,7 +1,10 @@
 # PaperCLN11 deposit
 
 Cameron–Liebler line classes of PG(n,11), n ≥ 4: a certified reduction to forty-nine configurations
-(AFM pipeline candidate, 16 December 2026).
+(AFM pipeline candidate, Draft v1.1, 16 December 2026).
+
+Repository: <https://github.com/jpbald93/cameron-liebler-line-classes-pg-n11-reduction> (the deposit unpacked
+byte-identically at the root, plus the deposit zip, its SHA-256, a citation file and the two licence files).
 
 * `PAPER.md`, `paper.pdf` — house-format paper, Draft v1.1 (14 pp) and source `paper.tex`.
 * `GATE.md`, `SCOUT.md`, `GATE_CONCORDANCE.md` — stage-0 prior-art gate (decision REFRAME).

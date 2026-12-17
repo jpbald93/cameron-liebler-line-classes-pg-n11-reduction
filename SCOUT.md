@@ -25,7 +25,7 @@ in this task's workspace.
 | 5 | 18:09 | GitHub API | `users/jpbald93/repos` | no q=11 repository (cl-pg-n7-n8-lean, pg37, affine q=9, etc. only) |
 | 6 | 18:10 | GitHub API | `YuvalFilmus/grassmann-degree-one` README + tree | Lean 4 formalisation of the Grassmann-scheme exposition (eventual Ihringer classification, F₂, F₃); not the PG(4,11) reduction or its tables |
 | 7 | 18:10 | web search | `"Cameron-Liebler" "PG(4,11)" OR "PG(n,11)" OR "q=11"`; `Cameron-Liebler line classes PG(4,q) reduction Farkas certificate integer program 2025 2026` | no prior q=11 reduction; hits are classical PG(3,q) constructions/classification (Cossidente–Pavese, Gavrilyuk–Matkin, Feng et al.) and general optimisation literature |
-| 8 | 18:10 | jack (node `gmktec`) | Mathlib at `~/pg37x18lean/.lake/packages/mathlib`, HEAD `1ccd71f89c`: grep `cameron.?liebler`, `farkas`, `Grassmann` | no CL file; no Farkas lemma (only `Analysis/Convex/Cone/*`); `RingTheory/Grassmannian.lean` unrelated |
+| 8 | 18:10 | the verification host | Mathlib at `~/pg37x18lean/.lake/packages/mathlib`, HEAD `1ccd71f89c`: grep `cameron.?liebler`, `farkas`, `Grassmann` | no CL file; no Farkas lemma (only `Analysis/Convex/Cone/*`); `RingTheory/Grassmannian.lean` unrelated |
 | 9 | 18:11 | Zenodo API | `q=Cameron-Liebler` | **HTTP 403 unusual traffic** (gap recorded); 2026-12-09 scout §0 #12 found only the author's own records |
 | 10 | 18:11 | prior scout | `AFM/PaperCLPG78/SCOUT.md` (2026-12-09, 20 steps: arXiv, GitHub, PaperLib, atlas-lean, Mathlib, AFP, HOL Light, Rocq, Mizar, web) | P8 q=11 parameter list `NONE-FOUND`; P1–P10 verdicts reused here where they apply; no CL development in AFP/HOL/Rocq/Mizar |
 

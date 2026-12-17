@@ -5,12 +5,12 @@ It writes `out/flags_r_L.json.gz`, which is re-checked independently before it i
 
 ## Setup (once per machine, about 15 minutes)
 
-**macOS (john):**
+**macOS:**
 ```
 brew install gmp boost cmake python
 pip3 install highspy==1.16.0 python-flint numpy
 ```
-**Linux (jack):**
+**Linux:**
 ```
 sudo apt install -y build-essential cmake libgmp-dev libboost-all-dev python3-pip
 pip3 install highspy==1.16.0 python-flint numpy
@@ -24,12 +24,12 @@ export SOPLEX=$PWD/bin/soplex
 
 ## Run (one pair per core, so start two at once on each machine)
 
-On john:
+On the macOS host:
 ```
 ./run.sh 3,1134966 &
 ./run.sh 4,1121912 &
 ```
-On jack:
+On the Linux host:
 ```
 ./run.sh 6,1183644 &
 ./run.sh 6,1349076 &

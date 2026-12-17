@@ -1,19 +1,12 @@
-# Fresh-unpack record — PaperCLN11 deposit (Draft v1.1)
+# Fresh-unpack record — PaperCLN11 deposit (Draft v1.2)
 
-Self-verification of `PaperCLN11-deposit.zip` uploaded to this repository, run from its own unpacked contents on
-16 December 2026 (UTC).
+Self-verification of `PaperCLN11-deposit.zip` from its own unpacked contents, 17 December 2026 (UTC).
 
-* zip SHA-256 `ee0cfa38bedb77caafb57f0588cedb0123c46f878a8a2217ad1927bd283a0c3c` (see `DEPOSIT_ZIP.sha256`),
-  634 files.
-* `sha256sum -c SHA256SUMS` in the unpacked tree: **633/633 OK, 0 FAILED** (SHA256SUMS itself is not listed).
-* `supplement/verify.sh` (the author's shipped checker) on the unpacked tree: **ALL CHECKS PASSED**, exit 0 —
-  checksums, sieve cross-check (`10738 / 326 / 10412`), the 32 PG(3,11) certificates, 10,640 trees / 98 open
-  pairs / 11 integer solutions, ten conditional runs, the 30 maximal-harmless run directories, and the
-  line–solid rational solution at (0,667584). Runtime on this machine: 45 min (2 cores).
-* `checks/fresh_check.py` (independently written for this task): `ok: true`, no failures — 10,738 → 326 → 98 → 49,
-  Tables 1–3, all 228 leaf Farkas certificates, the 11 integer solutions, 22/65/17 harmful sets.
-* `checks/fresh_gm_check.py pg3sys/certs`: 32 certificates in 12 files, `bad []` — all valid against a freshly
-  built line-pattern system.
+* zip SHA-256 `cdd79e7869d186fdb756f29891444c3d9bd83a2058df2936283e50b204ae0090` (see `DEPOSIT_ZIP.sha256`),
+  668 files.
+* `sha256sum -c SHA256SUMS` in the unpacked tree: **667/667 OK, 0 FAILED** (SHA256SUMS itself is not listed).
+* `checks/fresh_check.py` run from `supplement/`: `ok = true`, no failed check (10,738 pairs, 326 survivors,
+  98 open pairs, 49 representatives, 228 certificates, 11 integer solutions, harmful-set combinatorics).
+* No host, node or machine name appears in any file of the deposit.
 
-The supplement subtree of the zip is byte-identical to the copy on which `verify.sh` was run; only the paper
-text, `PAPER.md`/`paper.tex`/`paper.pdf` and this record changed after that run.
+Paper: `Cameron-Liebler PG(n,11) certified reduction.pdf`, 15 pp, format gate 0 FAIL / 1 accepted WARN.

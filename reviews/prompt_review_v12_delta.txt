@@ -1,0 +1,370 @@
+You are an independent referee (AFM layer 12) checking a revision delta. The paper had a full overlapping review round (three vendors) on the previous text; this revision applies the accepted findings. Below are ONLY the changed passages, at Draft v1.2 (PAPER.md sha256 b1371836da8eb399d2100ffe7570782efbc6678279c62d8a8eac9aabf769cde8).
+
+For each changed passage:
+1. Does the corrected claim match the paper's own tables and the shipped records? In particular: the Table 4 pairs against Tables 2 and 3; the first-pass solve times against their pairs; the retry as all four aborts; the PG(3,11) system sizes (288-338 rows, 20-6,718 patterns, certificate supports 14-162 rows); the per-residue maximal-run counts (4, 9, 14, 3).
+2. Does any sentence still overclaim (floating-point verdicts, priority, "needs", "only")?
+3. Is the new material internally consistent with the unchanged parts (numbering, cross-references, statement labels)?
+4. Are the new qualifications faithful: q = 7, 8 as the author's unrefereed preprint; [CL8] Theorem B conditionality; the narrow-search wording?
+
+Return a verdict (accept / minor revision / major revision), numbered findings F1... with severity, exact location and a concrete fix, then one line on what you checked. Do not rewrite the paper. Do not name any machine, host or node.
+
+Frozen revision: PAPER.md sha256 b1371836da8eb399d2100ffe7570782efbc6678279c62d8a8eac9aabf769cde8.
+
+=== ABSTRACT ===
+## Abstract
+
+A Cameron–Liebler line class of PG(n,q) is a set of lines whose characteristic vector lies in the row
+space of the point–line incidence matrix; equivalently, a Boolean degree one function on the Grassmann
+graph. For n ≥ 4 only the trivial classes are believed to exist; this is known for q ≤ 5, for q = 7, 8 (the author's
+preprint, not yet refereed), and, assuming an unrefereed computation, for q = 9. We apply the certified counting method to the next
+order, q = 11. A class of PG(4,11) has a residue r and a size |L|. Of the 10,738 admissible pairs
+(r,|L|), a divisibility sieve removes 10,412, exact Farkas certificates refute 228 more, and 98 pairs
+remain, 49 up to complementation. These exclusions concern classes with a non-trivial solid section. So every class of PG(n,11), n ≥ 4, is trivial unless one of these 49
+explicit configurations is realised. For 11 of the 49 the counting system has non-negative integer
+solutions, checked exactly in rational arithmetic; a conditional theorem reduces the conjecture to the
+parameters of PG(3,11), whose 32 exact certificates are re-checked here. The line–solid subsystem is
+feasible at (0,667584), and the Dantzig–Wolfe relaxation of the line-flag system is reported numerically feasible in
+floating point at 42 of the 49 representatives and floating-point infeasible at 7. Four exact line-flag solves,
+and a retry of the same four with power-of-ten row scaling and presolve, end without a certificate, as do two
+further exact formulations (one in two variants) tried at (6,1349076), so all 49 representatives stay open. The
+sieve, moment identities, the complement pairing of the 98 pairs, the 11-pair integer-solution table and
+the finite harmful-set combinatorics are formalised in Lean 4 with Mathlib; the geometric and
+computational statements are labelled checked computation or prose.
+
+
+=== 1.1 (changed paragraphs) ===
+Let q be a prime power and n ≥ 3. A set $\mathcal{L}$ of lines of PG(n,q) is a *Cameron–Liebler line class* if its
+characteristic vector lies in the real row space of the point–line incidence matrix [CL82; P91; Dru98].
+These are the Boolean degree one functions on $J_q(n+1,2)$ [FI19; Ih24]. The *trivial* classes are the empty
+set, a point-star $\operatorname{Star}(P)$, the set $\operatorname{Line}(H)$ of lines in a hyperplane,
+$\operatorname{Star}(P)\cup\operatorname{Line}(H)$ with $P\notin H$, and their complements. In PG(3,q) many
+non-trivial classes are known [BD99; FMX15; FMRXZ21; Ih24]. For n ≥ 4 none is known and none is conjectured
+to exist [CL82; FI19]. The conjecture is known for q = 3 [Dru98], q = 4 [GMo14], q = 5 [Mat18; GaMa18] (and
+q ≤ 5 with general k [FI19]), q = 7 and q = 8 in the author's earlier, not yet refereed, paper [CL8], q = 9 assuming an
+unrefereed computer result of Marshall [Mar26; CL8; PA], and for n large compared with q [Ih23; FI26]. So
+q = 11 is the smallest open prime order.
+
+*What is used.* About PG(3,11) we use the classification of classes with parameter x ≤ 2 [CL82; P91], Metsch's
+theorem that there is no class with 2 < x ≤ q [Met10], the modular equality of Gavrilyuk and Metsch [GaMe14], and
+Theorem D(d) of [CL8]: a non-trivial class of PG(3,11) has parameter x or 122−x in
+{37,40,41,42,45,48,49,50,53,56,57,58,61}. Theorem D(d) is proved in [CL8] by exact Farkas certificates; we
+re-check them (Section 6). The reduction from PG(4,11) to integer systems is Theorem B of [CL8], valid for every q.
+
+For q = 7 and q = 8, the pairs left by single Farkas certificates were closed by certified bound tightening and
+branch and bound [CL8]. For q = 11 this is impossible at many pairs:
+
+So these 11 configurations are not counting artefacts that a stronger solver would remove. Closing them needs finer
+information, as it did for q = 9 [CL8, Sec. 11]. The natural candidate is the line-flag system of [CL8, Sec. 11],
+which has about 346,000 to 540,000 unknowns here. Decomposing it by line type, we can solve its linear relaxation in
+minutes (Section 4.3). Many line types are reported numerically impossible, and the relaxation is reported
+numerically infeasible at 7 of the 49 representatives and numerically feasible at the other 42; the latter would
+need integrality or new information if the numerical feasibility were certified. At four of the seven, exact
+reduced-system solves were attempted twice — the first pass as shipped, the retry with power-of-ten row scaling
+and presolve — and two further exact formulations (one in two variants) were tried at one of them; none produced a certificate (Section 4.3), so all 49 representatives remain open.
+
+=== 2. Theorem 2.2 ===
+**Theorem 2.2** ([CL8, Theorem B]). Let $\mathcal{L}$ be a class of PG(4,q) with residue r. If every solid section
+of $\mathcal{L}$ is trivial, then $\mathcal{L}$ is trivial. If some solid section is non-trivial, then
+$\Sigma_q(r,S,|L|)$, together with $\sum_{x\text{ non-trivial}}N_x\ge1$, has a non-negative integer solution.
+Here $S$ is the admissible parameter set of [CL8, Section 2.3]; in the q = 11 application below it is the set
+$S_r$ defined above.
+
+
+=== 4.3 ===
+### 4.3 The line-flag system by decomposition
+
+The full line-flag system is large: 346,806 unknowns and 262,492 equations at (0,667584), and between 11,473 and
+48,658 line types at the open pairs. Neither HiGHS (dual simplex, 15 minutes) nor SoPlex (floating-point simplex,
+40 minutes and 10⁵ iterations) solved its linear relaxation directly. But it has a block structure. The equations
+(F2) and (F3) of [CL8] involve only the unknowns $\ell_t$, $\mu_{t,\cdot}$, $\lambda_{t,\cdot}$,
+$\nu_{t,\cdot,\cdot}$ of one line type t, and they are homogeneous. The other equations (those of $\Sigma_{11}$,
+(F1) and (F4)) link the line types; there are only 876 to 1,315 of them.
+
+*Most line types cannot occur.* If the block equations of t have no non-negative real solution with $\ell_t=1$,
+then $\ell_t=0$ in every solution, and with it all unknowns of t. The screening reports that this applies to all but 1,181
+to 2,895 line types at the open pairs, and to 15,189 of the 16,916 at (0,667584). (These counts come from one small linear program per
+line type, in floating point; the certificates below do not use them.)
+
+*Dantzig–Wolfe decomposition.* The master problem has the linking equations, the unknowns of $\Sigma_{11}$, one
+column for each generated point of a block (normalised by $\ell_t=1$), and artificial variables; pricing is one
+small linear program per line type. This solves the linear relaxation of the line-flag system in one to six
+minutes per pair (floating point; the counts of removed line types are numerical guidance as well). In floating
+point it is reported numerically infeasible at the seven pairs
+(0,696864), (3,632814), (3,1134966), (4,732488), (4,1121912), (6,1183644), (6,1349076), and numerically feasible
+at the other 42 representatives (phase-one value below 10⁻⁷). So the seven are the priority candidates for an exact
+LP refutation from this relaxation; at the other 42 the relaxation is reported feasible in floating point, and if
+that feasibility held exactly, an exact refutation from this relaxation alone would be excluded and integrality or
+new information would be needed.
+
+*Exact certificates.* The floating-point duals of the master are not accurate enough for a certificate: the bound
+$\ell_t\le1,964,810$ magnifies every rounding error in a block. We therefore solve the *reduced* system (the line
+types above and the block unknowns that vanish in every block point removed; between 59,683 × 33,303 and
+96,712 × 56,293) exactly with SoPlex, keep its multipliers on the linking equations, and recompute the multipliers of
+every block exactly from a small linear program. A successful lift, checked against the full system, would give a Farkas
+certificate, checked by `check_certs.py` like the certificates of [CL8]. In earlier runs included in the deposit,
+exact single-threaded SoPlex runs at (0,696864) and (3,632814) had run for more than an hour each without
+finishing, so no pair was removed.
+
+*Exact solves in this revision.* We ran four exact reduced-system solves with SoPlex 8.1.0 built from source
+(GMP 6.3.0, Boost 1.88): (3,1134966), (4,1121912), (6,1183644) and (6,1349076). We did not retry (0,696864) and
+(3,632814), and did not attempt (4,732488). In the first pass the reduced system was passed as it stands, with
+presolve off; all four stopped without an exact certificate, at 4028 s, 5678 s, 2999 s and 2369 s respectively.
+The failure text of the first pass was not captured for all four (logging was added afterwards). Details are in
+`RECORD_SOLVES.md` and `records/solves/`.
+
+The retry divides every row of the reduced system by the power of ten nearest the magnitude of its largest
+coefficient — the raw system
+mixes coefficients up to 7.2 × 10⁹ with right-hand sides up to 1.15 × 10¹³ — and enables presolve. All four abort
+again inside the solver's own floating base solve: (3,1134966) after 356,035 iterations and 2422 s, (6,1183644)
+after 320,933 iterations and 1536 s, (6,1349076) after 341,516 iterations and 1811 s, and (4,1121912) after
+358,542 iterations and 2830 s. Three report "Basis is singular (numerical troubles, feastol = 1e-09,
+opttol = 1e-09)" and one "Abort solving due to looping"; each ends with status `error [unspecified]` and no
+rational dual. The primal infeasibility keeps decreasing (6.6 × 10⁻⁴ at (4,1121912)) while the phase-one value
+stalls, so the abort is a conditioning failure inside the exact solve's floating start, not an infeasibility
+certificate and not evidence of feasibility.
+
+*Two further exact formulations (one in two variants).* An exact Dantzig–Wolfe master over the 876–923 linking equations, with exact
+block pricing, drives its phase-one value from 125,207 to 24,929 over seven rounds and then fails in the degenerate
+master itself; the same happens at two other pairs. A row-scaled master with exact packed pricing solves in
+floating point and generates 283 to 400 columns per round, but its master becomes numerically unusable at round 2; written with an exact rational master it fails at once
+with the same singular basis.
+The informative attempt is a cutting-plane repair of the dual in the linking-row multipliers: start from the
+floating-point Dantzig–Wolfe duals, price every line type exactly, add the maximising block points as cuts, and
+solve the small exact LP in 923 free multipliers, 712 base variables and 356 base equations. It moves the Farkas
+margin from −2.80 × 10¹⁰ to −1.18 × 10³ and drives every one of the 1,181 live line types to an exact price of
++5.09 × 10⁻⁷, which is the reciprocal 1/1,964,810 of the bound ℓ_t ≤ 1,964,810 to three figures; multiplied
+out, the remaining price costs about 1 per line type, which is the bound-magnification effect named above. It is a
+diagnostic, not a certificate: the margin stays negative. Multiprecision mode
+(`--arithmetic=2`) ran for an hour without an exception but far from convergence and was stopped; it is recorded
+as inconclusive, not as evidence either way.
+
+*Outcome.* No run on any of the three routes produced a certificate. The four pairs, and (0,696864), (3,632814)
+and (4,732488), remain open: no pair is removed in this revision, Table 2 still has 49 representatives, and the
+seven numerically infeasible candidates stay undecided. The retry does not settle whether their relaxation is
+feasible — a very flat dual or a genuinely infeasible LP would both be consistent with the failed runs. Deciding
+them would need a different exact solver, or substantially more exact simplex time than this stack has had, not
+another pass of the same stack. The full table, failure texts and diagnostic numbers are in `records/RECORD_SOLVES_retry.md`.
+
+*A warning about floating point.* The interior-point solver of HiGHS reported the full line-flag system
+infeasible at all 14 open pairs with r = 0, in about a minute each; by the decomposition, 13 of these 14 are
+numerically feasible. It reported the same for the subsystem of Proposition 4.1, which is feasible. At this size and with
+coefficients up to 10¹⁰ and right-hand sides up to 10¹³, a floating-point infeasibility status carries no weight. None
+of our results depends on one:
+every refutation is an exact certificate, and every feasibility claim used as a result is an exact rational
+solution; the floating-point statuses are guidance only.
+
+
+=== 4.4 ===
+### 4.4 Certified bound tightening in lattice coordinates
+
+Bound tightening [CL8, Sec. 5.3] proves bounds $z_j\le U$ by showing that $z_j\ge U+1$ has no real solution. In
+[CL8] each bound was certified by an exact SoPlex solve; on $\Sigma_{11}$ this takes one to two minutes per bound.
+We now certify bounds from floating-point information, in the w-coordinates. HiGHS maximises $z_j$ over P. At the
+optimal basis, d constraints of P are active. We solve the d × d system $\sum_i y_i a_i=Q_{\cdot j}$ on these
+constraints exactly (FLINT). Then $z_j\le(z_0)_j+\sum_{y_i>0}y_i u_i+\sum_{y_i<0}y_i l_i$ for every real point,
+where $l_i,u_i$ are the bounds of constraint i. The bound is accepted only if this exact value is less than U+1. A
+pass over all unknowns takes one to three minutes. Table 4 shows the fixpoints at four pairs. Three of them, (0,667584), (0,778848) and (0,780312), are among the
+11 pairs of Table 3, whose counting system has an exactly checked integer solution, so no contradiction can occur
+there; the fourth, (0,696864), is not. All four are open pairs of Table 2 and remain open: a counting solution is
+not a geometric realisation, and Theorem 1.3 asserts none.
+
+| (r,\|L\|) | certified bounds | unknowns fixed | time | reduced dimension |
+|---|---|---|---|---|
+| (0,667584) | 399 | 84 of 484 | 92 s | 123 |
+| (0,696864) | 394 | 113 of 484 | 104 s | — |
+| (0,778848) | 404 | 58 of 484 | 150 s | — |
+| (0,780312) | 405 | 57 of 484 | 174 s | — |
+
+**Table 4.** Certified bound tightening in lattice coordinates (`lobbt.py`): all four runs end at a fixpoint with
+no contradiction detected (the reported feasibility is numerical, not an exact witness).
+
+
+=== 4.5 ===
+### 4.5 How to finish
+
+Three routes remain. *The line-flag system.* The seven pairs of Section 4.3 are candidates for exact certificates,
+since their relaxation is infeasible in floating point. At four of them the reduced solves fail in the solver's own
+conditioning; the exact Dantzig–Wolfe master stops in its degenerate master, and the cutting-plane repair of the
+dual stops at the bound-magnification barrier (Section 4.3). A different exact solver, or much more exact simplex
+time, is the next experiment this route suggests. At the other 42 its linear relaxation is reported numerically feasible in floating
+point, so, if that reported feasibility were exact, integrality would be needed: every unknown is a count. *Solid types.* Use the Dantzig–Wolfe method of [PA]: one column
+per possible index distribution of a solid, with exact pricing. *Classes of PG(3,11).* By Theorem 5.1, the case
+q = 11 is settled by any result showing that $A_{11}\setminus\{48,61\}$ contains none of the sets of Table 5, for
+example a classification of the classes of PG(3,11) with parameters 37 and 49 together with suitable pairs.
+
+
+=== 5 ===
+## 5. Which classes of PG(3,11) are needed
+
+For a set $A\subseteq X_{11}$ let $S_r(A)$ consist of the parameters x with x or 122−x in A and $r\in R_{11}(x)$,
+together with the trivial parameters of residue r. If every non-trivial solid section of a class has its parameter
+(up to complement) in A, then the counts of the class satisfy $\Sigma_{11}(r,S_r(A),|L|)$: the derivation in [CL8]
+only needs S to contain every parameter that occurs, and the unknowns of the other parameters are zero. In
+particular the system for a smaller A is the system for a larger A with some unknowns set to zero, so a refutation
+for A covers every subset of A.
+
+*Proof of Theorem 1.4.* We ran the pipeline of Section 3 for the ten sets A = {48,61} and A = {48,61,a} with
+a ∈ {40,41,42,45,50,53,56,57,58}, for all residues (branch and bound with at most six nodes, exact Farkas
+certificates at the leaves). Every pair (r,L) is refuted, except (1,1185962) for each A. This pair is the
+complement of (0,778848), which is refuted for the same A; since the set A ∪ (122−A) is closed under complements,
+the complement of a class realising (1,1185962) would realise (0,778848). The checker rebuilds all systems and
+re-checks all certificates, including this complementation step; its verdict is "all pairs certified" for each of
+the ten sets. So under the hypothesis every solid section is trivial, and we conclude as in the proof of
+Corollary 1.2. *q.e.d.*
+
+Theorem 1.4 is the simplest case of the following statement. Call a set $F\subseteq X_{11}\setminus\{48,61\}$
+*harmful for a representative residue* r ∈ {0,3,4,6} if the pipeline with A = {48,61} ∪ F leaves some pair
+(r,L) open for that residue. Only the additional parameters $x\in X_{11}\setminus\{48,61\}$ with
+$r\in R_{11}(x)\cup R_{11}(122-x)$ are relevant for r; there are six or seven for each residue. For each
+representative residue we tested the sets of relevant parameters in order of size, skipping supersets of harmful
+sets, until every set was either tested or contained a harmful one. This took 162 runs of the pipeline, each for
+a single residue and under a minute; the per-residue lists are the records `runs/harm/r*_*/`, and §6 counts the
+30 maximal run directories (4, 9, 14 and 3 for r = 0, 3, 4, 6). Table 5 lists the minimal harmful sets for this representative-residue
+procedure; the complementary residues are covered by passing to complements, not by a claim that raw solver
+outcomes are symmetric.
+
+**Theorem 5.1.** If $A_{11}\setminus\{48,61\}$ contains none of the sets of Table 5, then every Cameron–Liebler
+line class of PG(n,11), n ≥ 4, is trivial. Among the $2^{11}$ subsets of $X_{11}\setminus\{48,61\}$, 65 contain none
+of the sets of Table 5. Their maximal elements are the 14 sets of size three or four
+{41,42,45,56}, {41,42,45,58}, {41,45,56,58}, {41,53,56,58}, {42,45,56,57}, {42,45,56,58}, {41,42,53}, {41,45,53}, {42,50,53}, {42,50,56}, {42,53,57}, {45,53,57}, {50,53,56}, {53,56,57},
+together with the three pairs {40,42}, {40,45}, {40,56}. For example, every class of PG(n,11), n ≥ 4, is trivial if every
+class of PG(3,11) has a parameter in {0,1,2,42,45,48,56,58,61,64,66,74,77,80,120,121,122}.
+
+*Proof.* Let $\mathcal{L}$ be a class of PG(4,11) with residue r. If every solid section of $\mathcal{L}$ is trivial,
+then $\mathcal{L}$ is trivial by Theorem 2.2. Otherwise r ∉ {2,5,8,11} by Theorem 2.3 and Table 1, and replacing
+$\mathcal{L}$ by its complement if necessary we may assume r ∈ {0,3,4,6} (the complement has residue (1−r) mod 12,
+and the set of parameters is closed under complements).
+Let $U_r\subseteq X_{11}\setminus\{48,61\}$ be the set of additional parameters relevant for r and put
+$F=(A_{11}\setminus\{48,61\})\cap U_r$. Then F contains no set harmful for representative residue r, so it lies
+in a maximal such set M. By construction Table 5 is exactly the set of inclusion-minimal harmful sets for the
+four representative residues: the search tested the relevant sets in order of size and skipped only supersets of
+a harmful set, so every set it left untested contains one from the table. The search ran the pipeline for every maximal M, and it refuted every pair with residue r and a non-trivial solid section;
+the certificates are re-checked. Since $S_r(A_{11})\subseteq S_r(\{48,61\}\cup M)$, the class has only trivial
+solid sections, and it is trivial on PG(4,11). The passage to PG(n,11), n ≥ 4, and to the Grassmann and affine
+statements is the same as in the proof of Corollary 1.2. *q.e.d.*
+
+| size | minimal harmful sets F (residues r at which F leaves pairs open) |
+|---|---|
+| $1$ | \{37\} $(6)$, \{49\} $(0)$ |
+| $2$ | \{40,41\} $(0)$, \{40,50\} $(0,6)$, \{40,53\} $(6)$, \{40,57\} $(0)$, \{40,58\} $(0)$, \{41,50\} $(0)$, \{41,57\} $(0)$, \{45,50\} $(6)$, \{50,57\} $(0)$, \{50,58\} $(0,6)$, \{57,58\} $(0)$ |
+| $3$ | \{40,42,45\} $(3)$, \{40,42,56\} $(3)$, \{40,45,56\} $(3)$, \{42,45,53\} $(3)$, \{42,53,56\} $(3)$, \{42,53,58\} $(3)$, \{45,53,56\} $(3)$, \{45,53,58\} $(3)$ |
+| $4$ | \{41,42,56,58\} $(4)$ |
+
+**Table 5.** The minimal sets $F\subseteq X_{11}\setminus\{48,61\}$ for which the representative-residue
+procedure with A = {48,61} ∪ F leaves pairs open (residues r ∈ {0,3,4,6} represent the complementary pairs).
+Every set of parameters containing none of them is covered by Theorem 5.1. (Lean: `harmful11`, `maxHarmless11`, `harmless_count`,
+`harmless_covered`.)
+
+The sets in Table 5 are harmful for our certificates, which does not mean that the corresponding configurations
+exist. With the pipeline settings of Section 3 we used at most six branch-and-bound nodes per pair. Several open
+pairs may close with deeper search, which would change the minimal-obstruction table (eliminating a small
+obstruction can expose larger minimal ones); it would not weaken the theorem.
+
+
+=== 6 ===
+## 6. Verification
+
+Every numbered result is one of: a Lean 4 theorem, a checked computation re-run here from the deposit, or a prose
+proof. No proof uses a floating-point verdict.
+
+| result | kind | where it is checked |
+|---|---|---|
+| Lemma 2.1 | prose | [CL8] Lemmas 2.2, 2.3 |
+| Lemma 3.1 (conditional arithmetic form), Table 1 sets | Lean 4 | `Segre/CameronLieblerPG11.lean` (`theta2_dvd`, `sieve11`, `sieve11_of_moment`, `S11_table`, `S11_empty`, `X11_complement`); the geometric moment premise is cited from [CL8] |
+| complementarity of Table 2 (`openPairs11_split`, `open_reps_pairing`), `intsol11` table, harmful-set combinatorics, moment identities | Lean 4 | `Segre/CLPG11Count.lean`; bridges in `Segre/Bridge.lean` |
+| Theorem 1.1: $10{,}738 \xrightarrow{-10{,}412} 326 \xrightarrow{-228} 98$, 49 complement orbits | checked computation | `verify.sh`; fresh `checks/fresh_check.py` |
+| Theorem 1.3, the 11 integer solutions | checked computation | `check_intsol.py`; fresh `checks/fresh_check.py` |
+| Theorem 1.4 and Theorem 5.1 (certificates for the conditional runs) | checked computation | `verify.sh` steps 6–7; finite combinatorics in Lean |
+| Theorem 2.3, the 32 PG(3,11) certificates | checked computation | `check_gm.py`; fresh `checks/fresh_gm_check.py` |
+| Proposition 4.1, line–solid rational solution | checked computation | `check_ls.py` (exact rational vector) |
+| Section 4.3 Dantzig–Wolfe feasibility (42/49) | floating-point guidance only | `runs/dwfull/summary.txt`; no exact certificates produced (Section 4.3; `records/solves/`, `records/solves_retry/`) |
+| Section 4.3 exact line-flag solves, first pass and retry | run record, negative | `RECORD_SOLVES.md`; `records/RECORD_SOLVES_retry.md`; logs shipped, diagnostic figures not independently
+reproducible from the deposit; no certificate at any of the four pairs |
+| Table 1 index ranges, Table 4, lattice dimensions, per-type LP counts, multiplier sizes, system sizes | shipped record / checked arithmetic | not independently re-derived by the fresh checker; Table 4 not re-run |
+| geometric reduction Theorem 2.2, Corollary 1.2 | prose, citing [CL8] and cited results | this paper |
+
+*The Lean module.* The literals `openReps11`, `openPairs11`, `intsol11`, `harmful11` and `maxHarmless11` were
+compared mechanically with `open_pairs.json`, the 11 pairs of Table 3 and the maximal harmless sets of
+Theorem 5.1 by `checks/lean_literal_compare.py` (all equal; the run is recorded in `VERIFICATION.md`).
+The tree was rebuilt at Lean 4.25.0 and Mathlib v4.25.0 (commit `1ccd71f89c`): 866 build
+jobs, three modules, no `sorry`. `gate.sh` reports **PASS (57 declarations, standard axioms only)**; the 57 are all
+public declarations of the three `Segre` modules, including helper definitions and auxiliary lemmas not printed
+in §1.2. The sweep over all constants of the three modules finds no nonstandard axiom. The tamper suite rejects **6/6** planted
+defects. Layers 1–9 of the AFM battery: baseline build 3/3 files; conclusion mutations 113/118 rejected, with 5
+survivors all in the literal list of `single_harmless_thm14` / `thm14_finite` (a changed literal list still gives a
+true statement, so they are benign statement-weakenings, not proof gaps); contradiction probe 0 contradictory
+(9 probed); hypothesis ablation 16 needed, 0 unused, 0 skipped; unused-variable linter 0 warnings; satisfiability
+layer 8 was not effective here: it picked up 0 hypothesis-bearing statements to certify (0 unresolved; the
+optional local-model pass was skipped with `--fast`), so the hypothesis-consistency check is limited to those two diagnostics — the
+contradiction probe (9 statements) and the 16 hypothesis-ablation jobs — which can detect inconsistency but do not
+exhibit a satisfying assignment; bridge inventory 4 of 23 notions bridged, 19 concrete
+list/function notions remain unbridged (listed in the deposit's layer 9 inventory). Layers 10–12 are recorded in `LAYER10_BRIDGES.md`, `STATEMENT_SHEET.md` and
+`REVIEW_TRIAGE.md`; layer 13 is reported in `LAYER13_BLIND.md` (partial: five algebraic statements blind-restated, four
+bidirectional and one one-way comparison; the finite list computations were not blind-restated). Coverage limit: layers 1–8 show the proofs are accepted and
+axiom-clean, not that the Lean statements mean what the prose says; that interpretation gap is addressed only in
+part by the bridges, the statement sheet and the reviews.
+
+*What this run re-checked.* The shipped `verify.sh` was run on a fresh copy and printed **ALL CHECKS
+PASSED** (checksums, sieve cross-check 326/10,738, 32 PG(3,11) certificates, 10,640 trees / 98 open pairs, 11
+integer solutions, ten conditional runs, 30 residue-local maximal-harmless run directories (4, 9, 14 and 3 for r = 0, 3, 4, 6; 17 distinct global
+maximal harmless sets), Proposition 4.1). Independently, a checker
+written from the paper's definitions without importing the shipped modules reproduced:
+
+- 10,738 admissible pairs, 326 sieve survivors, 98 open pairs, 49 representatives; Table 1 parameter sets and
+  Table 2 exact;
+  complement fixed-point-free and closed on the 98 pairs;
+- all 10,640 refutation trees and all 228 leaf Farkas certificates valid in exact rational arithmetic (smallest
+  normalised margin 239,767);
+- all 11 integer solutions valid (integers in bounds, every row of a freshly built $\Sigma_{11}$ exact, a
+  non-trivial solid parameter used) and equal to the 11 pairs of Table 3;
+- the 22 minimal harmful sets of Table 5, 65 avoiding subsets, the 17 maximal harmless sets of Theorem 5.1;
+- all 32 PG(3,11) certificates valid against a freshly built line-pattern system (systems of 288–338 rows and 20–6,718
+  patterns; certificate supports of 14–162 rows as shipped).
+
+The only discrepancy found in the shipped package is descriptive: `verify.sh` takes about 12 minutes on two cores
+here, not 60. No number in the checked core failed to reproduce: the counts, Table 1 parameter sets, Tables 2, 3 and 5,
+certificates, integer solutions and harmful-set list all matched. The figures not re-derived by the fresh checker are Table 4,
+the lattice dimensions, the per-type LP statistics of Sections 4.1 and 4.3, the 162/30 run counts, the 42/7
+Dantzig–Wolfe summary, the multiplier sizes (147 and 199 bits), the Proposition 4.1 system size (34,549 × 61,664,
+263 non-zeros), the full line-flag size (346,806 unknowns and 262,492 equations at (0,667584)), the 876–1,315
+linking equations and the 11,473–48,658 line types, which are shipped records; Table 4 was not re-run. The
+floating-point statuses of the pattern systems were not re-run either. The ten conditional-run and
+30 maximal-harmless certificate sets were re-checked by the shipped `verify.sh`; the fresh checker covered only the
+harmful-set combinatorics, not those certificates. The four exact line-flag solves of Section 4.3 were run again
+here, first as shipped and then with power-of-ten row scaling and presolve, and two further exact formulations were
+tried at (6,1349076); none produced a certificate, and the record, with the solver logs, is
+`records/RECORD_SOLVES_retry.md`. Nothing in the paper depends on a
+floating-point verdict, and the outcome of the retry removes no pair.
+
+
+=== 7 ===
+## 7. Prior art and what is not claimed
+
+The prior-art gate (`GATE.md`, `SCOUT.md`, 16 December 2026) froze 22 claim rows before this task's Lean files
+were written and signed **REFRAME**. The method (Theorem 2.2, the system $\Sigma_q$ and the line-pattern system
+$\Pi_q$), the PG(3,11) parameter list (Theorem 2.3, 32 certificates), the general sieve `theta2_dvd`, the moment
+identities and Farkas soundness are the author's earlier paper [CL8] (Zenodo 10.5281/zenodo.25093408); they are
+cited and used as instances, not claimed as new. The shipped Lean module is post-hoc for this gate; the new
+declarations were written after it.
+
+What the searches found: arXiv `all:"Cameron-Liebler"` returns 33 papers (newest 2503.08260 on Klein quadrics;
+survey 2411.16288), none with a PG(4,11) reduction; arXiv `abs:"Cameron-Liebler" AND abs:"11"` 0; GitHub Lean code
+search 0; the Mathlib pin 1ccd71f89c has no Cameron–Liebler file and no Farkas lemma (only unrelated convex-cone
+duality and Plücker Grassmannian files); the 2026-12-09 full scout found no development in AFP, HOL Light,
+Rocq or Mizar. Filmus's Lean repository `YuvalFilmus/grassmann-degree-one` formalises the Grassmann-scheme
+exposition, not the PG(4,11) tables. The fresh re-query was a two-minute window (18:09–18:11Z) and relies on the 2026-12-09 full scout for the
+library coverage. The string search is narrow: it does not retrieve work that uses only the "Boolean degree one"
+language, and two such 2026 items in the bibliography came from the full scout, not from this re-query; the
+q = 11 claim rests on the absence of a PG(4,11) reduction in both, not on the string search alone. Gaps: Zenodo API returned HTTP 403 on 2026-12-16; zbMATH/paywalled issues were not re-queried; a
+private development cannot be excluded.
+
+What may be claimed: the certified reduction and its exact tables at q = 11; the conditional theorems and the
+harmful-set table; Proposition 4.1; the deposited floating-point feasibility record (labelled guidance); the new finite
+Lean declarations. What may not: the method, the PG(3,11) list or the general sieve as new. To our knowledge this
+is the first certified reduction of the q = 11 case in the stated searches; we claim no priority over the method.
+
+What is not claimed: an unconditional proof for q = 11, the existence or non-existence of any of the 49
+configurations, or any floating-point feasibility status as a theorem. Theorems 1.1, 1.4, 5.1 and Corollary 1.2
+are conditional on Theorem B of [CL8], a prose result whose row generator was validated only on the trivial
+classes of PG(4,2) and PG(4,3). The package is not published, tagged or
+uploaded to Zenodo; that is the author's step.

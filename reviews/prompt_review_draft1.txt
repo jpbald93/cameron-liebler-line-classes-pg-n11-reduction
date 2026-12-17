@@ -12,7 +12,7 @@ pairs; 49 representatives; complement fixed-point-free/closed; 10640 trees, 228 
 subsets, 17 maximal harmless sets; 32 PG(3,11) certificates valid against fresh Pi_11; shipped verify.sh ALL
 CHECKS PASSED in ~12 min (README says ~60).
 
-Lean battery on jack (Lean 4.25.0, Mathlib v4.25.0 1ccd71f89c), own repo ~/cln11/clpg11lean:
+Lean battery on the Linux host (Lean 4.25.0, Mathlib v4.25.0 1ccd71f89c), own repo ~/cln11/clpg11lean:
 - build 866 jobs, 3 modules, no sorry;
 - gate PASS (57 declarations, standard axioms only); tamper 6/6 rejected;
 - layers: mutations 113/118 rejected, 5 survivors all literal list mutations of single_harmless_thm14/thm14_finite
@@ -471,7 +471,7 @@ proof. No proof uses a floating-point verdict.
 | Section 4.3 Dantzig–Wolfe feasibility (42/49) | floating-point guidance only | `runs/dwfull/summary.txt`; exact certificates if any (Section 4.3) |
 | geometric reduction Theorem 2.2, Corollary 1.2 | prose, citing [CL8] and published results | this paper |
 
-*The Lean module.* The tree was rebuilt on jack at Lean 4.25.0 and Mathlib v4.25.0 (commit `1ccd71f89c`): 866 build
+*The Lean module.* The tree was rebuilt on the Linux host at Lean 4.25.0 and Mathlib v4.25.0 (commit `1ccd71f89c`): 866 build
 jobs, three modules, no `sorry`. `gate.sh` reports **PASS (57 declarations, standard axioms only)**; the sweep over
 all constants of the three `Segre` modules finds no nonstandard axiom. The tamper suite rejects **6/6** planted
 defects. Layers 1–9 of the AFM battery: baseline build 3/3 files; conclusion mutations 113/118 rejected, with 5
@@ -485,7 +485,7 @@ deposit's layer 9 inventory). Layers 10–12 are recorded in `LAYER10_BRIDGES.md
 axiom-clean, not that the Lean statements mean what the prose says; that interpretation gap is addressed only in
 part by the bridges, the statement sheet and the reviews.
 
-*What this run re-checked.* On jack, the shipped `verify.sh` was run on a fresh copy and printed **ALL CHECKS
+*What this run re-checked.* On the Linux host, the shipped `verify.sh` was run on a fresh copy and printed **ALL CHECKS
 PASSED** (checksums, sieve cross-check 326/10,738, 32 PG(3,11) certificates, 10,640 trees / 98 open pairs, 11
 integer solutions, ten conditional runs, 30 maximal harmless sets, Proposition 4.1). Independently, a checker
 written from the paper's definitions without importing the shipped modules reproduced:

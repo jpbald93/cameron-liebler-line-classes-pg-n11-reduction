@@ -1,0 +1,1 @@
+ok: gpt-6.2-astra -> DELTA8_ASTRA.md (796 chars, 6s) usage={'prompt_tokens': 431, 'completion_tokens': 366, 'total_tokens': 797, 'prompt_tokens_details': {'cached_tokens': 0}}

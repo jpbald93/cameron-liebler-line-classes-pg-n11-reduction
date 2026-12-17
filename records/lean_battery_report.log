@@ -31,5 +31,5 @@ linter (scratch): 0 warnings in 0 files
 | bridge inventory (layer 9) | 23 notions, 4 has-bridge, 19 NO-BRIDGE (see inventory.md) |
 
 mutation survivors (classify by hand): `single_harmless_thm14` [lit40->41@12] ; `single_harmless_thm14` [lit41->42@16] ; `single_harmless_thm14` [lit42->43@20] ; `thm14_finite` [lit40->41@12] ; `thm14_finite` [lit41->42@16] 
-== REPORT /home/jackagent/leancheck/reports/clpg11lean_20261216_194630.md
+== REPORT /home/user/leancheck/reports/clpg11lean_20261216_194630.md
 LEANCHECK DONE Wed Dec 16 07:57:38 PM UTC 2026

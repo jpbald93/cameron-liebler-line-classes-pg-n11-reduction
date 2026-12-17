@@ -1,0 +1,17 @@
+You are an independent referee (AFM layer 12) checking three final wording corrections to a paper otherwise reviewed and accepted in delta. The corrections: (i) the failed exact runs are now presented as suggested next experiments, not a demonstrated necessity; (ii) the further formulations' pairs are named ((6,1349076); the master also at (3,1134966) and (6,1183644)); (iii) at the 42 pairs, exact feasibility would exclude a refutation from that relaxation alone, leaving integrality or additional constraints.
+
+Check only that these sentences now say exactly that, claim nothing more, and contradict nothing. Return a verdict (accept / minor revision) and any findings with severity and fix. Do not rewrite the paper. Do not name any machine, host or node.
+
+PAPER.md sha256 633bfa56f95d7f113efb129db98343cc6b9996eb34e9d3162d6086d1ac69b537.
+
+dual stops at the bound-magnification barrier (Section 4.3). A different exact solver, or much more exact simplex
+time, is the next experiment this route suggests. At the other 42 its linear relaxation is reported numerically feasible in floating
+
+and presolve — and two further exact formulations (one in two variants) were tried at one of them and at other pairs; none produced a certificate (Section 4.3), so all 49 representatives remain open.
+
+
+master itself; the same happens at two other pairs. A row-scaled master with exact packed pricing solves in
+floating point and generates 283 to 400 columns per round, but its master becomes numerically unusable at round 2; written with an exact rational master it fails at once
+
+point, so, if that reported feasibility were exact, a refutation from this relaxation alone would be excluded,
+and integrality or additional constraints would be needed: every unknown is a count. *Solid types.* Use the Dantzig–Wolfe method of [PA]: one column

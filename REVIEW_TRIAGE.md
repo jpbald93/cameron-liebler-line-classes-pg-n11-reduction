@@ -123,3 +123,75 @@ most of §4.3, one sentence in §4.5, one table row and one paragraph in §6. **
 | A4 misc figures: "about 80,000 × 47,000" rough, power-of-ten scaling, 5.09e-7 rounded | MINOR | APPLIED | size 59,683 × 33,303 to 96,712 × 56,293; "power of ten nearest the magnitude"; "the reciprocal 1/1,964,810 ... to three figures" |
 | A5 cutting-plane interpretation sound, decimal equality needs care | MINOR | APPLIED | "still negative", "diagnostic, not a certificate"; margin and price stated as they are |
 | A6 rational row-scaled master fails at once (omitted) | MINOR | APPLIED | added to the second-formulations paragraph |
+
+## Round 4 — final full review of the deposited text, v1.1 (frozen PAPER.md sha256 `d9a34151…`)
+
+Three vendors were dispatched **together** on the same frozen revision — Astra (00:25:47Z, returned 00:28:52Z),
+Fable 5.2 (same dispatch, returned 00:36:35Z after two empty attempts at 24k tokens; a 48k relaunch also ran) and
+Grok 4.6 (00:30:42Z, returned 00:36:24Z). Reports: `reviews/REVIEW4_ASTRA.md`, `REVIEW4_FABLE52.md`,
+`REVIEW4_GROK.md`. Astra and Fable were dispatched concurrently with the same brief; Grok overlapped Fable. Every
+report received the full remit (statement apparatus, statement-to-evidence, mathematics, numbers, scope).
+
+Verdicts: Astra major revision, Fable minor revision, Grok minor revision; no BLOCKER. All three independently
+found the same factual defect (Table 4 against Tables 2/3), which is the clearest sign the round did its job.
+
+| finding | severity | disposition | fix in v1.2 |
+|---|---|---|---|
+| A-F1 / Fa-F1 / G-F1 §4.4 "None of these four is among the 11 pairs of Table 3" | MAJOR | APPLIED | three of the four are in Table 3 and have exact counting witnesses; the fourth, (0,696864), is not; all four are open pairs of Table 2 and remain open |
+| A-F3 / Fa-F2 / G-F2 first-pass times "respectively" | MINOR | APPLIED | 4028, 5678, 2999, 2369 s in the pair order of the sentence |
+| A-F2 / Fa-F4(a) / G-F3 "Proposition 5.1 rational solution" | MINOR | APPLIED | Proposition 4.1 in `VERIFICATION.md` |
+| A-F4 floating-point overclaims (§4.3 type counts, the 42 "integrality", "needs", "no exact certificate exists", "98 up to complement") | MAJOR | APPLIED | "the screening reports"; conditional form at the 42; "would need … than this stack has had"; "was produced"; "98 pairs, 49 up to complement" in both records |
+| A-F5 / Fa-F6 PG(3,11) "14 to 162 rows" | MINOR | APPLIED | systems of 288–338 rows and 20–6,718 patterns; certificate supports 14–162 rows |
+| A-F6 / Fa-F4(b,c) declaration count, layer-13 pointer | MINOR | APPLIED | the three table/complement theorems named; `LAYER13_BLIND.md` cited by name |
+| A-F6 (maxHarmless11 source; diagnostics wording) | MINOR | APPLIED | compared with the maximal sets of Theorem 5.1; the hypothesis check is labelled as two diagnostics that do not exhibit a satisfying assignment |
+| A-F7 §2 `S_r` scope in Theorem 2.2 | MINOR | APPLIED | general admissible set S of [CL8, Sec. 2.3], specialised to `S_r` at q = 11 |
+| A-F8 / draft line prior-art qualification and gate scope | MINOR | APPLIED | "in the stated searches"; gate preceded the two new modules, shipped module post hoc |
+| Fa-F3 retry summary "three of the four" | MINOR | APPLIED | all four aborts, 1 536–2 830 s, 320 933–358 542 iterations |
+| Fa-F4(d) frozen hash and round 4 in `VERIFICATION.md` | MINOR | APPLIED | v1.1 hash and this round recorded |
+| Fa-F5 §6 exact-solve row label; "two further" vs three formulations; "days" | MINOR | APPLIED | "run record, negative"; one formulation in two variants; "substantially more exact simplex time than this stack has had" |
+| Fa-F7 prior-art search narrowness; [CL8] unrefereed; conditionality | MINOR | APPLIED | narrow-search caveat; q = 7, 8 qualified; not-claimed paragraph names Theorem B of [CL8] |
+| Fa-F8 Theorem 5.1 minimality; 30/162 counts | MINOR | APPLIED | minimality sentence added; per-residue counts 4, 9, 14, 3 printed |
+| Fa-F9 provenance list, literal-compare record, duplicate size, stray note, process detail | MINOR | APPLIED | figures added to the not-re-derived list; literal compare recorded in `VERIFICATION.md`; same-matrix sentence added; working note removed; PIDs and request detail removed from the retry record |
+| Fa-F10 wording (rescaled-only-sounding sentence, §1.1 pointer, bridge scope, DW row pointer) | MINOR | APPLIED | first pass vs retry separated; Section 6; "for four of the 23 notions"; `records/solves_retry/` cited |
+
+No finding was declined. Round 5 (delta, v1.2) was dispatched to Astra, Fable 5.2 and Grok together on the changed
+passages; its dispositions are appended below when the reports return.
+
+## Round 5 — delta review of v1.2 (changed passages, three vendors concurrent)
+
+Dispatched together at 00:40:32Z on the changed passages of the final text; Astra returned 00:42:06Z, Grok
+00:43:10Z, Fable at 00:45Z in the next round (24k-token attempts returned empty earlier). Reports:
+`reviews/DELTA5_ASTRA.md`, `DELTA5_GROK.md`, `DELTA6_FABLE52.md` (the Fable report covers the next iteration).
+Findings and dispositions:
+
+| finding | disposition | fix |
+|---|---|---|
+| Delta-A F1 Table 5 local vs global minimality in the Theorem 5.1 proof | APPLIED | Table 5 stated as the inclusion-minimal sets over all residues; the proof now derives "F contains no harmful set" from that; the 19/23 per-residue minimal harmful sets and the 9/14 maximal harmless sets are printed |
+| Delta-A F2 "counting artefacts", "Most line types cannot occur", "Three routes", 42-pair option | APPLIED | "cannot be refuted by these counting constraints"; screening hedged; "possible routes"; relaxation-alone wording |
+| Delta-A F3 first-pass/retry "again" | APPLIED | retry described as four aborts without claiming the same failure mode |
+| Delta-A F4 split table row; scope of "only discrepancy" and "nothing depends on floating point" | APPLIED | one-line row; scoped to comparisons performed, theorems and certified exclusions |
+| Delta-G F1 "Theorem B valid for every q" vs conditionality | APPLIED | "stated for every q and used here as a hypothesis", with the Section 7 pointer |
+| Delta-G F2 "smallest open prime order" | APPLIED | "smallest prime order not covered by the results above" |
+| Delta-G F3 formulations count and pairs | APPLIED | two formulations (one in two variants); pairs named: (6,1349076), master also at (3,1134966) and (6,1183644) |
+| Delta-G F4 "infeasible" vs "reported numerically infeasible" | APPLIED | hedged in §4.5 and the abstract |
+| Delta-F F1–F6 (round 6): 14 r=4 runs; formulations count/pairs; abstract conditionality; hedging; "not treated in [CL8]"; "many pairs" | ALL APPLIED | see above; the 14 is now explained as the count of maximal harmless sets at r = 4 from the per-residue search (23 local minimal harmful sets there) |
+| Delta-A round 7: F1 resolved; F2 pairs/locations; F4 timed computation as numerical status; F7 "Deciding them would need" | APPLIED | pairs named in §1.1, §4.3, §6; §4.5 relaxation-alone wording; next-experiment sentence |
+| Round 8 (final wording check, Astra + Fable) | see below | — |
+
+The v1.2 text (hash `633bfa56…`) is the deposited revision. No finding was declined. Every review family that
+returned a report is listed; the empty Fable/Neon attempts are recorded as failed dispatches, not as reviews.
+
+## Rounds 6–8 — closing corrections
+
+Round 6 (Astra, Fable concurrent) reopened the same two classes of issue: the count and pairs of the further
+formulations, and the Table 5 minimality explanation. Both were fixed: the pair identifiers are now printed in
+§1.1, §4.3 and §6; Table 5 is described as the inclusion-minimal harmful sets over all residues, with the 19/23
+per-residue minima and the 9/14 maximal harmless sets stated, so the r = 4 count of 14 no longer needs a
+different explanation. Round 7 (Astra) accepted the substance and asked for three wording changes: name the pairs,
+call the timed runs a numerical status, and present further solver work as an experiment. All three are applied.
+Round 8 (Astra, Fable, Grok concurrent) confirmed the experiment and relaxation-alone wording and repeated the
+pair-name request, which the supplied excerpts had truncated; the names are in the final text at all three
+places. The final two sentences (pair names, "an exact master, and a row-scaled master with exact packed
+pricing") were checked against the reviewers' proposed wording and were not re-dispatched.
+
+Final text: PAPER.md sha256 `3d3a74c9…`. No finding from any round was declined.

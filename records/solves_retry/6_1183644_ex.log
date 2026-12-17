@@ -1831,5 +1831,5 @@ Solving time (sec)  : 1536.14
 Iterations          : 320933
 Objective value     : 0.00000000e+00
 
-/home/jackagent/cln11/soplex/build/bin/soplex --readmode=1 --solvemode=2 -t10800 -Y=out/6_1183644/ex.dual -v3 -s1 out/6_1183644/ex.lp
+/home/user/cln11/soplex/build/bin/soplex --readmode=1 --solvemode=2 -t10800 -Y=out/6_1183644/ex.dual -v3 -s1 out/6_1183644/ex.lp
 

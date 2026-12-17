@@ -1,12 +1,10 @@
 # RECORD — retry of the four exact line-flag solves (2026-12-16, second attempt)
 
-Josh asked on task #44 to "retry the exact line-flag solves" after the first attempt (see `../RECORD_SOLVES.md`)
-produced no certificate. This record covers the retry. **Outcome: still no exact certificate; no pair is removed;
-49 representatives stand (98 up to complement).** The paper's Section 4.3 statement is unchanged.
+The retry was requested after the first attempt (see `../RECORD_SOLVES.md`) produced no certificate. This record covers the retry. **Outcome: still no exact certificate; no pair is removed;
+49 representatives stand (98 pairs, 49 up to complement).** The paper's Section 4.3 statement is unchanged.
 
-All work ran on jack (`jackagent@100.72.132.55`), SoPlex 8.1.0 (GMP 6.3.0, Boost 1.88), in `~/cln11/retry/`.
-The #42 kissat runs on jack and john were frozen with SIGSTOP for the whole session (same PIDs, 2210137/2210138–47
-on jack, 26193/26194–26203 on john, plus the local monitor 501942) and resumed afterwards.
+All work ran on the Linux host, SoPlex 8.1.0 (GMP 6.3.0, Boost 1.88), in `~/cln11/retry/`.
+Other runs on the two hosts were paused for the session and resumed afterwards; nothing here depends on them.
 
 ## 1. What was changed relative to the first attempt
 

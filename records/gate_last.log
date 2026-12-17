@@ -1,4 +1,4 @@
-gate.sh 2026-12-16 19:46:30 UTC in /home/jackagent/clpg11lean
+gate.sh 2026-12-16 19:46:30 UTC in /home/user/clpg11lean
 sources: Segre.lean Segre/Bridge.lean Segre/CLPG11Count.lean Segre/CameronLieblerPG11.lean 
 stage 0: no forbidden tokens
 --- lake build (exit 0)

@@ -1,0 +1,4 @@
+attempt 1 failed: <HTTPError 400: 'Bad Request'>
+attempt 2 failed: <HTTPError 400: 'Bad Request'>
+attempt 3 failed: <HTTPError 400: 'Bad Request'>
+DISPATCH FAILED: <HTTPError 400: 'Bad Request'>

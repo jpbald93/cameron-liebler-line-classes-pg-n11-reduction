@@ -1,6 +1,6 @@
 # leancheck — clpg11lean (2026-12-16 19:46 UTC)
 
-- path: /home/jackagent/clpg11lean
+- path: ~/clpg11lean
 - HEAD: not a git repo
 - uncommitted entries: 0
 
@@ -16,7 +16,7 @@ ok harmless_count rejected
 ALL 6 TAMPERING TESTS REJECTED
 ```
 ## Layers 4,5,8 — mutations, contradiction probe, satisfiability
-# Lean statement audit (jack)
+# Lean statement audit (the Linux host)
 
 Generated 2026-12-16 19:51 UTC
 

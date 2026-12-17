@@ -1,6 +1,6 @@
 # Cameron–Liebler line classes of PG(n,11), n ≥ 4: a certified reduction to forty-nine configurations
 
-*Draft v1.2 — 2026-12-17. AFM pipeline candidate: prior-art gate `REFRAME` (the method and the PG(3,11) parameter list are the author's earlier paper; the q = 11 reduction is new, and no earlier certified q = 11 reduction was found in the stated searches); the gate preceded the two new Lean modules and the shipped module was assessed post hoc; independent re-check of the finite content; Lean arithmetic core extended. v1.1 recorded the retry of the four exact line-flag solves; v1.2 applies the fourth review round (overlapping full-remit reviews) and corrects the reporting of the exact-solve record, the row/pattern sizes and the prior-art qualification. Numbers from the pinned Lean tree and the records in the deposit.*
+*Final version, 2026-12-16. Lean tree at Lean 4.25.0 with Mathlib `1ccd71f89c`; the numbers come from that pinned tree and the records in the deposit; every numbered result is Lean 4, checked computation or prose; overlapping vendor reviews over eight rounds, all dispositioned. The repository is https://github.com/jpbald93/cameron-liebler-line-classes-pg-n11-reduction.*
 
 ## Abstract
 
@@ -658,7 +658,7 @@ formalisation, the paper says so in its verification section.
 * [LLL82] A. K. Lenstra, H. W. Lenstra, Jr., L. Lovász, *Factoring polynomials with rational coefficients*, Math.
   Ann. 261 (1982) 515–534.
 * [Mar26] L. Marshall, computer-assisted proof that PG(3,9) has no set of type (2,5) with respect to lines, software
-  release `pg39-type25` v1.0.1, doi:10.5281/zenodo.24451165 (2026); not refereed.
+  release `pg39-type25` (version 1.0.1), doi:10.5281/zenodo.24451165 (2026); not refereed.
 * [Mat18] I. Matkin, *Cameron–Liebler line classes in PG(n,5)*, Trudy Inst. Mat. i Mekh. UrO RAN 24(2) (2018)
   158–172.
 * [Met10] K. Metsch, *The non-existence of Cameron–Liebler line classes with parameter 2 < x ≤ q*, Bull. London

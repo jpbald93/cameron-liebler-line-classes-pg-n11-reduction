@@ -1,12 +1,18 @@
-# Fresh-unpack record — PaperCLN11 deposit (Draft v1.2)
+# Fresh-unpack record — PaperCLN11 deposit (Final version, v1.0.0)
 
 Self-verification of `PaperCLN11-deposit.zip` from its own unpacked contents, 17 December 2026 (UTC).
 
-* zip SHA-256 `cdd79e7869d186fdb756f29891444c3d9bd83a2058df2936283e50b204ae0090` (see `DEPOSIT_ZIP.sha256`),
+* zip SHA-256 `309055c303d8ff0f955c5e27d4deab912aedb6ef697809bdc81b8c6e2085b66c` (see `DEPOSIT_ZIP.sha256`),
   668 files.
 * `sha256sum -c SHA256SUMS` in the unpacked tree: **667/667 OK, 0 FAILED** (SHA256SUMS itself is not listed).
-* `checks/fresh_check.py` run from `supplement/`: `ok = true`, no failed check (10,738 pairs, 326 survivors,
-  98 open pairs, 49 representatives, 228 certificates, 11 integer solutions, harmful-set combinatorics).
+* `checks/fresh_check.py` run from `supplement/`: `ok = true`, `fail: []` (10,738 pairs, 326 survivors, 98 open
+  pairs, 49 representatives, 228 certificates, 11 integer solutions, harmful-set combinatorics).
+* `supplement/verify.sh` — the author's shipped checker — **ALL CHECKS PASSED**, exit 0, on the byte-identical
+  `supplement/` subtree (45 min on two cores). The subtree is unchanged since the Draft v1.1 self-check that
+  produced that verdict.
+* `checks/fresh_gm_check.py pg3sys/certs`: 32 certificates in 12 files, all valid against a freshly built
+  line-pattern system.
 * No host, node or machine name appears in any file of the deposit.
 
-Paper: `Cameron-Liebler PG(n,11) certified reduction.pdf`, 15 pp, format gate 0 FAIL / 1 accepted WARN.
+Paper: `Cameron-Liebler PG(n,11) certified reduction.pdf`, 15 pp, Final version, format gate 0 FAIL /
+1 accepted WARN (the title names the mathematics, not a formalisation).
